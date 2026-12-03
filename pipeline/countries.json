@@ -1,0 +1,44 @@
+{
+ "_doc": "Aylık hattın ülkeleri (monthly.sh COUNTRY=<kod>). bounds: geoBoundaries bölge sınırları (yalnızca kesim için); ids: sınır dosyasında ISO kodu yoksa bölge adı -> ISO 3166-2. whole/legacy_routing yalnızca TR (eski uygulama sürümleri).",
+ "TR": {
+  "name": {"tr": "Türkiye", "en": "Turkey"},
+  "geofabrik": "https://download.geofabrik.de/europe/turkey-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUR/ADM1/geoBoundaries-TUR-ADM1_simplified.geojson",
+  "bbox": "25.5,35.7,45.0,42.2",
+  "whole": true,
+  "legacy_routing": true
+ },
+ "IT": {
+  "name": {"tr": "İtalya", "en": "Italy"},
+  "geofabrik": "https://download.geofabrik.de/europe/italy-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ITA/ADM2/geoBoundaries-ITA-ADM2_simplified.geojson",
+  "ids": {
+   "Piemonte": "IT-21", "Valle d'Aosta": "IT-23", "Lombardia": "IT-25", "Trentino-Alto Adige": "IT-32", "Veneto": "IT-34",
+   "Friuli Venezia Giulia": "IT-36", "Liguria": "IT-42", "Emilia-Romagna": "IT-45", "Toscana": "IT-52", "Umbria": "IT-55",
+   "Marche": "IT-57", "Lazio": "IT-62", "Abruzzo": "IT-65", "Molise": "IT-67", "Campania": "IT-72", "Puglia": "IT-75",
+   "Basilicata": "IT-77", "Calabria": "IT-78", "Sicilia": "IT-82", "Sardegna": "IT-88"
+  }
+ },
+ "ES": {
+  "name": {"tr": "İspanya", "en": "Spain"},
+  "geofabrik": "https://download.geofabrik.de/europe/spain-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ESP/ADM1/geoBoundaries-ESP-ADM1_simplified.geojson",
+  "ids": {
+   "Andalucía": "ES-AN", "Aragón": "ES-AR", "Principado de Asturias": "ES-AS", "Illes Balears": "ES-IB", "Canarias": "ES-CN",
+   "Cantabria": "ES-CB", "Castilla y León": "ES-CL", "Castilla-La Mancha": "ES-CM", "Cataluña/Catalunya": "ES-CT",
+   "Ciudad Autónoma de Ceuta": "ES-CE", "Extremadura": "ES-EX", "Galicia": "ES-GA", "La Rioja": "ES-RI",
+   "Comunidad de Madrid": "ES-MD", "Ciudad Autónoma de Melilla": "ES-ML", "Región de Murcia": "ES-MC",
+   "Comunidad Foral de Navarra": "ES-NC", "País Vasco/Euskadi": "ES-PV", "Comunitat Valenciana": "ES-VC"
+  }
+ },
+ "FR": {
+  "name": {"tr": "Fransa", "en": "France"},
+  "geofabrik": "https://download.geofabrik.de/europe/france-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/FRA/ADM1/geoBoundaries-FRA-ADM1_simplified.geojson"
+ },
+ "DE": {
+  "name": {"tr": "Almanya", "en": "Germany"},
+  "geofabrik": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/DEU/ADM1/geoBoundaries-DEU-ADM1_simplified.geojson"
+ }
+}

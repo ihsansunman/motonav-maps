@@ -5,6 +5,9 @@ set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 W=$(cd "$1" && pwd)
 DATE=$(cat "$W/date")
+CC=$(cat "$W/country" 2>/dev/null || echo TR)
+# Yeni ülkelerin yayını (Release adları, katalog girdisi) henüz yok: docs/europe-plan.md 2. adım ölçümünden sonra.
+[ "$CC" = "TR" ] || { echo "Yayın şimdilik yalnızca TR ($CC üretildi, yayınlanmadı)" >&2; exit 1; }
 BUILT="${DATE:0:4}-${DATE:4:2}-${DATE:6:2}"
 ODBL="Map data © OpenStreetMap contributors, ODbL 1.0 (https://opendatacommons.org/licenses/odbl/)."
 
