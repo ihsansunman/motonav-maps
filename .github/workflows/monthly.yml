@@ -10,6 +10,10 @@ on:
         description: Release ve katalogu yayınla
         type: boolean
         default: false
+      growth_limit:
+        description: Paket başına izin verilen büyüme (0.20 = %20; bilerek büyütülen paket için artır)
+        type: string
+        default: "0.20"
 permissions:
   contents: write
 concurrency:
@@ -31,4 +35,5 @@ jobs:
         if: github.event_name == 'schedule' || inputs.publish
         env:
           GH_TOKEN: ${{ github.token }}
+          GROWTH_LIMIT: ${{ inputs.growth_limit || '0.20' }}
         run: pipeline/publish.sh "$RUNNER_TEMP/work"

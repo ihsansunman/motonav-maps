@@ -9,7 +9,7 @@ so maps, routing, place search and climb all work without internet.
 | Map, whole country | `tr-<date>` | Vector tiles (PMTiles, z0–15) |
 | Map, per province | `tr-provinces-<date>` | 81 PMTiles files, cut at province borders |
 | Routing | `tr-routing-<date>` | Valhalla 3.9.0 routing tiles (tar, gzip) for on-device routing |
-| Search | `tr-search-<date>` | Place search index (SQLite FTS4, gzip): places, POIs, streets, addresses |
+| Search | `tr-search-<date>` | Place search index (SQLite FTS4, gzip): places, POIs (incl. fuel stations), streets, addresses |
 | Elevation | `tr-elevation-<date>` | 90 m elevation grid (MNEL v1, gzip) for climb and elevation profile |
 
 ## Monthly update

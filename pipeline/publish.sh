@@ -13,6 +13,8 @@ release() { # etiket başlık dosyalar...
   gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$title" --notes "$ODBL" --latest=false
   gh release upload "$tag" "$@" --clobber
 }
+# Boyut bekçisi: paketler yayındakine göre fazla büyüdüyse durur (GROWTH_LIMIT, varsayılan 0.20).
+python3 "$HERE/size-guard.py" "$HERE/../regions.json" "$W" "$DATE" "${GROWTH_LIMIT:-0.20}" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"
 release "tr-$DATE" "Türkiye $BUILT" "$W/tr-$DATE.pmtiles"
 release "tr-provinces-$DATE" "Türkiye il il ($BUILT)" "$W"/provinces/TR-*.pmtiles
 release "tr-routing-$DATE" "Türkiye rota verisi $BUILT (Valhalla 3.9.0)" "$W/tr-routing.tar.gz"

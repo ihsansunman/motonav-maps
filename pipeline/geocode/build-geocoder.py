@@ -19,7 +19,7 @@ import shapely
 from shapely import wkb
 
 # Tür kodu (uygulamada simge/sıralama için) ve önem sırası (küçük = önce).
-CITY, TOWN, SUBURB, VILLAGE, QUARTER, HAMLET, POI, MAJOR_POI, STREET, ADDRESS, NATURE = range(11)
+CITY, TOWN, SUBURB, VILLAGE, QUARTER, HAMLET, POI, MAJOR_POI, STREET, ADDRESS, NATURE, FUEL = range(12)
 PLACE_KINDS = {
     "city": CITY,
     "town": TOWN,
@@ -33,7 +33,7 @@ PLACE_KINDS = {
     "island": HAMLET,
     "isolated_dwelling": HAMLET,
 }
-IMPORTANCE = {CITY: 0, TOWN: 1, SUBURB: 2, MAJOR_POI: 2, VILLAGE: 3, QUARTER: 4, POI: 5, HAMLET: 5, STREET: 6, ADDRESS: 7, NATURE: 2}
+IMPORTANCE = {CITY: 0, TOWN: 1, SUBURB: 2, MAJOR_POI: 2, VILLAGE: 3, QUARTER: 4, POI: 5, HAMLET: 5, STREET: 6, ADDRESS: 7, NATURE: 2, FUEL: 5}
 POI_KEYS = ("amenity", "shop", "tourism", "leisure", "historic", "aeroway", "railway", "office", "craft", "healthcare")
 NATURAL = {"water", "peak", "volcano", "beach", "bay", "cape", "spring", "waterfall", "cave_entrance", "glacier", "saddle"}
 MAJOR = {("aeroway", "aerodrome"), ("railway", "station"), ("amenity", "university"), ("tourism", "attraction")}
@@ -60,6 +60,8 @@ def cell(lat, lon):
 
 
 def poi_kind(tags):
+    if tags.get("amenity") == "fuel":
+        return FUEL
     nat = tags.get("natural")
     if nat in NATURAL or tags.get("mountain_pass") == "yes":
         return NATURE
@@ -68,6 +70,14 @@ def poi_kind(tags):
         if value and value != "no" and not (key == "amenity" and value in SKIP_AMENITY):
             return MAJOR_POI if (key, value) in MAJOR else POI
     return None
+
+
+def record_name(tags):
+    """Kayıt adı; adsız akaryakıt istasyonu marka/işletmeciyle, o da yoksa boş (yakıt planı için; aramada çıkmaz)."""
+    name = tags.get("name")
+    if name or tags.get("amenity") != "fuel":
+        return name
+    return tags.get("brand") or tags.get("operator") or ""
 
 
 def main(pbf, out, country, built):
@@ -79,11 +89,11 @@ def main(pbf, out, country, built):
         osmium.FileProcessor(pbf)
         .with_locations()
         .with_areas(osmium.filter.KeyFilter("boundary", *POI_KEYS, "natural", "place"))
-        .with_filter(osmium.filter.KeyFilter("name", "addr:housenumber", "boundary"))
+        .with_filter(osmium.filter.KeyFilter("name", "addr:housenumber", "boundary", "amenity"))
     )
     for obj in fp:
         tags = obj.tags
-        name = tags.get("name")
+        name = record_name(tags)
         if obj.is_area():
             if tags.get("boundary") == "administrative" and name and tags.get("admin_level") in ("4", "6"):
                 try:
@@ -91,7 +101,7 @@ def main(pbf, out, country, built):
                 except RuntimeError:
                     pass
                 continue
-            if not name or "highway" in tags:
+            if name is None or (not name and tags.get("amenity") != "fuel") or "highway" in tags:
                 continue
             kind = PLACE_KINDS.get(tags.get("place")) if "place" in tags else poi_kind(tags)
             if kind is None:
@@ -103,7 +113,7 @@ def main(pbf, out, country, built):
             records.append((kind, name, tags.get("name:en"), p.y, p.x, 0))
         elif obj.is_node():
             loc = obj.location
-            if name:
+            if name is not None:
                 kind = PLACE_KINDS.get(tags.get("place")) if "place" in tags else poi_kind(tags)
                 if kind is not None:
                     pop = tags.get("population", "0")
@@ -156,12 +166,12 @@ def main(pbf, out, country, built):
         detail = [n for n in (names.get(6, {}).get(i), names.get(4, {}).get(i)) if n and n != name]
         detail = ", ".join(dict.fromkeys(detail)) or None
         rows.append((docid, name, kind, detail, round(lat, 6), round(lon, 6), cell(lat, lon)))
-        text = " ".join(t for t in (name, name_en if name_en and name_en != name else None, detail) if t)
+        text = " ".join(t for t in (name, name_en if name_en and name_en != name else None, detail) if t) if name else ""
         texts.append((docid, normalize(text)))
     db.executemany("INSERT INTO places VALUES (?,?,?,?,?,?,?)", rows)
     db.executemany("INSERT INTO search(docid, text) VALUES (?,?)", texts)
     db.execute("CREATE INDEX places_cell ON places(cell)")
-    db.executemany("INSERT INTO meta VALUES (?,?)", [("country", country), ("built", built), ("schema", "1")])
+    db.executemany("INSERT INTO meta VALUES (?,?)", [("country", country), ("built", built), ("schema", "2")])
     db.commit()
     db.execute("INSERT INTO search(search) VALUES ('optimize')")
     db.commit()
