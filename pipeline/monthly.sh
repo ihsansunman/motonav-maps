@@ -3,6 +3,8 @@
 # Türkiye'de ayrıca tamamı), rota (Valhalla; ana yollar + bölge bölge, Türkiye'de ayrıca eski tek parça) ve arama
 # (SQLite FTS4) paketlerini üretir. Yayın: publish.sh. Yükseklik paketi (Copernicus) değişmediği için yok.
 # Kullanım: COUNTRY=<kod> pipeline/monthly.sh <çalışma klasörü>   (varsayılan TR; ülkeler: pipeline/countries.json)
+# STAGES: çalışacak aşamalar (varsayılan hepsi: "map routing search summary"). Workflow aşamaları ayrı işlerde,
+# paralel çalıştırır; routing, map'in provinces/parts.json dosyasını ister. Tüm işlerde aynı DATE verilmeli.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 W=$(mkdir -p "$1" && cd "$1" && pwd)
@@ -16,6 +18,8 @@ GEOFABRIK=$(cfg geofabrik)
 WHOLE=$(cfg whole)
 LEGACY_ROUTING=$(cfg legacy_routing)
 BBOX=$(cfg bbox)
+STAGES=" ${STAGES:-map routing search summary} "
+has() { [[ "$STAGES" == *" $1 "* ]]; }
 echo "$DATE" > "$W/date"
 echo "$CC" > "$W/country"
 PMTILES_VERSION=1.31.2 # github.com/protomaps/go-pmtiles/releases
@@ -25,11 +29,15 @@ PBF="$W/$cc.osm.pbf"
 step() { echo "::group::$1 ($(date -u +%H:%M))"; }
 end() { echo "::endgroup::"; df -h "$W" | tail -1; }
 
-step "OSM (Geofabrik, $CC)"
-curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 -o "$PBF" "$GEOFABRIK"
-ls -l "$PBF"
-end
+pbf() {
+  [ -f "$PBF" ] && return
+  step "OSM (Geofabrik, $CC)"
+  curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 -o "$PBF" "$GEOFABRIK"
+  ls -l "$PBF"
+  end
+}
 
+if has map; then
 step "Harita: Protomaps derlemesinden $CC bölgeleri"
 curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 "https://github.com/protomaps/go-pmtiles/releases/download/v$PMTILES_VERSION/go-pmtiles_${PMTILES_VERSION}_Linux_x86_64.tar.gz" | tar -xz -C "$W" pmtiles
 src=""
@@ -47,7 +55,10 @@ else
   python3 "$HERE/extract-provinces.py" "$W/pmtiles" "$src" "$W/provinces" "$CC"
 fi
 end
+fi
 
+if has routing; then
+pbf
 step "Rota: Valhalla döşemeleri"
 mkdir -p "$W/valhalla"
 docker run --rm -e PBF_NAME="$(basename "$PBF")" -v "$W":/w -w /w/valhalla "$VALHALLA_IMAGE" sh -ec '
@@ -66,7 +77,10 @@ if [ "$LEGACY_ROUTING" = "True" ]; then gzip -9 -c "$W/valhalla/valhalla_tiles.t
 python3 "$HERE/split-routing.py" "$W/valhalla/valhalla_tiles.tar" "$W/provinces/parts.json" "$W/routing-split" "$CC"
 rm -f "$W/valhalla/valhalla_tiles.tar"
 end
+fi
 
+if has search; then
+pbf
 step "Arama dizini"
 docker build -q -t motonav-geocode "$HERE/geocode" >/dev/null
 docker run --rm -v "$HERE/geocode":/src:ro -v "$W":/w motonav-geocode \
@@ -74,8 +88,10 @@ docker run --rm -v "$HERE/geocode":/src:ro -v "$W":/w motonav-geocode \
 gzip -9 -c "$W/$cc-search.sqlite" > "$W/$cc-search.sqlite.gz"
 rm -f "$W/$cc-search.sqlite"
 end
+fi
 
 rm -f "$PBF"
+has summary || exit 0
 {
   echo "### MotoNav veri hattı $CC $BUILT"
   echo "| Dosya | Boyut |"; echo "|---|---|"

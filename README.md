@@ -32,6 +32,15 @@ older ones are deleted after each publish ([`pipeline/prune-releases.py`](pipeli
 3. Cuts the map from the latest [Protomaps](https://protomaps.com) daily build.
 4. Publishes the country Release, updates `regions.json` and deletes older Releases.
 
+The stages run as separate jobs so that a large country fits GitHub's 6-hour job limit:
+
+| Job | Stage (`STAGES`) | Needs |
+|---|---|---|
+| `map` | map packs | — |
+| `routing` | routing packs | `parts.json` (region boxes) from `map` |
+| `search` | search pack | — (runs alongside `map` and `routing`) |
+| `publish` | size summary, then `publish.sh` | all three; their files come over as artifacts (kept 2 days) |
+
 The app compares each pack's `built` date and offers the update.
 
 The elevation pack doesn't change and isn't rebuilt monthly; the same file is carried into each new Release. A manual run ("Run workflow") without "publish" only builds
