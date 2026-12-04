@@ -45,7 +45,7 @@ STREET_TYPES = {
     "pedestrian", "service", "track", "road", "motorway_link", "trunk_link", "primary_link", "secondary_link",
 }
 STREET_GRID_DEG = 0.015
-# Büyük ülkelerde (DE ~24 milyon kayıt) bellek sınırı: idari bölge araması ve yazma bu boyutta parçalarla.
+# Büyük ülkelerde (DE ~24 milyon kayıt) bellek sınırı: veritabanına yazma bu boyutta parçalarla.
 CHUNK = 500_000
 # Ters arama için ızgara: 0,01° (~1 km) hücre.
 CELL = 100
@@ -109,15 +109,19 @@ class Records:
 
 
 def admin_index(admins, lat, lon):
-    """Her kayıt için içinde kaldığı idari bölgenin sırası (-1: yok); noktalar parça parça sorgulanır."""
+    """Her kayıt için içinde kaldığı idari bölgenin sırası (-1: yok; çakışmada sonraki bölge).
+
+    Bölge bölge: sınır kutusundaki noktalar seçilir, hazırlanmış (indeksli) çokgenle tek seferde denenir. Nokta
+    ağacıyla `within` sorgusu çokgeni hazırlamadığı için büyük ülkede saatler sürüyordu (IT, DE).
+    """
     found = np.full(len(lat), -1, dtype=np.int32)
-    if not admins:
-        return found
-    tree = shapely.STRtree([g for _, g in admins])
-    for start in range(0, len(lat), CHUNK):
-        points = shapely.points(lon[start : start + CHUNK], lat[start : start + CHUNK])
-        idx, hit = tree.query(points, predicate="within")
-        found[idx + start] = hit
+    for j, (_, geom) in enumerate(admins):
+        x0, y0, x1, y1 = geom.bounds
+        cand = np.flatnonzero((lon >= x0) & (lon <= x1) & (lat >= y0) & (lat <= y1))
+        if cand.size:
+            shapely.prepare(geom)
+            found[cand[shapely.contains_xy(geom, lon[cand], lat[cand])]] = j
+            shapely.destroy_prepared(geom)
     return found
 
 
