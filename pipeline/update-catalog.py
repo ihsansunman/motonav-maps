@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""regions.json'da Türkiye'nin harita (tamamı + iller), rota (tek parça; ana yollar + il il) ve arama girdilerini
-aylık çıktıyla günceller.
+"""regions.json'da bir ülkenin (çalışma klasöründeki `country`) harita (TR'de tamamı + iller), rota (ana yollar + bölge
+bölge; TR'de eski tek parça) ve arama girdilerini aylık çıktıyla günceller. `available` değişmez: yeni ülke uygulama
+sürümüyle açılır (docs/europe-plan.md 5. adım).
 
 Kullanım: update-catalog.py <regions.json> <çalışma klasörü> <YYYYMMDD> <Release etiketi> <yayın klasörü>
 Tüm dosyalar tek Release'te (publish.sh), standart adlarla: <bölge>-<paket>[-tür].<uzantı>, küçük harf (tr-map.pmtiles,
@@ -38,10 +39,15 @@ def main(catalog_path, work, date, tag, release_dir):
         return {"file": name, "url": f"{REPO}/{tag}/{name}", "bytes": os.path.getsize(path), "sha256": digest or sha256(path), "built": built}
 
     catalog = json.load(open(catalog_path))
-    tr = next(c for c in catalog["countries"] if c["id"] == "TR")
-    whole = publish(os.path.join(work, f"tr-{date}.pmtiles"), "tr-map.pmtiles")
-    tr["whole"].update(whole)
-    catalog["regions"][0].update(whole)  # 0.4.x uygulamalar (katalog v1)
+    cc = open(os.path.join(work, "country")).read().strip()
+    lc = cc.lower()
+    entry = next(c for c in catalog["countries"] if c["id"] == cc)
+    have = lambda name: os.path.exists(os.path.join(work, name))  # noqa: E731
+    if have(f"{lc}-{date}.pmtiles"):  # ülkenin tek parça haritası (yalnızca TR)
+        whole = publish(os.path.join(work, f"{lc}-{date}.pmtiles"), f"{lc}-map.pmtiles")
+        entry.setdefault("whole", {}).update(whole)
+        if cc == "TR":
+            catalog["regions"][0].update(whole)  # 0.4.x uygulamalar (katalog v1)
     parts = json.load(open(os.path.join(work, "provinces", "parts.json")))
     split_path = os.path.join(work, "routing-split", "routing-parts.json")
     split = json.load(open(split_path)) if os.path.exists(split_path) else {}
@@ -59,16 +65,19 @@ def main(catalog_path, work, date, tag, release_dir):
             out["routing"] = split_entry(rid, {k: f"{v} rota verisi" if k == "tr" else f"{v} routing data" for k, v in p["name"].items()})
         return out
 
-    tr["parts"] = sorted((with_routing(p) for p in parts), key=lambda p: p["name"]["tr"])
-    if "TR-routing-base" in split:
-        tr["routing_base"] = split_entry("TR-routing-base", {"tr": "Türkiye ana yollar rota verisi", "en": "Turkey main roads routing data"})
-    tr["routing"].update(publish(os.path.join(work, "tr-routing.tar.gz"), "tr-routing.tar.gz"))
-    tr["search"].update(publish(os.path.join(work, "tr-search.sqlite.gz"), "tr-search.sqlite.gz"))
-    elevation = publish(os.path.join(work, "tr-elevation.bin.gz"), "tr-elevation.bin.gz", tr["elevation"]["sha256"])
-    tr["elevation"].update({k: v for k, v in elevation.items() if k != "built"})
+    entry["parts"] = sorted((with_routing(p) for p in parts), key=lambda p: p["name"]["tr"])
+    if f"{cc}-routing-base" in split:
+        n = entry["name"]
+        entry["routing_base"] = split_entry(f"{cc}-routing-base", {"tr": f"{n['tr']} ana yollar rota verisi", "en": f"{n['en']} main roads routing data"})
+    if have(f"{lc}-routing.tar.gz"):  # eski tek parça rota (yalnızca TR, 0.6.x)
+        entry.setdefault("routing", {}).update(publish(os.path.join(work, f"{lc}-routing.tar.gz"), f"{lc}-routing.tar.gz"))
+    entry.setdefault("search", {}).update(publish(os.path.join(work, f"{lc}-search.sqlite.gz"), f"{lc}-search.sqlite.gz"))
+    if "elevation" in entry:  # yükseklik bir kerelik üretilir; yayındaki dosya taşınır (publish.sh)
+        elevation = publish(os.path.join(work, f"{lc}-elevation.bin.gz"), f"{lc}-elevation.bin.gz", entry["elevation"]["sha256"])
+        entry["elevation"].update({k: v for k, v in elevation.items() if k != "built"})
     with open(catalog_path, "w") as f:
         f.write(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
-    print(f"regions.json: {built}, {len(parts)} il")
+    print(f"regions.json: {cc} {built}, {len(parts)} bölge")
 
 
 if __name__ == "__main__":

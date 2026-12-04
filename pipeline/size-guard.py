@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Yayından önce boyut bekçisi: yeni paketler katalogdaki (yayındaki) sürüme göre fazla büyüdüyse yayını durdurur.
+"""Yayından önce boyut bekçisi (ülke: çalışma klasöründeki `country`; ilk yayında yalnızca boyut raporlanır): yeni paketler katalogdaki (yayındaki) sürüme göre fazla büyüdüyse yayını durdurur.
 
 Kullanıcı her güncellemede bu dosyaları indirir; beklenmedik büyüme (ör. üreticiye yanlışlıkla eklenen veri) mobil
 veriyi şişirir. Sınırı aşan her paket ve toplam indirme raporlanır.
@@ -14,17 +14,20 @@ import sys
 
 
 def main(catalog_path, work, date, limit=0.20):
-    tr = next(c for c in json.load(open(catalog_path))["countries"] if c["id"] == "TR")
-    old_parts = sum(p["bytes"] for p in tr.get("parts", []))
-    old_split = tr.get("routing_base", {}).get("bytes", 0) + sum(p.get("routing", {}).get("bytes", 0) for p in tr.get("parts", []))
-    size = os.path.getsize
+    cc = open(os.path.join(work, "country")).read().strip()
+    lc = cc.lower()
+    entry = next(c for c in json.load(open(catalog_path))["countries"] if c["id"] == cc)
+    old_parts = sum(p["bytes"] for p in entry.get("parts", []))
+    old_split = entry.get("routing_base", {}).get("bytes", 0) + sum(p.get("routing", {}).get("bytes", 0) for p in entry.get("parts", []))
+    size = lambda path: os.path.getsize(path) if os.path.exists(path) else 0  # noqa: E731
     checks = [
-        ("harita (tamamı)", tr["whole"]["bytes"], size(os.path.join(work, f"tr-{date}.pmtiles"))),
-        ("harita (iller toplamı)", old_parts, sum(map(size, glob.glob(os.path.join(work, "provinces", "TR-*.pmtiles"))))),
-        ("rota (tek parça)", tr.get("routing", {}).get("bytes", 0), size(os.path.join(work, "tr-routing.tar.gz"))),
-        ("arama", tr.get("search", {}).get("bytes", 0), size(os.path.join(work, "tr-search.sqlite.gz"))),
-        ("rota (il il toplamı)", old_split, sum(map(size, glob.glob(os.path.join(work, "routing-split", "*.tar.gz"))))),
+        ("harita (tamamı)", entry.get("whole", {}).get("bytes", 0), size(os.path.join(work, f"{lc}-{date}.pmtiles"))),
+        ("harita (bölgeler toplamı)", old_parts, sum(map(size, glob.glob(os.path.join(work, "provinces", f"{cc}-*.pmtiles"))))),
+        ("rota (tek parça)", entry.get("routing", {}).get("bytes", 0), size(os.path.join(work, f"{lc}-routing.tar.gz"))),
+        ("arama", entry.get("search", {}).get("bytes", 0), size(os.path.join(work, f"{lc}-search.sqlite.gz"))),
+        ("rota (bölge bölge toplamı)", old_split, sum(map(size, glob.glob(os.path.join(work, "routing-split", "*.tar.gz"))))),
     ]
+    checks = [c for c in checks if c[1] or c[2]]  # ülkede olmayan paket (ör. tek parça harita) atlanır
     failed = False
     print("| Paket | Yayındaki | Yeni | Değişim |\n|---|---|---|---|")
     for name, old, new in checks:

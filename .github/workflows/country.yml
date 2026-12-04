@@ -1,0 +1,141 @@
+# Bir ülkenin veri hattı (monthly.yml her ülke için çağırır): harita -> rota ve arama paralel -> özet ve yayın.
+# İşler arası dosyalar ülkeye özel artifact'larla (2 gün).
+name: Ülke verisi
+on:
+  workflow_call:
+    inputs:
+      country:
+        type: string
+        required: true
+      date:
+        description: YYYYMMDD (tüm ülkelerde aynı)
+        type: string
+        required: true
+      publish:
+        type: boolean
+        default: false
+      growth_limit:
+        type: string
+        default: "0.20"
+jobs:
+  map:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Harita
+        env:
+          COUNTRY: ${{ inputs.country }}
+          DATE: ${{ inputs.date }}
+          STAGES: map
+        run: pipeline/monthly.sh "$RUNNER_TEMP/work"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: map-${{ inputs.country }}
+          path: |
+            ${{ runner.temp }}/work/
+            !${{ runner.temp }}/work/*.osm.pbf
+            !${{ runner.temp }}/work/pmtiles
+            !${{ runner.temp }}/work/valhalla
+          compression-level: 0
+          retention-days: 2
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parts-${{ inputs.country }}
+          path: ${{ runner.temp }}/work/provinces/parts.json
+          retention-days: 2
+          if-no-files-found: error
+  routing:
+    needs: map
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - name: Disk aç (runner'daki kullanılmayan araçlar)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          df -h /
+      - uses: actions/download-artifact@v4
+        with:
+          name: parts-${{ inputs.country }}
+          path: ${{ runner.temp }}/work/provinces
+      - name: Rota
+        env:
+          COUNTRY: ${{ inputs.country }}
+          DATE: ${{ inputs.date }}
+          STAGES: routing
+        run: pipeline/monthly.sh "$RUNNER_TEMP/work"
+      - name: Bölge kutularını artifact dışı bırak
+        run: rm -rf "$RUNNER_TEMP/work/provinces"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: routing-${{ inputs.country }}
+          path: |
+            ${{ runner.temp }}/work/
+            !${{ runner.temp }}/work/*.osm.pbf
+            !${{ runner.temp }}/work/pmtiles
+            !${{ runner.temp }}/work/valhalla
+          compression-level: 0
+          retention-days: 2
+          if-no-files-found: error
+  search:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - name: Disk aç (runner'daki kullanılmayan araçlar)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          df -h /
+      - name: Arama dizini
+        env:
+          COUNTRY: ${{ inputs.country }}
+          DATE: ${{ inputs.date }}
+          STAGES: search
+        run: pipeline/monthly.sh "$RUNNER_TEMP/work"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: search-${{ inputs.country }}
+          path: |
+            ${{ runner.temp }}/work/
+            !${{ runner.temp }}/work/*.osm.pbf
+            !${{ runner.temp }}/work/pmtiles
+            !${{ runner.temp }}/work/valhalla
+          compression-level: 0
+          retention-days: 2
+          if-no-files-found: error
+  publish:
+    needs: [map, routing, search]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Disk aç (runner'daki kullanılmayan araçlar)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          df -h /
+      - uses: actions/download-artifact@v4
+        with:
+          name: map-${{ inputs.country }}
+          path: ${{ runner.temp }}/work
+      - uses: actions/download-artifact@v4
+        with:
+          name: routing-${{ inputs.country }}
+          path: ${{ runner.temp }}/work
+      - uses: actions/download-artifact@v4
+        with:
+          name: search-${{ inputs.country }}
+          path: ${{ runner.temp }}/work
+      - name: Özet
+        env:
+          COUNTRY: ${{ inputs.country }}
+          DATE: ${{ inputs.date }}
+          STAGES: summary
+        run: pipeline/monthly.sh "$RUNNER_TEMP/work"
+      - name: Yayınla
+        if: inputs.publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GROWTH_LIMIT: ${{ inputs.growth_limit }}
+        run: pipeline/publish.sh "$RUNNER_TEMP/work"
