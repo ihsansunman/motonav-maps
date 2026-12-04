@@ -26,15 +26,15 @@ step() { echo "::group::$1 ($(date -u +%H:%M))"; }
 end() { echo "::endgroup::"; df -h "$W" | tail -1; }
 
 step "OSM (Geofabrik, $CC)"
-curl -fsSL -o "$PBF" "$GEOFABRIK"
+curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 -o "$PBF" "$GEOFABRIK"
 ls -l "$PBF"
 end
 
 step "Harita: Protomaps derlemesinden $CC bölgeleri"
-curl -fsSL "https://github.com/protomaps/go-pmtiles/releases/download/v$PMTILES_VERSION/go-pmtiles_${PMTILES_VERSION}_Linux_x86_64.tar.gz" | tar -xz -C "$W" pmtiles
+curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 "https://github.com/protomaps/go-pmtiles/releases/download/v$PMTILES_VERSION/go-pmtiles_${PMTILES_VERSION}_Linux_x86_64.tar.gz" | tar -xz -C "$W" pmtiles
 src=""
 for d in "$DATE" $(date -u -d "${BUILT} -1 day" +%Y%m%d) $(date -u -d "${BUILT} -2 day" +%Y%m%d); do
-  if curl -fsI "https://build.protomaps.com/$d.pmtiles" >/dev/null; then src="https://build.protomaps.com/$d.pmtiles"; break; fi
+  if curl -fsI --retry 3 --retry-all-errors --retry-delay 20 "https://build.protomaps.com/$d.pmtiles" >/dev/null; then src="https://build.protomaps.com/$d.pmtiles"; break; fi
 done
 [ -n "$src" ] || { echo "Protomaps derlemesi bulunamadı" >&2; exit 1; }
 echo "Kaynak: $src"

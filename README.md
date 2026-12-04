@@ -7,11 +7,15 @@ so maps, routing, place search and climb all work without internet.
 Each monthly run publishes **one Release per country**, tagged `<country>-<YYYY-MM-DD>` (e.g. `tr-2026-12-04`), with
 every pack in it:
 
+File names follow one pattern, all lowercase: `<region>-<pack>[-<variant>].<ext>`.
+
 | Pack | File | Content |
 |---|---|---|
-| Map, whole country | `tr-<YYYYMMDD>.pmtiles` | Vector tiles (PMTiles, z0–15) |
-| Map, per province | `TR-01.pmtiles` … `TR-81.pmtiles` | Cut at province borders |
-| Routing | `TR-01-routing.tar.gz` …, `TR-routing-base.tar.gz`, `tr-routing.tar.gz` | Valhalla 3.9.0 tiles per province, main roads, whole country |
+| Map, whole country | `tr-map.pmtiles` | Vector tiles (PMTiles, z0–15) |
+| Map, per province | `tr-01-map.pmtiles` … `tr-81-map.pmtiles` | Cut at province borders |
+| Routing, per province | `tr-01-routing.tar.gz` … `tr-81-routing.tar.gz` | Valhalla 3.9.0 local-road tiles |
+| Routing, main roads | `tr-routing-base.tar.gz` | Motorways and main roads, whole country |
+| Routing, whole country | `tr-routing.tar.gz` | All tiles in one pack (older app versions) |
 | Search | `tr-search.sqlite.gz` | Place search index (SQLite FTS4): places, POIs (incl. fuel stations), streets, addresses |
 | Elevation | `tr-elevation.bin.gz` | 90 m elevation grid (MNEL v1) for climb and elevation profile |
 

@@ -24,17 +24,16 @@ python3 "$HERE/size-guard.py" "$CATALOG" "$W" "$DATE" "${GROWTH_LIMIT:-0.20}" | 
 
 # Yükseklik aylık üretilmez: yayındaki dosya yeni Release'e taşınır (özeti katalogla doğrulanır).
 read -r ELEV_URL ELEV_SHA < <(python3 -c 'import json,sys; c=json.load(open(sys.argv[1])); e=next(x for x in c["countries"] if x["id"]==sys.argv[2])["elevation"]; print(e["url"], e["sha256"])' "$CATALOG" "$CC")
-ELEV="$W/$(basename "$ELEV_URL")"
-[ -f "$ELEV" ] || curl -fsSL -o "$ELEV" "$ELEV_URL"
+ELEV="$W/$cc-elevation.bin.gz"
+[ -f "$ELEV" ] || curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 -o "$ELEV" "$ELEV_URL"
 echo "$ELEV_SHA  $ELEV" | sha256sum -c --quiet
 
-gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Türkiye $BUILT" --notes "$NOTES" --latest
-gh release upload "$TAG" --clobber \
-  "$W/$cc-$DATE.pmtiles" "$W"/provinces/"$CC"-*.pmtiles "$W/$cc-routing.tar.gz" "$W"/routing-split/*.tar.gz \
-  "$W/$cc-search.sqlite.gz" "$ELEV"
-
+# Standart adlı yayın klasörü ve katalog (update-catalog.py): <bölge>-<paket>[-tür].<uzantı>, küçük harf.
 cp "$CATALOG" "$W/regions.previous.json"
-python3 "$HERE/update-catalog.py" "$CATALOG" "$W" "$DATE" "$TAG"
+python3 "$HERE/update-catalog.py" "$CATALOG" "$W" "$DATE" "$TAG" "$W/release"
+gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Türkiye $BUILT" --notes "$NOTES" --latest
+gh release upload "$TAG" --clobber "$W"/release/*
+
 cd "$HERE/.."
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
