@@ -3,7 +3,7 @@
 # Türkiye'de ayrıca tamamı), rota (Valhalla; ana yollar + bölge bölge, Türkiye'de ayrıca eski tek parça) ve arama
 # (SQLite FTS4) paketlerini üretir. Yayın: publish.sh. Yükseklik paketi (Copernicus) değişmediği için yok.
 # Kullanım: COUNTRY=<kod> pipeline/monthly.sh <çalışma klasörü>   (varsayılan TR; ülkeler: pipeline/countries.json)
-# STAGES: çalışacak aşamalar (varsayılan hepsi: "map routing search summary"). Workflow aşamaları ayrı işlerde,
+# STAGES: çalışacak aşamalar (varsayılan hepsi: "map routing search summary"; "osm" yalnızca PBF indirir). Workflow aşamaları ayrı işlerde,
 # paralel çalıştırır; routing, map'in provinces/parts.json dosyasını ister. Tüm işlerde aynı DATE verilmeli.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -32,10 +32,13 @@ end() { echo "::endgroup::"; df -h "$W" | tail -1; }
 pbf() {
   [ -f "$PBF" ] && return
   step "OSM (Geofabrik, $CC)"
-  curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 -o "$PBF" "$GEOFABRIK"
+  # Geofabrik bağlantıyı kısıtlayabilir: 12 deneme, 60 sn arayla (~12 dk). Workflow'da yalnızca osm işi indirir.
+  curl -fsSL --retry 12 --retry-all-errors --retry-delay 60 -o "$PBF" "$GEOFABRIK"
   ls -l "$PBF"
   end
 }
+
+if has osm; then pbf; fi
 
 if has map; then
 step "Harita: Protomaps derlemesinden $CC bölgeleri"
@@ -90,7 +93,7 @@ rm -f "$W/$cc-search.sqlite"
 end
 fi
 
-rm -f "$PBF"
+has osm || rm -f "$PBF"
 has summary || exit 0
 {
   echo "### MotoNav veri hattı $CC $BUILT"

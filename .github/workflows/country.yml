@@ -1,4 +1,5 @@
-# Bir ülkenin veri hattı (monthly.yml her ülke için çağırır): harita -> rota ve arama paralel -> özet ve yayın.
+# Bir ülkenin veri hattı (monthly.yml her ülke için çağırır): OSM indirme ve harita -> rota ve arama paralel -> yayın.
+# OSM dosyası Geofabrik'ten ülke başına bir kez iner (paralel indirmeleri kısıtlıyor), işlere artifact ile geçer.
 # İşler arası dosyalar ülkeye özel artifact'larla (2 gün).
 name: Ülke verisi
 on:
@@ -18,6 +19,24 @@ on:
         type: string
         default: "0.20"
 jobs:
+  osm:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: OSM verisi (Geofabrik, ülke başına bir kez)
+        env:
+          COUNTRY: ${{ inputs.country }}
+          DATE: ${{ inputs.date }}
+          STAGES: osm
+        run: pipeline/monthly.sh "$RUNNER_TEMP/work"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osm-${{ inputs.country }}
+          path: ${{ runner.temp }}/work/*.osm.pbf
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
   map:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
@@ -47,7 +66,7 @@ jobs:
           retention-days: 2
           if-no-files-found: error
   routing:
-    needs: map
+    needs: [osm, map]
     runs-on: ubuntu-24.04
     timeout-minutes: 345
     steps:
@@ -60,6 +79,10 @@ jobs:
         with:
           name: parts-${{ inputs.country }}
           path: ${{ runner.temp }}/work/provinces
+      - uses: actions/download-artifact@v4
+        with:
+          name: osm-${{ inputs.country }}
+          path: ${{ runner.temp }}/work
       - name: Rota
         env:
           COUNTRY: ${{ inputs.country }}
@@ -80,6 +103,7 @@ jobs:
           retention-days: 2
           if-no-files-found: error
   search:
+    needs: osm
     runs-on: ubuntu-24.04
     timeout-minutes: 345
     steps:
@@ -88,6 +112,10 @@ jobs:
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
           df -h /
+      - uses: actions/download-artifact@v4
+        with:
+          name: osm-${{ inputs.country }}
+          path: ${{ runner.temp }}/work
       - name: Arama dizini
         env:
           COUNTRY: ${{ inputs.country }}

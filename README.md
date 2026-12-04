@@ -46,9 +46,10 @@ Inside a country, the stages run as separate jobs so that a large country fits G
 
 | Job | Stage (`STAGES`) | Needs |
 |---|---|---|
+| `osm` | downloads the OSM extract once (Geofabrik limits parallel downloads) | — |
 | `map` | map packs | — |
-| `routing` | routing packs | `parts.json` (region boxes) from `map` |
-| `search` | search pack | — (runs alongside `map` and `routing`) |
+| `routing` | routing packs | OSM extract from `osm`, `parts.json` (region boxes) from `map` |
+| `search` | search pack | OSM extract from `osm` (runs alongside `routing`) |
 | `publish` | size summary, then `publish.sh` | all three; their files come over as artifacts (kept 2 days) |
 
 The app compares each pack's `built` date and offers the update.
