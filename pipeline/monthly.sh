@@ -31,9 +31,13 @@ end() { echo "::endgroup::"; df -h "$W" | tail -1; }
 
 pbf() {
   [ -f "$PBF" ] && return
-  step "OSM (Geofabrik, $CC)"
-  # Geofabrik bağlantıyı kısıtlayabilir: 12 deneme, 60 sn arayla (~12 dk). Workflow'da yalnızca osm işi indirir.
-  curl -fsSL --retry 12 --retry-all-errors --retry-delay 60 -o "$PBF" "$GEOFABRIK"
+  step "OSM ($CC)"
+  # Geofabrik bazı GitHub makinelerinin IP'sini engelliyor (bağlantı anında reddedilir): ~5 dk denenir, olmazsa aynı
+  # yoldaki OpenStreetMap France kopyası (download.openstreetmap.fr/extracts, günlük). Workflow'da yalnızca osm işi indirir.
+  if ! curl -fsSL --retry 5 --retry-all-errors --retry-delay 60 -o "$PBF" "$GEOFABRIK"; then
+    echo "::warning::Geofabrik'e ulaşılamadı, OpenStreetMap France kopyası kullanılıyor ($CC)"
+    curl -fsSL --retry 10 --retry-all-errors --retry-delay 60 -o "$PBF" "${GEOFABRIK/download.geofabrik.de/download.openstreetmap.fr/extracts}"
+  fi
   ls -l "$PBF"
   end
 }
