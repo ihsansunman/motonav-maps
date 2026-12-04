@@ -1,32 +1,44 @@
 #!/usr/bin/env bash
-# monthly.sh çıktısını yayınlar: Release'ler (tr-, tr-provinces-, tr-routing-, tr-routing-split-, tr-search-<tarih>) ve regions.json.
-# Aynı gün yeniden çalışırsa var olan Release'e üzerine yazarak yükler. Gerekli: gh (GH_TOKEN), git.
+# monthly.sh çıktısını yayınlar: ülke başına tek Release (<cc>-YYYY-MM-DD: harita, il il harita, rota, arama, yükseklik),
+# regions.json'u günceller, sonra eski Release'leri siler (yalnızca yeni ve bir önceki katalogun gösterdikleri kalır;
+# önbellekteki eski katalogla açılan uygulama bir ay daha indirebilsin). Aynı gün yeniden çalışırsa aynı Release'e
+# üzerine yazarak yükler. Gerekli: gh (GH_TOKEN), git.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 W=$(cd "$1" && pwd)
 DATE=$(cat "$W/date")
 CC=$(cat "$W/country" 2>/dev/null || echo TR)
-# Yeni ülkelerin yayını (Release adları, katalog girdisi) henüz yok: docs/europe-plan.md 2. adım ölçümünden sonra.
+# Yeni ülkelerin yayını (katalog girdisi) henüz yok: docs/europe-plan.md 2. adım ölçümünden sonra.
 [ "$CC" = "TR" ] || { echo "Yayın şimdilik yalnızca TR ($CC üretildi, yayınlanmadı)" >&2; exit 1; }
+cc=$(echo "$CC" | tr '[:upper:]' '[:lower:]')
 BUILT="${DATE:0:4}-${DATE:4:2}-${DATE:6:2}"
-ODBL="Map data © OpenStreetMap contributors, ODbL 1.0 (https://opendatacommons.org/licenses/odbl/)."
+TAG="$cc-$BUILT"
+CATALOG="$HERE/../regions.json"
+NOTES="MotoNav çevrimdışı veri, Türkiye, $BUILT: harita (tamamı ve il il), rota (Valhalla 3.9.0; tamamı, ana yollar, il il), arama dizini, yükseklik.
 
-release() { # etiket başlık dosyalar...
-  local tag=$1 title=$2; shift 2
-  gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$title" --notes "$ODBL" --latest=false
-  gh release upload "$tag" "$@" --clobber
-}
+Map data © OpenStreetMap contributors, ODbL 1.0 (https://opendatacommons.org/licenses/odbl/).
+Elevation produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+
 # Boyut bekçisi: paketler yayındakine göre fazla büyüdüyse durur (GROWTH_LIMIT, varsayılan 0.20).
-python3 "$HERE/size-guard.py" "$HERE/../regions.json" "$W" "$DATE" "${GROWTH_LIMIT:-0.20}" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"
-release "tr-$DATE" "Türkiye $BUILT" "$W/tr-$DATE.pmtiles"
-release "tr-provinces-$DATE" "Türkiye il il ($BUILT)" "$W"/provinces/TR-*.pmtiles
-release "tr-routing-$DATE" "Türkiye rota verisi $BUILT (Valhalla 3.9.0)" "$W/tr-routing.tar.gz"
-release "tr-routing-split-$DATE" "Türkiye il il rota verisi $BUILT" "$W"/routing-split/*.tar.gz
-release "tr-search-$DATE" "Türkiye arama dizini $BUILT" "$W/tr-search.sqlite.gz"
+python3 "$HERE/size-guard.py" "$CATALOG" "$W" "$DATE" "${GROWTH_LIMIT:-0.20}" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"
 
-python3 "$HERE/update-catalog.py" "$HERE/../regions.json" "$W" "$DATE"
+# Yükseklik aylık üretilmez: yayındaki dosya yeni Release'e taşınır (özeti katalogla doğrulanır).
+read -r ELEV_URL ELEV_SHA < <(python3 -c 'import json,sys; c=json.load(open(sys.argv[1])); e=next(x for x in c["countries"] if x["id"]==sys.argv[2])["elevation"]; print(e["url"], e["sha256"])' "$CATALOG" "$CC")
+ELEV="$W/$(basename "$ELEV_URL")"
+[ -f "$ELEV" ] || curl -fsSL -o "$ELEV" "$ELEV_URL"
+echo "$ELEV_SHA  $ELEV" | sha256sum -c --quiet
+
+gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Türkiye $BUILT" --notes "$NOTES" --latest
+gh release upload "$TAG" --clobber \
+  "$W/$cc-$DATE.pmtiles" "$W"/provinces/"$CC"-*.pmtiles "$W/$cc-routing.tar.gz" "$W"/routing-split/*.tar.gz \
+  "$W/$cc-search.sqlite.gz" "$ELEV"
+
+cp "$CATALOG" "$W/regions.previous.json"
+python3 "$HERE/update-catalog.py" "$CATALOG" "$W" "$DATE" "$TAG"
 cd "$HERE/.."
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 git add regions.json
 git commit -m "Katalog: aylık veri $BUILT" && git push
+
+python3 "$HERE/prune-releases.py" "$cc" "$W/regions.previous.json" "$CATALOG" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"

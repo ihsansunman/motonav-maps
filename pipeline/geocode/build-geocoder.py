@@ -13,7 +13,9 @@ import math
 import sqlite3
 import sys
 import unicodedata
+from array import array
 
+import numpy as np
 import osmium
 import shapely
 from shapely import wkb
@@ -43,6 +45,8 @@ STREET_TYPES = {
     "pedestrian", "service", "track", "road", "motorway_link", "trunk_link", "primary_link", "secondary_link",
 }
 STREET_GRID_DEG = 0.015
+# Büyük ülkelerde (DE ~24 milyon kayıt) bellek sınırı: idari bölge araması ve yazma bu boyutta parçalarla.
+CHUNK = 500_000
 # Ters arama için ızgara: 0,01° (~1 km) hücre.
 CELL = 100
 FOLD = str.maketrans({"ı": "i", "İ": "i", "I": "i", "ç": "c", "ğ": "g", "ö": "o", "ş": "s", "ü": "u"})
@@ -80,8 +84,45 @@ def record_name(tags):
     return tags.get("brand") or tags.get("operator") or ""
 
 
+class Records:
+    """Kayıtlar sütun sütun (tuple listesi yerine): 24 milyon kayıtta bellek ~5 kat az."""
+
+    def __init__(self):
+        self.kind = array("b")
+        self.name = []
+        self.name_en = {}  # seyrek: sıra -> İngilizce ad
+        self.lat = array("d")
+        self.lon = array("d")
+        self.pop = array("q")
+
+    def add(self, kind, name, name_en, lat, lon, pop=0):
+        if name_en:
+            self.name_en[len(self.name)] = name_en
+        self.kind.append(kind)
+        self.name.append(name)
+        self.lat.append(lat)
+        self.lon.append(lon)
+        self.pop.append(pop)
+
+    def __len__(self):
+        return len(self.name)
+
+
+def admin_index(admins, lat, lon):
+    """Her kayıt için içinde kaldığı idari bölgenin sırası (-1: yok); noktalar parça parça sorgulanır."""
+    found = np.full(len(lat), -1, dtype=np.int32)
+    if not admins:
+        return found
+    tree = shapely.STRtree([g for _, g in admins])
+    for start in range(0, len(lat), CHUNK):
+        points = shapely.points(lon[start : start + CHUNK], lat[start : start + CHUNK])
+        idx, hit = tree.query(points, predicate="within")
+        found[idx + start] = hit
+    return found
+
+
 def main(pbf, out, country, built):
-    records = []  # (kind, name, name_en, lat, lon, population)
+    records = Records()
     streets = {}  # norm name -> [(name, lat, lon)]
     admins = {4: [], 6: []}  # admin_level -> [(name, geometry)]
     factory = osmium.geom.WKBFactory()
@@ -110,18 +151,18 @@ def main(pbf, out, country, built):
                 p = wkb.loads(factory.create_multipolygon(obj), hex=True).representative_point()
             except (RuntimeError, shapely.errors.GEOSException):
                 continue
-            records.append((kind, name, tags.get("name:en"), p.y, p.x, 0))
+            records.add(kind, name, tags.get("name:en"), p.y, p.x)
         elif obj.is_node():
             loc = obj.location
             if name is not None:
                 kind = PLACE_KINDS.get(tags.get("place")) if "place" in tags else poi_kind(tags)
                 if kind is not None:
                     pop = tags.get("population", "0")
-                    records.append((kind, name, tags.get("name:en"), loc.lat, loc.lon, int(pop) if pop.isdigit() else 0))
+                    records.add(kind, name, tags.get("name:en"), loc.lat, loc.lon, int(pop) if pop.isdigit() else 0)
                     continue
             if "addr:housenumber" in tags and "addr:street" in tags:
                 label = f"{tags['addr:street']} {tags['addr:housenumber']}"
-                records.append((ADDRESS, label, None, loc.lat, loc.lon, 0))
+                records.add(ADDRESS, label, None, loc.lat, loc.lon)
         elif obj.is_way():
             if name and tags.get("highway") in STREET_TYPES and len(obj.nodes) > 1:
                 mid = obj.nodes[len(obj.nodes) // 2]
@@ -129,27 +170,33 @@ def main(pbf, out, country, built):
                     streets.setdefault(normalize(name), []).append((name, mid.lat, mid.lon))
             elif "addr:housenumber" in tags and "addr:street" in tags and obj.is_closed() and obj.nodes[0].location.valid():
                 n = obj.nodes[0]
-                records.append((ADDRESS, f"{tags['addr:street']} {tags['addr:housenumber']}", None, n.lat, n.lon, 0))
+                records.add(ADDRESS, f"{tags['addr:street']} {tags['addr:housenumber']}", None, n.lat, n.lon)
 
     # Aynı adlı sokak parçaları: aynı ~1,5 km'lik ızgara hücresindekiler tek kayıt (ilk parça noktası).
     for parts in streets.values():
         reps = {}
         for name, lat, lon in parts:
             reps.setdefault((math.floor(lat / STREET_GRID_DEG), math.floor(lon / STREET_GRID_DEG)), (name, lat, lon))
-        records += [(STREET, n, None, la, lo, 0) for n, la, lo in reps.values()]
+        for n, la, lo in reps.values():
+            records.add(STREET, n, None, la, lo)
+    streets = None
     print(f"records {len(records)}, provinces {len(admins[4])}, districts {len(admins[6])}", flush=True)
 
-    points = shapely.points([(r[4], r[3]) for r in records])
-    names = {}
-    for level in (6, 4):
-        if not admins[level]:
-            continue
-        tree = shapely.STRtree([g for _, g in admins[level]])
-        idx, hit = tree.query(points, predicate="within")
-        found = dict(zip(idx.tolist(), hit.tolist()))
-        names[level] = {i: admins[level][j][0] for i, j in found.items()}
+    lat = np.frombuffer(records.lat, dtype=np.float64)
+    lon = np.frombuffer(records.lon, dtype=np.float64)
+    district = admin_index(admins[6], lat, lon)
+    province = admin_index(admins[4], lat, lon)
 
-    order = sorted(range(len(records)), key=lambda i: (IMPORTANCE[records[i][0]], -records[i][5], records[i][1]))
+    # Sıra: önem, sonra nüfus (büyük önce), sonra ada göre (ad sırası numpy dışında, önem+nüfus grupları içinde).
+    importance = np.array([IMPORTANCE[k] for k in range(max(IMPORTANCE) + 1)], dtype=np.int8)[np.frombuffer(records.kind, dtype=np.int8)]
+    order = np.lexsort((-np.frombuffer(records.pop, dtype=np.int64), importance))
+    keys = np.stack((importance[order], np.frombuffer(records.pop, dtype=np.int64)[order]), axis=1)
+    bounds = np.flatnonzero(np.any(keys[1:] != keys[:-1], axis=1)) + 1
+    for a, b in zip(np.concatenate(([0], bounds)), np.concatenate((bounds, [len(order)]))):
+        group = order[a:b]
+        order[a:b] = sorted(group.tolist(), key=records.name.__getitem__)
+    keys = bounds = importance = None
+
     db = sqlite3.connect(out)
     db.executescript(
         """
@@ -160,16 +207,21 @@ def main(pbf, out, country, built):
         CREATE VIRTUAL TABLE search USING fts4(content="", text, prefix="2,3");
         """
     )
-    rows, texts = [], []
-    for docid, i in enumerate(order, start=1):
-        kind, name, name_en, lat, lon, _ = records[i]
-        detail = [n for n in (names.get(6, {}).get(i), names.get(4, {}).get(i)) if n and n != name]
-        detail = ", ".join(dict.fromkeys(detail)) or None
-        rows.append((docid, name, kind, detail, round(lat, 6), round(lon, 6), cell(lat, lon)))
-        text = " ".join(t for t in (name, name_en if name_en and name_en != name else None, detail) if t) if name else ""
-        texts.append((docid, normalize(text)))
-    db.executemany("INSERT INTO places VALUES (?,?,?,?,?,?,?)", rows)
-    db.executemany("INSERT INTO search(docid, text) VALUES (?,?)", texts)
+    def admin_name(level, found, i):
+        j = found[i]
+        return admins[level][j][0] if j >= 0 else None
+
+    for start in range(0, len(order), CHUNK):
+        rows, texts = [], []
+        for docid, i in enumerate(order[start : start + CHUNK].tolist(), start=start + 1):
+            name, name_en, la, lo = records.name[i], records.name_en.get(i), records.lat[i], records.lon[i]
+            detail = [n for n in (admin_name(6, district, i), admin_name(4, province, i)) if n and n != name]
+            detail = ", ".join(dict.fromkeys(detail)) or None
+            rows.append((docid, name, records.kind[i], detail, round(la, 6), round(lo, 6), cell(la, lo)))
+            text = " ".join(t for t in (name, name_en if name_en and name_en != name else None, detail) if t) if name else ""
+            texts.append((docid, normalize(text)))
+        db.executemany("INSERT INTO places VALUES (?,?,?,?,?,?,?)", rows)
+        db.executemany("INSERT INTO search(docid, text) VALUES (?,?)", texts)
     db.execute("CREATE INDEX places_cell ON places(cell)")
     db.executemany("INSERT INTO meta VALUES (?,?)", [("country", country), ("built", built), ("schema", "2")])
     db.commit()
@@ -177,7 +229,7 @@ def main(pbf, out, country, built):
     db.commit()
     db.execute("VACUUM")
     db.close()
-    print(f"wrote {out}: {len(rows)} places", flush=True)
+    print(f"wrote {out}: {len(order)} places", flush=True)
 
 
 if __name__ == "__main__":
