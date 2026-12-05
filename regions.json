@@ -7,10 +7,10 @@
     "tr": "Türkiye",
     "en": "Turkey"
    },
-   "file": "tr-20261120.pmtiles",
-   "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-20261120/tr-20261120.pmtiles",
-   "bytes": 1658915562,
-   "sha256": "3f3c787264ca398df9804129fa5bd30072b698973d43c5e396aa807581a7cc9d",
+   "file": "tr-map.pmtiles",
+   "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-map.pmtiles",
+   "bytes": 1661645716,
+   "sha256": "b7d07ebcc3076e44117a3587d825ae93ca2db7efdc1b1288093f29948d60c48d",
    "bbox": [
     25.5,
     35.7,
@@ -18,7 +18,7 @@
     42.2
    ],
    "maxZoom": 15,
-   "built": "2026-11-20"
+   "built": "2026-12-05"
   }
  ],
  "countries": [
@@ -30,17 +30,17 @@
    },
    "available": true,
    "whole": {
-    "file": "tr-20261120.pmtiles",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-20261120/tr-20261120.pmtiles",
-    "bytes": 1658915562,
-    "sha256": "3f3c787264ca398df9804129fa5bd30072b698973d43c5e396aa807581a7cc9d",
+    "file": "tr-map.pmtiles",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-map.pmtiles",
+    "bytes": 1661645716,
+    "sha256": "b7d07ebcc3076e44117a3587d825ae93ca2db7efdc1b1288093f29948d60c48d",
     "bbox": [
      25.5,
      35.7,
      45.0,
      42.2
     ],
-    "built": "2026-11-20",
+    "built": "2026-12-05",
     "id": "TR",
     "name": {
      "tr": "Türkiye",
@@ -54,28 +54,28 @@
       "tr": "Adana",
       "en": "Adana"
      },
-     "file": "TR-01.pmtiles",
-     "bytes": 30201652,
-     "sha256": "adb3823b13be2ca1111ff7171db5e947d3bcd19e5452f5e2fbc0a75dc97fa2d9",
+     "file": "tr-01-map.pmtiles",
+     "bytes": 30304817,
+     "sha256": "a33afbf26ece5640b8bf3f6d83e82963e1b2fadf3e51b6339ce473b49ae594ef",
      "bbox": [
       34.7697,
       36.5388,
       36.4096,
       38.4046
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-01.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-01-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-01-routing",
       "name": {
        "tr": "Adana rota verisi",
        "en": "Adana routing data"
       },
-      "file": "TR-01-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-01-routing.tar.gz",
-      "bytes": 17635262,
-      "sha256": "f193b324cad1c4cbfda0b5834252ba6c9dee3939331785add1d75918a4dadab6",
-      "built": "2026-11-20"
+      "file": "tr-01-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-01-routing.tar.gz",
+      "bytes": 17689511,
+      "sha256": "a56d22d756f10ba4f48ba6b98c8fe4c9bbd2c4c33d2fd95d3a948522bebd6d54",
+      "built": "2026-12-05"
      }
     },
     {
@@ -84,28 +84,28 @@
       "tr": "Adıyaman",
       "en": "Adıyaman"
      },
-     "file": "TR-02.pmtiles",
-     "bytes": 14424854,
-     "sha256": "8c7b5628e8537541a0442fcf981bdcef4d7ac2620a9227c0f3961cd872e845de",
+     "file": "tr-02-map.pmtiles",
+     "bytes": 14417715,
+     "sha256": "305d7795f48f5814dce5be68d198445b62f34cc40537bd2c75ae11adcba18d9e",
      "bbox": [
       37.436,
       37.4097,
       39.2633,
       38.2101
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-02.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-02-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-02-routing",
       "name": {
        "tr": "Adıyaman rota verisi",
        "en": "Adıyaman routing data"
       },
-      "file": "TR-02-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-02-routing.tar.gz",
-      "bytes": 8738173,
-      "sha256": "e7e8c209520d6fa24df12f7a393a0deb2f7c020fb7aeef60e95e64a141c05b59",
-      "built": "2026-11-20"
+      "file": "tr-02-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-02-routing.tar.gz",
+      "bytes": 8733621,
+      "sha256": "26b56472077b6a095dc71ff74f208e81ddb69170fe9773f60178862cbccf1b0b",
+      "built": "2026-12-05"
      }
     },
     {
@@ -114,28 +114,28 @@
       "tr": "Afyonkarahisar",
       "en": "Afyonkarahisar"
      },
-     "file": "TR-03.pmtiles",
-     "bytes": 17744364,
-     "sha256": "2d397942580a0d3724c407d72ce76a4b10563ba19bec69ce67d319e20b45c16a",
+     "file": "tr-03-map.pmtiles",
+     "bytes": 17791710,
+     "sha256": "2715c65a7906357d736052027ab222dad448503f1220172fc8e6632707e524a0",
      "bbox": [
       29.6589,
       37.7775,
       31.732,
       39.267
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-03.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-03-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-03-routing",
       "name": {
        "tr": "Afyonkarahisar rota verisi",
        "en": "Afyonkarahisar routing data"
       },
-      "file": "TR-03-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-03-routing.tar.gz",
-      "bytes": 13907857,
-      "sha256": "37585bc6d0518c8758ec13469fcc52f6b5de4ab5710f42307042f6f7be5f65d2",
-      "built": "2026-11-20"
+      "file": "tr-03-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-03-routing.tar.gz",
+      "bytes": 13912342,
+      "sha256": "6c566766273da066746a77976ca8b4a0d49598c28d98d476f57cbf2f287b9e92",
+      "built": "2026-12-05"
      }
     },
     {
@@ -144,28 +144,28 @@
       "tr": "Aksaray",
       "en": "Aksaray"
      },
-     "file": "TR-68.pmtiles",
-     "bytes": 7848507,
-     "sha256": "20817ae6e8f751dc5fca3d24a5a23225d2cf65a0481f9764d8eda3bd916337b1",
+     "file": "tr-68-map.pmtiles",
+     "bytes": 7849350,
+     "sha256": "1da3460edb1c45a3e853025c4a24b4233f703df3cf0b8b0becf3bc15ebc674e5",
      "bbox": [
       33.1712,
       37.9799,
       34.5006,
       39.0509
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-68.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-68-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-68-routing",
       "name": {
        "tr": "Aksaray rota verisi",
        "en": "Aksaray routing data"
       },
-      "file": "TR-68-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-68-routing.tar.gz",
-      "bytes": 6974728,
-      "sha256": "f27d8d59fc099ff17472377edd9e27631ed59cb1ecf59146651db0f4dcf37360",
-      "built": "2026-11-20"
+      "file": "tr-68-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-68-routing.tar.gz",
+      "bytes": 6975949,
+      "sha256": "cccfd19e7c5b9f8cb5d57423ec459daa8800dc5899251697a0e5c6120edfb22f",
+      "built": "2026-12-05"
      }
     },
     {
@@ -174,28 +174,28 @@
       "tr": "Amasya",
       "en": "Amasya"
      },
-     "file": "TR-05.pmtiles",
-     "bytes": 12276584,
-     "sha256": "240524913398a31a6274faac32fc7aca7f31df735209f74dc84c62251a5404f0",
+     "file": "tr-05-map.pmtiles",
+     "bytes": 12278596,
+     "sha256": "7947a7453961d8e34e5d3bcc7de692192b58fdeb3b2e37cd5db2b92e7fab0830",
      "bbox": [
       34.9788,
       40.233,
       36.5122,
       41.0776
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-05.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-05-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-05-routing",
       "name": {
        "tr": "Amasya rota verisi",
        "en": "Amasya routing data"
       },
-      "file": "TR-05-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-05-routing.tar.gz",
-      "bytes": 9118266,
-      "sha256": "09db314436f481f0a0c9efd0c407f8201afe7e6741d0b8a9e9840266a61dd62b",
-      "built": "2026-11-20"
+      "file": "tr-05-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-05-routing.tar.gz",
+      "bytes": 9122930,
+      "sha256": "e68819f3f6503f5bb83afdc3edd2da854697bb0f848991878cf2d5cbe8b1d7d0",
+      "built": "2026-12-05"
      }
     },
     {
@@ -204,28 +204,28 @@
       "tr": "Ankara",
       "en": "Ankara"
      },
-     "file": "TR-06.pmtiles",
-     "bytes": 50254620,
-     "sha256": "9c2d9e35cc00430100c8ec0fb0bf4bd9a245e034fb285ad71e6123f08f5b78ce",
+     "file": "tr-06-map.pmtiles",
+     "bytes": 50313945,
+     "sha256": "bf98d5e2bea92c9b269fd18d1ecc884b120ec4d17d932bc1d03944c97ead14f3",
      "bbox": [
       30.8361,
       38.6619,
       33.8852,
       40.7539
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-06.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-06-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-06-routing",
       "name": {
        "tr": "Ankara rota verisi",
        "en": "Ankara routing data"
       },
-      "file": "TR-06-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-06-routing.tar.gz",
-      "bytes": 28177567,
-      "sha256": "8c69c08063047bde6573483e23c7c0fec3901aff9abcf30490d8cbb61acb7ef1",
-      "built": "2026-11-20"
+      "file": "tr-06-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-06-routing.tar.gz",
+      "bytes": 28232980,
+      "sha256": "072c1859ec80d977704de48ac84019060cc1170a26f6a9673c5b29b027edac43",
+      "built": "2026-12-05"
      }
     },
     {
@@ -234,28 +234,28 @@
       "tr": "Antalya",
       "en": "Antalya"
      },
-     "file": "TR-07.pmtiles",
-     "bytes": 43506881,
-     "sha256": "4ac64efbd32615c95c19470ab65fa88b1ceb65cfdb4c38c62f9160528c50d2d8",
+     "file": "tr-07-map.pmtiles",
+     "bytes": 43653585,
+     "sha256": "f7bf1be65f000ef16cc3977f8589d95bac8a4462f286b2427e1ab609e92c187c",
      "bbox": [
       29.262,
       36.0935,
       32.6236,
       37.4261
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-07.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-07-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-07-routing",
       "name": {
        "tr": "Antalya rota verisi",
        "en": "Antalya routing data"
       },
-      "file": "TR-07-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-07-routing.tar.gz",
-      "bytes": 16886800,
-      "sha256": "5fd5045b05fcaed82864b0faf89535c15f51fccdbdf3a785aeac6eb8c9073093",
-      "built": "2026-11-20"
+      "file": "tr-07-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-07-routing.tar.gz",
+      "bytes": 17021101,
+      "sha256": "4561dc2864a8210512ef797bf01aacab7b9c6784fb6fa023f0e9e1a873cc10d0",
+      "built": "2026-12-05"
      }
     },
     {
@@ -264,28 +264,28 @@
       "tr": "Ardahan",
       "en": "Ardahan"
      },
-     "file": "TR-75.pmtiles",
-     "bytes": 6224804,
-     "sha256": "60e2b3cddcc9b9835106a049bf659420786915f238b4eb406e9c9c3f199cb6ab",
+     "file": "tr-75-map.pmtiles",
+     "bytes": 6224300,
+     "sha256": "50bcc8513900944ccc93d07630c9a5d43ed6a388b8d40536a0310c475f7cd0de",
      "bbox": [
       42.3159,
       40.6292,
       43.4741,
       41.6002
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-75.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-75-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-75-routing",
       "name": {
        "tr": "Ardahan rota verisi",
        "en": "Ardahan routing data"
       },
-      "file": "TR-75-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-75-routing.tar.gz",
-      "bytes": 1223523,
-      "sha256": "13ea6dcc3665dc66a561d27086fd36804f0adc9bd3295596ce7afcab6f034d2a",
-      "built": "2026-11-20"
+      "file": "tr-75-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-75-routing.tar.gz",
+      "bytes": 1223673,
+      "sha256": "85302f7390c97f9822e9135427f2678e019b19939906d6da4e3a0d0ccd1a4f4b",
+      "built": "2026-12-05"
      }
     },
     {
@@ -294,28 +294,28 @@
       "tr": "Artvin",
       "en": "Artvin"
      },
-     "file": "TR-08.pmtiles",
-     "bytes": 14745999,
-     "sha256": "76fb19cb54c9651f4031e13edef13cfc90fee7a606f8909fa3e7e5a2583be9cf",
+     "file": "tr-08-map.pmtiles",
+     "bytes": 14748090,
+     "sha256": "15a6f21f9ebdefe66a72a8d020a41174aeec0ca54df329075f89d50a9133192e",
      "bbox": [
       41.1293,
       40.5572,
       42.5916,
       41.5245
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-08.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-08-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-08-routing",
       "name": {
        "tr": "Artvin rota verisi",
        "en": "Artvin routing data"
       },
-      "file": "TR-08-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-08-routing.tar.gz",
-      "bytes": 2339337,
-      "sha256": "ac21ccba20233d976fbfc486b48763095ce410ed94a60a8dd11ace6cacd3c20f",
-      "built": "2026-11-20"
+      "file": "tr-08-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-08-routing.tar.gz",
+      "bytes": 2333903,
+      "sha256": "124aac50beab8026041550d152899e1ad377cb606e2c9198765b58e9c3aa7911",
+      "built": "2026-12-05"
      }
     },
     {
@@ -324,28 +324,28 @@
       "tr": "Aydın",
       "en": "Aydın"
      },
-     "file": "TR-09.pmtiles",
-     "bytes": 15889719,
-     "sha256": "35c29d707ba5f024100586591f6866f2864f2056fc297429773371f0293c6b11",
+     "file": "tr-09-map.pmtiles",
+     "bytes": 15906513,
+     "sha256": "a0f32b3f10a2a15d313eb327ccbc1183877db3a4a3b132ec6ed30b79d55751d4",
      "bbox": [
       26.9999,
       37.3229,
       28.9045,
       38.1293
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-09.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-09-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-09-routing",
       "name": {
        "tr": "Aydın rota verisi",
        "en": "Aydın routing data"
       },
-      "file": "TR-09-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-09-routing.tar.gz",
-      "bytes": 9688294,
-      "sha256": "e47b9f6b1fdb5705dfecd503a2565a00272bf7fa78c59dae07f68348f4ce40c6",
-      "built": "2026-11-20"
+      "file": "tr-09-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-09-routing.tar.gz",
+      "bytes": 9694576,
+      "sha256": "82b0f7bec89345f489ea05ae1be658ec318481b18e1b49f1f5d1b97cb6e8af7c",
+      "built": "2026-12-05"
      }
     },
     {
@@ -354,28 +354,28 @@
       "tr": "Ağrı",
       "en": "Ağrı"
      },
-     "file": "TR-04.pmtiles",
-     "bytes": 8849261,
-     "sha256": "b5ba4d0f7897283ca6e4c0bcf2a9a33462c4800934401c44d880bc2a01a7b597",
+     "file": "tr-04-map.pmtiles",
+     "bytes": 8849408,
+     "sha256": "4afef4431c03e2c408465ef04f5e81b2cfaa5845145ce48f315a4dab0151fbfc",
      "bbox": [
       42.279,
       38.9308,
       44.4871,
       40.0023
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-04.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-04-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-04-routing",
       "name": {
        "tr": "Ağrı rota verisi",
        "en": "Ağrı routing data"
       },
-      "file": "TR-04-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-04-routing.tar.gz",
-      "bytes": 3912269,
-      "sha256": "b349d979da245c6d03edd0610264ab5d60f8fe58f578960fb23f75555a2abacd",
-      "built": "2026-11-20"
+      "file": "tr-04-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-04-routing.tar.gz",
+      "bytes": 3910314,
+      "sha256": "bb9522fe365912cab68736bd34e20ed57634f8694a3922a292a012af1c4de793",
+      "built": "2026-12-05"
      }
     },
     {
@@ -384,28 +384,28 @@
       "tr": "Balıkesir",
       "en": "Balıkesir"
      },
-     "file": "TR-10.pmtiles",
-     "bytes": 44091925,
-     "sha256": "6f948027b95053740be5613262d5f0e04d3b83b52147814b45332ce9f80ecbaf",
+     "file": "tr-10-map.pmtiles",
+     "bytes": 44140630,
+     "sha256": "a92f2531bcce70d4ef478b9b50c7bd6953dd72d8f6d93716528d1a630564ecbe",
      "bbox": [
       26.5253,
       39.072,
       28.9995,
       40.6684
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-10.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-10-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-10-routing",
       "name": {
        "tr": "Balıkesir rota verisi",
        "en": "Balıkesir routing data"
       },
-      "file": "TR-10-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-10-routing.tar.gz",
-      "bytes": 18891968,
-      "sha256": "92f6758d4e2b0ddff9072173a93e7d4723c343dee87d0c38a8b3275c70c49841",
-      "built": "2026-11-20"
+      "file": "tr-10-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-10-routing.tar.gz",
+      "bytes": 18942356,
+      "sha256": "6a048f7050ab09d431a1fa7aadabb9d9e7a032575342b493c92db1e44b9c7d8b",
+      "built": "2026-12-05"
      }
     },
     {
@@ -414,28 +414,28 @@
       "tr": "Bartın",
       "en": "Bartın"
      },
-     "file": "TR-74.pmtiles",
-     "bytes": 6226183,
-     "sha256": "7ae9347f8b9411ba7e9772557ac0024e2dee6c5646d054d4b37a2f2f0cb96d6a",
+     "file": "tr-74-map.pmtiles",
+     "bytes": 6232825,
+     "sha256": "ff5eb921f1f4e071c2201dd5bffceea63d089719b0806917fd23af95ea7e6b41",
      "bbox": [
       32.0951,
       41.3029,
       32.939,
       41.8491
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-74.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-74-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-74-routing",
       "name": {
        "tr": "Bartın rota verisi",
        "en": "Bartın routing data"
       },
-      "file": "TR-74-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-74-routing.tar.gz",
-      "bytes": 1784649,
-      "sha256": "e081953e4b3d48ea2aa7efb31ab376595c53cb6d4dbdf2ad1b043dfa50cc8049",
-      "built": "2026-11-20"
+      "file": "tr-74-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-74-routing.tar.gz",
+      "bytes": 1784768,
+      "sha256": "5c52a7966c254a3e6d397a92c3ef0f58a4834741339a94ce5ee95e9e04cbf5e8",
+      "built": "2026-12-05"
      }
     },
     {
@@ -444,28 +444,28 @@
       "tr": "Batman",
       "en": "Batman"
      },
-     "file": "TR-72.pmtiles",
-     "bytes": 12067615,
-     "sha256": "6ffe5a26f8ccf8039ee347433b769ec5eeaa249c3b5fc923b5297a6286b81884",
+     "file": "tr-72-map.pmtiles",
+     "bytes": 12088520,
+     "sha256": "c1f2509beb46c2e362f4e3bc4e23d1b50574d9385bc6f781d467d4142e11eca1",
      "bbox": [
       40.9864,
       37.4936,
       41.8214,
       38.5509
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-72.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-72-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-72-routing",
       "name": {
        "tr": "Batman rota verisi",
        "en": "Batman routing data"
       },
-      "file": "TR-72-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-72-routing.tar.gz",
-      "bytes": 4150465,
-      "sha256": "ea23db31e02c81fa5da14472b8aabf71597b4c252c1c2151579fa961e6e115e0",
-      "built": "2026-11-20"
+      "file": "tr-72-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-72-routing.tar.gz",
+      "bytes": 4152969,
+      "sha256": "d4e2a2b91560bb3e36e1e1f69e89e6dd1fe1b59e964c15f01efdf9ac8ca49c02",
+      "built": "2026-12-05"
      }
     },
     {
@@ -474,28 +474,28 @@
       "tr": "Bayburt",
       "en": "Bayburt"
      },
-     "file": "TR-69.pmtiles",
-     "bytes": 4744545,
-     "sha256": "173da1f238e3094730155630e97b8c29cba847738c6df751a2e3371cdc92c598",
+     "file": "tr-69-map.pmtiles",
+     "bytes": 4744714,
+     "sha256": "1ae1a5f3c169d4507388ef18b257c1d922454b65f2491266c37b13790cdee248",
      "bbox": [
       39.663,
       39.9307,
       40.7111,
       40.5684
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-69.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-69-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-69-routing",
       "name": {
        "tr": "Bayburt rota verisi",
        "en": "Bayburt routing data"
       },
-      "file": "TR-69-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-69-routing.tar.gz",
-      "bytes": 2501028,
-      "sha256": "c35415269b914e377641ec521ac60c9249231d487b35ee7f0e801bcf84f2c466",
-      "built": "2026-11-20"
+      "file": "tr-69-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-69-routing.tar.gz",
+      "bytes": 2501607,
+      "sha256": "93ded182da8053d41cab36f9735a38580fdfa2fe934ffcfacbea52f6ebd9691c",
+      "built": "2026-12-05"
      }
     },
     {
@@ -504,28 +504,28 @@
       "tr": "Bilecik",
       "en": "Bilecik"
      },
-     "file": "TR-11.pmtiles",
-     "bytes": 10348002,
-     "sha256": "58e726a5ec277aff2e6db8b31455d8e96a1e2ae737738c49c47e76332cc6fc35",
+     "file": "tr-11-map.pmtiles",
+     "bytes": 10356713,
+     "sha256": "0456d300e86306b6236451d9df15f2cc8873262b6f4baafb21e4fe06587a5f29",
      "bbox": [
       29.7206,
       39.66,
       30.6624,
       40.5514
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-11.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-11-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-11-routing",
       "name": {
        "tr": "Bilecik rota verisi",
        "en": "Bilecik routing data"
       },
-      "file": "TR-11-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-11-routing.tar.gz",
-      "bytes": 9897140,
-      "sha256": "ee533c9233a02459991c61aae1eb61f1e7846737472d4a7d3f4fa645b60f085e",
-      "built": "2026-11-20"
+      "file": "tr-11-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-11-routing.tar.gz",
+      "bytes": 9894359,
+      "sha256": "ca9aad82a69a93417b6771ae10b6f09cb5e0a450daa253e593af2177dcc56332",
+      "built": "2026-12-05"
      }
     },
     {
@@ -534,28 +534,28 @@
       "tr": "Bingöl",
       "en": "Bingöl"
      },
-     "file": "TR-12.pmtiles",
-     "bytes": 8328223,
-     "sha256": "8056b5a0c2b489d1546561063847440cf6c354bd62c0545da2b6a061e122fec7",
+     "file": "tr-12-map.pmtiles",
+     "bytes": 8332529,
+     "sha256": "598fd38df8be4385c6f5777e726582a75af120e537c5120d69ef9e0071c99d09",
      "bbox": [
       39.9346,
       38.4767,
       41.266,
       39.565
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-12.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-12-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-12-routing",
       "name": {
        "tr": "Bingöl rota verisi",
        "en": "Bingöl routing data"
       },
-      "file": "TR-12-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-12-routing.tar.gz",
-      "bytes": 2910401,
-      "sha256": "4a319d3982056df7d92bd2f8c85496b37b067b37fb4e9a6135bfc7a5a15290b5",
-      "built": "2026-11-20"
+      "file": "tr-12-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-12-routing.tar.gz",
+      "bytes": 2916051,
+      "sha256": "aceb8f95b44b1550c283446cd0b807353f19d0c24b53dc0097bbfa9dd25ca0f5",
+      "built": "2026-12-05"
      }
     },
     {
@@ -564,28 +564,28 @@
       "tr": "Bitlis",
       "en": "Bitlis"
      },
-     "file": "TR-13.pmtiles",
-     "bytes": 7344526,
-     "sha256": "71a3148d027b0c84dd3cd777b6c14b0272cbf115c964834b320cc1d4aa0598ed",
+     "file": "tr-13-map.pmtiles",
+     "bytes": 7344844,
+     "sha256": "4cc0e406d8ad2959a34c24ff5b7d77225958a168fb494b27074489738ede54e9",
      "bbox": [
       41.4937,
       37.9692,
       43.1991,
       39.0241
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-13.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-13-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-13-routing",
       "name": {
        "tr": "Bitlis rota verisi",
        "en": "Bitlis routing data"
       },
-      "file": "TR-13-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-13-routing.tar.gz",
-      "bytes": 3347083,
-      "sha256": "a86f27464b4e14bdb7f515ad2e476510273e091069a809414fdab9ec8c75721d",
-      "built": "2026-11-20"
+      "file": "tr-13-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-13-routing.tar.gz",
+      "bytes": 3349269,
+      "sha256": "75fbd9d7b40cfb05fa3fd266c1f71e5097a082ac03cabe6c8c6b08fbe9e32bf5",
+      "built": "2026-12-05"
      }
     },
     {
@@ -594,28 +594,28 @@
       "tr": "Bolu",
       "en": "Bolu"
      },
-     "file": "TR-14.pmtiles",
-     "bytes": 15657801,
-     "sha256": "0b017bdd845845a4b951af843d7d37c8274494066e39fcb0d5d693a6f3e9434f",
+     "file": "tr-14-map.pmtiles",
+     "bytes": 15665132,
+     "sha256": "d4ccfab6d822f323e5c8f09106d7f32370248d0329aaca90ff99f1c1a786f20f",
      "bbox": [
       30.5648,
       40.0979,
       32.5958,
       41.0487
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-14.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-14-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-14-routing",
       "name": {
        "tr": "Bolu rota verisi",
        "en": "Bolu routing data"
       },
-      "file": "TR-14-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-14-routing.tar.gz",
-      "bytes": 9282897,
-      "sha256": "29f21d58bfd4ca940947f82b3a2ed66d753f74cd6fed420ae42eaf878ddb5b44",
-      "built": "2026-11-20"
+      "file": "tr-14-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-14-routing.tar.gz",
+      "bytes": 9287614,
+      "sha256": "f23a3f2242f989bdd82c77e6ee8f3f528d1edcbd18ed0dddd18313cffffca71f",
+      "built": "2026-12-05"
      }
     },
     {
@@ -624,28 +624,28 @@
       "tr": "Burdur",
       "en": "Burdur"
      },
-     "file": "TR-15.pmtiles",
-     "bytes": 8063993,
-     "sha256": "5aef6e8828d16a51932ea405dd3d3236dac6e783ff79ce806e6c3f4f660afade",
+     "file": "tr-15-map.pmtiles",
+     "bytes": 8099306,
+     "sha256": "bb7f570a42d9d0dd91ffade50d846ef2b176a33e8cac1011dee06e66522fe31f",
      "bbox": [
       29.3257,
       36.7982,
       30.9138,
       37.8462
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-15.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-15-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-15-routing",
       "name": {
        "tr": "Burdur rota verisi",
        "en": "Burdur routing data"
       },
-      "file": "TR-15-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-15-routing.tar.gz",
-      "bytes": 11523599,
-      "sha256": "1b93740985372564ab0571e635e3d0d60b37e01e4c892cfeb331d0866d900de2",
-      "built": "2026-11-20"
+      "file": "tr-15-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-15-routing.tar.gz",
+      "bytes": 11559961,
+      "sha256": "076884249c235377533094b6d983c8b1283b4b55e7339e349280a4383decb3bf",
+      "built": "2026-12-05"
      }
     },
     {
@@ -654,28 +654,28 @@
       "tr": "Bursa",
       "en": "Bursa"
      },
-     "file": "TR-16.pmtiles",
-     "bytes": 34573181,
-     "sha256": "373dbd159fcbe96d217bf80be2379eb8b2f4e66d32d6207a7a6389bec562a3e9",
+     "file": "tr-16-map.pmtiles",
+     "bytes": 34768006,
+     "sha256": "523e90c35cc406ee2cfebb203b8d093f2fdb3125a539dee6d259a32cafef5a6b",
      "bbox": [
       28.1069,
       39.5935,
       29.91,
       40.6144
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-16.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-16-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-16-routing",
       "name": {
        "tr": "Bursa rota verisi",
        "en": "Bursa routing data"
       },
-      "file": "TR-16-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-16-routing.tar.gz",
-      "bytes": 14406572,
-      "sha256": "09656abf7b2772be90eb2cb8b06ba2d8ba6af9b69742bc5dff94362a3c4cd225",
-      "built": "2026-11-20"
+      "file": "tr-16-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-16-routing.tar.gz",
+      "bytes": 14438707,
+      "sha256": "4d95f54f946e761490ae8b690ae399b9b6fe3564468caa5d8690ab3927880444",
+      "built": "2026-12-05"
      }
     },
     {
@@ -684,28 +684,28 @@
       "tr": "Denizli",
       "en": "Denizli"
      },
-     "file": "TR-20.pmtiles",
-     "bytes": 20215414,
-     "sha256": "0b71b6a4fd0eb0a52773f8e2d7a585572132be2a573d832d6ae01a1f513333a8",
+     "file": "tr-20-map.pmtiles",
+     "bytes": 20227650,
+     "sha256": "745d161ef77c0bea5d4a9d539f5c6dd5c99a65d71fcca230e19a2121e3b84016",
      "bbox": [
       28.569,
       36.8823,
       30.093,
       38.4741
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-20.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-20-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-20-routing",
       "name": {
        "tr": "Denizli rota verisi",
        "en": "Denizli routing data"
       },
-      "file": "TR-20-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-20-routing.tar.gz",
-      "bytes": 9814828,
-      "sha256": "8c76b63f97d66e37273cdaa151e96b37fbcbfbfb70f3662676e5809218ed37cc",
-      "built": "2026-11-20"
+      "file": "tr-20-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-20-routing.tar.gz",
+      "bytes": 9825962,
+      "sha256": "510fda042706c2904e2b90a8d47514e13f39e96fdd30bf4fc530a9eaaad726f4",
+      "built": "2026-12-05"
      }
     },
     {
@@ -714,28 +714,28 @@
       "tr": "Diyarbakır",
       "en": "Diyarbakır"
      },
-     "file": "TR-21.pmtiles",
-     "bytes": 31814243,
-     "sha256": "3fc070d9f891d281f1ce4085cfe7f79400f42d0214869fc16bda1c0ab7b40b69",
+     "file": "tr-21-map.pmtiles",
+     "bytes": 31870718,
+     "sha256": "0cc88520ef92e7f021de2ed7a1832fc42aff9ddfceb27b714901ec9b0f4c21af",
      "bbox": [
       39.1065,
       37.5064,
       41.3666,
       38.7146
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-21.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-21-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-21-routing",
       "name": {
        "tr": "Diyarbakır rota verisi",
        "en": "Diyarbakır routing data"
       },
-      "file": "TR-21-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-21-routing.tar.gz",
-      "bytes": 9809613,
-      "sha256": "eba9ce15735bbcc6fb392406d2a12293f7c8a29cb3d80616e2a9c2426e03eda8",
-      "built": "2026-11-20"
+      "file": "tr-21-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-21-routing.tar.gz",
+      "bytes": 9837960,
+      "sha256": "71f03149da7a5344a3fb777e6b146ab3d661a7442320a3d1e553cd998f2e6765",
+      "built": "2026-12-05"
      }
     },
     {
@@ -744,28 +744,28 @@
       "tr": "Düzce",
       "en": "Düzce"
      },
-     "file": "TR-81.pmtiles",
-     "bytes": 8209227,
-     "sha256": "2567fee14aca795bed637b9bb2005645db5d9ddb5cbec45b9cafe19bdb9165b8",
+     "file": "tr-81-map.pmtiles",
+     "bytes": 8219708,
+     "sha256": "80d29c7e06a3a38b6296704e0bf0f247b4ce84f41af33a9fa7ddcb3af5dc6851",
      "bbox": [
       30.8223,
       40.6231,
       31.8536,
       41.1158
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-81.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-81-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-81-routing",
       "name": {
        "tr": "Düzce rota verisi",
        "en": "Düzce routing data"
       },
-      "file": "TR-81-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-81-routing.tar.gz",
-      "bytes": 4031560,
-      "sha256": "55e717ac790a0e9bcb328fe7afc916c1d7ae558adec2c35bafb8802c60958406",
-      "built": "2026-11-20"
+      "file": "tr-81-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-81-routing.tar.gz",
+      "bytes": 4038017,
+      "sha256": "bd3282d1ea21236d73ffec4198d3ecbed65491a41ee053a6d9cc89dd30f6d7c3",
+      "built": "2026-12-05"
      }
     },
     {
@@ -774,28 +774,28 @@
       "tr": "Edirne",
       "en": "Edirne"
      },
-     "file": "TR-22.pmtiles",
-     "bytes": 22074611,
-     "sha256": "25a5eb2775dd2cc1bd0b49b76a3b83a18e80af7338bebd74f8054b82a0f699a7",
+     "file": "tr-22-map.pmtiles",
+     "bytes": 22118641,
+     "sha256": "828e5ace2b56fb8811b1ba55d53f250366672f5a2a97ac3a43f66035c85e3836",
      "bbox": [
       26.0364,
       40.5895,
       27.0263,
       42.0028
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-22.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-22-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-22-routing",
       "name": {
        "tr": "Edirne rota verisi",
        "en": "Edirne routing data"
       },
-      "file": "TR-22-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-22-routing.tar.gz",
-      "bytes": 7409961,
-      "sha256": "6e4dd1392a633819def947da86f367b680cfb1a4fd0b53ccafeb029fed84f079",
-      "built": "2026-11-20"
+      "file": "tr-22-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-22-routing.tar.gz",
+      "bytes": 7410936,
+      "sha256": "02b801ff887651d8f38bc92ac30f69a97833debc530fda139a12f05e5e750e8f",
+      "built": "2026-12-05"
      }
     },
     {
@@ -804,28 +804,28 @@
       "tr": "Elazığ",
       "en": "Elazığ"
      },
-     "file": "TR-23.pmtiles",
-     "bytes": 13217068,
-     "sha256": "811f1c7ebe5f0d795d8545d59b4b966559be5131e3a4ec3017c16a08b86a9a21",
+     "file": "tr-23-map.pmtiles",
+     "bytes": 13228584,
+     "sha256": "89ad975159051d42311b66bf98784767395f03952d9adf6f88035b32263155a0",
      "bbox": [
       38.3569,
       38.24,
       40.3348,
       39.1914
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-23.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-23-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-23-routing",
       "name": {
        "tr": "Elazığ rota verisi",
        "en": "Elazığ routing data"
       },
-      "file": "TR-23-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-23-routing.tar.gz",
-      "bytes": 8032750,
-      "sha256": "f49b02a89192c3a8bd42dbc61d828ae403e2522e1d7ae47a07f70d0daf599491",
-      "built": "2026-11-20"
+      "file": "tr-23-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-23-routing.tar.gz",
+      "bytes": 8036867,
+      "sha256": "1616adbe35ec925fef5c61cb605402bc81d3c839a3811a3bbd07d98a48a6beed",
+      "built": "2026-12-05"
      }
     },
     {
@@ -834,28 +834,28 @@
       "tr": "Erzincan",
       "en": "Erzincan"
      },
-     "file": "TR-24.pmtiles",
-     "bytes": 10339154,
-     "sha256": "68aae1d7a3b0e31f908559fca929f153d72e8e681238175a6cb43de2eec866d4",
+     "file": "tr-24-map.pmtiles",
+     "bytes": 10395442,
+     "sha256": "c64e0f43e504038ddd12d91d19d7bad05225e87101034f1d5c18ef360d875eb0",
      "bbox": [
       38.2773,
       39.0092,
       40.7559,
       40.0831
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-24.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-24-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-24-routing",
       "name": {
        "tr": "Erzincan rota verisi",
        "en": "Erzincan routing data"
       },
-      "file": "TR-24-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-24-routing.tar.gz",
-      "bytes": 3905598,
-      "sha256": "025d13e3708be6bdad30971fc62885f139f8c5208bcad8c2e071619fcfb38ac6",
-      "built": "2026-11-20"
+      "file": "tr-24-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-24-routing.tar.gz",
+      "bytes": 3908388,
+      "sha256": "c365649a64bf48e11cccc8954ed66cd94aa787f897141736413131c27b4f50ca",
+      "built": "2026-12-05"
      }
     },
     {
@@ -864,28 +864,28 @@
       "tr": "Erzurum",
       "en": "Erzurum"
      },
-     "file": "TR-25.pmtiles",
-     "bytes": 19751943,
-     "sha256": "bb7e2ceeb7b7b7cb85537ea589f0daf4487ba247144e76242c2d613d4ef4ee6a",
+     "file": "tr-25-map.pmtiles",
+     "bytes": 19780844,
+     "sha256": "429357f290b0c4466e8a6eefa988d06d6debf1e714b5ec9be4facbee304b3963",
      "bbox": [
       40.246,
       39.1521,
       42.6202,
       40.9908
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-25.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-25-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-25-routing",
       "name": {
        "tr": "Erzurum rota verisi",
        "en": "Erzurum routing data"
       },
-      "file": "TR-25-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-25-routing.tar.gz",
-      "bytes": 7613711,
-      "sha256": "6f9fe42384704bdc18bedcd004e4d9e19d068aa2adbe14859b50962003d9d983",
-      "built": "2026-11-20"
+      "file": "tr-25-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-25-routing.tar.gz",
+      "bytes": 7614144,
+      "sha256": "35470d7cf3256d39f92d8015e29bbf01f67921019121b173de6262064c049ff0",
+      "built": "2026-12-05"
      }
     },
     {
@@ -894,28 +894,28 @@
       "tr": "Eskişehir",
       "en": "Eskişehir"
      },
-     "file": "TR-26.pmtiles",
-     "bytes": 17309929,
-     "sha256": "6b629b2b69d65f66a99f668a71c78436921f73405bfc162ce6620735ef1b0673",
+     "file": "tr-26-map.pmtiles",
+     "bytes": 17320719,
+     "sha256": "8f4a0c14c131d482a9e587f01b922d912e18f499fa0a6d94b20817fd72e1ae50",
      "bbox": [
       29.9884,
       39.0403,
       32.0115,
       40.1873
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-26.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-26-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-26-routing",
       "name": {
        "tr": "Eskişehir rota verisi",
        "en": "Eskişehir routing data"
       },
-      "file": "TR-26-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-26-routing.tar.gz",
-      "bytes": 8790706,
-      "sha256": "9d270cd2666b8891a25d1098bd928c9be1943e2415923afb75d09efcfb69ca26",
-      "built": "2026-11-20"
+      "file": "tr-26-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-26-routing.tar.gz",
+      "bytes": 8785951,
+      "sha256": "c027e407f58d0a11af8cee50f0d7666b9fc334eba2d755eb9eb810a33b74d377",
+      "built": "2026-12-05"
      }
     },
     {
@@ -924,28 +924,28 @@
       "tr": "Gaziantep",
       "en": "Gaziantep"
      },
-     "file": "TR-27.pmtiles",
-     "bytes": 25113760,
-     "sha256": "6f26472780259bc9f4be22574ee8458a84f4f732d418e309b942371278a9675b",
+     "file": "tr-27-map.pmtiles",
+     "bytes": 25120197,
+     "sha256": "4b15bbebaa0437ad2f780a4abe0230225dbeb12cae2b1f516440f54eed1c471d",
      "bbox": [
       36.4428,
       36.7058,
       38.081,
       37.5271
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-27.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-27-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-27-routing",
       "name": {
        "tr": "Gaziantep rota verisi",
        "en": "Gaziantep routing data"
       },
-      "file": "TR-27-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-27-routing.tar.gz",
-      "bytes": 18087896,
-      "sha256": "70b21a0421372758059dce3a882fea795cdf31d001665116891a369f4c42224a",
-      "built": "2026-11-20"
+      "file": "tr-27-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-27-routing.tar.gz",
+      "bytes": 18091016,
+      "sha256": "8ffb908ca284afc20e45261b5ec8dc96deb6f99e913d62fdf548f2271b1b76c0",
+      "built": "2026-12-05"
      }
     },
     {
@@ -954,28 +954,28 @@
       "tr": "Giresun",
       "en": "Giresun"
      },
-     "file": "TR-28.pmtiles",
-     "bytes": 14288501,
-     "sha256": "447670d6f0e1a543b33153c925a46518507d041dee9794013d26761e7c6e4674",
+     "file": "tr-28-map.pmtiles",
+     "bytes": 14305426,
+     "sha256": "2f2dce9b2883e7e3db7306a7427f27862cbf7cc7d016c4fd03756d09f7800d63",
      "bbox": [
       37.9604,
       40.0458,
       39.1825,
       41.0793
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-28.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-28-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-28-routing",
       "name": {
        "tr": "Giresun rota verisi",
        "en": "Giresun routing data"
       },
-      "file": "TR-28-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-28-routing.tar.gz",
-      "bytes": 6121185,
-      "sha256": "62572e0ac122f36224b404261352f8073b03e7d6e262a50fdcdacff5e604a6f7",
-      "built": "2026-11-20"
+      "file": "tr-28-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-28-routing.tar.gz",
+      "bytes": 6125328,
+      "sha256": "94d525cbca2728c147fe9fea53cd92d910b85a523f1f1a51cf59094759c5a6d4",
+      "built": "2026-12-05"
      }
     },
     {
@@ -984,28 +984,28 @@
       "tr": "Gümüşhane",
       "en": "Gümüşhane"
      },
-     "file": "TR-29.pmtiles",
-     "bytes": 11593246,
-     "sha256": "526946a52c76d70b150593b5d6767f55c8fb950bd1055d5405329d06e15ed295",
+     "file": "tr-29-map.pmtiles",
+     "bytes": 11593587,
+     "sha256": "862900821dc186f088e4908a94b73fe97a0712d0eecbc1ef69904d27486193d8",
      "bbox": [
       38.7505,
       39.8362,
       40.1033,
       40.8373
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-29.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-29-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-29-routing",
       "name": {
        "tr": "Gümüşhane rota verisi",
        "en": "Gümüşhane routing data"
       },
-      "file": "TR-29-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-29-routing.tar.gz",
-      "bytes": 7699585,
-      "sha256": "c8c5f488f8b523774f20c4801cce2fb37dc43399d4efbb69e0374c14539423b7",
-      "built": "2026-11-20"
+      "file": "tr-29-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-29-routing.tar.gz",
+      "bytes": 7699791,
+      "sha256": "781dff389382afc2164a5656febc5badddf086cd16d92968104857f4d77b2eb3",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1014,28 +1014,28 @@
       "tr": "Hakkâri",
       "en": "Hakkâri"
      },
-     "file": "TR-30.pmtiles",
-     "bytes": 6763331,
-     "sha256": "bd574aadbb7f3c4617e82cf342a5de59065e7371a1f7cef269855a308197d238",
+     "file": "tr-30-map.pmtiles",
+     "bytes": 6785452,
+     "sha256": "10c05644a0dc2163c5dcead7064182fd069a9d9d2bce6f6b2e739ca36faadc1a",
      "bbox": [
       43.3065,
       36.9629,
       44.8148,
       37.8106
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-30.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-30-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-30-routing",
       "name": {
        "tr": "Hakkâri rota verisi",
        "en": "Hakkâri routing data"
       },
-      "file": "TR-30-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-30-routing.tar.gz",
-      "bytes": 1158980,
-      "sha256": "417faf2126a97d3512ac36e831c48202f9b07b856f6eaf156abb933e224e5655",
-      "built": "2026-11-20"
+      "file": "tr-30-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-30-routing.tar.gz",
+      "bytes": 1158993,
+      "sha256": "2f21aa195146c3ea194fc3ef69a1ba292a9961845956cfa62f86be5de504f8e5",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1044,28 +1044,28 @@
       "tr": "Hatay",
       "en": "Hatay"
      },
-     "file": "TR-31.pmtiles",
-     "bytes": 25389772,
-     "sha256": "5e3974312b2779d1031694d08968465327fb71d6af146ce733d565be6915faa1",
+     "file": "tr-31-map.pmtiles",
+     "bytes": 25425887,
+     "sha256": "bc345cd3934aa9d154a3cd25b67871761b76187a3a0524fac7edb9ec89e5b660",
      "bbox": [
       35.7802,
       35.8077,
       36.6956,
       37.0082
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-31.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-31-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-31-routing",
       "name": {
        "tr": "Hatay rota verisi",
        "en": "Hatay routing data"
       },
-      "file": "TR-31-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-31-routing.tar.gz",
-      "bytes": 11244046,
-      "sha256": "3af5405a7405e4b8c27306576233b0ab784b44cc809560a24dfba1cad00ded8a",
-      "built": "2026-11-20"
+      "file": "tr-31-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-31-routing.tar.gz",
+      "bytes": 11246662,
+      "sha256": "8bc7a13259e74548560ef96e637a44252ede7eee9c7974ef6e22a3f45b9f3649",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1074,28 +1074,28 @@
       "tr": "Isparta",
       "en": "Isparta"
      },
-     "file": "TR-32.pmtiles",
-     "bytes": 11771034,
-     "sha256": "82ed5d2f0933fedf8ca70cdc8facc9af098b2351203af51944208b7c6862908c",
+     "file": "tr-32-map.pmtiles",
+     "bytes": 11777299,
+     "sha256": "486eea4ad077a3510c92bbcaa7a1917b892b6edc550ef329418eba4a27c63382",
      "bbox": [
       30.0926,
       37.3425,
       31.5397,
       38.5091
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-32.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-32-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-32-routing",
       "name": {
        "tr": "Isparta rota verisi",
        "en": "Isparta routing data"
       },
-      "file": "TR-32-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-32-routing.tar.gz",
-      "bytes": 8703503,
-      "sha256": "15ee5131f02f74d367b2f81866f12be9282a0675164597e5f6658bb6bdf0e491",
-      "built": "2026-11-20"
+      "file": "tr-32-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-32-routing.tar.gz",
+      "bytes": 8708072,
+      "sha256": "319c01f8f438ac41e130f504912fef9b76402b24fca48b36e7aa52a59232f900",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1104,28 +1104,28 @@
       "tr": "Iğdır",
       "en": "Iğdır"
      },
-     "file": "TR-76.pmtiles",
-     "bytes": 4528552,
-     "sha256": "a7b739f42ecde51a1d51edea7e08fe81462ace57ea1af56130bf8910ffaaa4cb",
+     "file": "tr-76-map.pmtiles",
+     "bytes": 4530623,
+     "sha256": "05d67ba6c406b6cbb8783ebf1e959b2516d43a140c0ff968df63934b4da3be01",
      "bbox": [
       43.2843,
       39.6273,
       44.8177,
       40.1315
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-76.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-76-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-76-routing",
       "name": {
        "tr": "Iğdır rota verisi",
        "en": "Iğdır routing data"
       },
-      "file": "TR-76-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-76-routing.tar.gz",
-      "bytes": 1404751,
-      "sha256": "c730530d255abf1291e4eee2c3d49fbe96f996adc15c8c7b17bb038fff515a5c",
-      "built": "2026-11-20"
+      "file": "tr-76-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-76-routing.tar.gz",
+      "bytes": 1403308,
+      "sha256": "e87102394f7b0e40c426f6a0366f3c0f8c57b7de44f931dbde3c16f3d73ce012",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1134,28 +1134,28 @@
       "tr": "Kahramanmaraş",
       "en": "Kahramanmaraş"
      },
-     "file": "TR-46.pmtiles",
-     "bytes": 29417443,
-     "sha256": "0feb2eab3e1baf277042789dd0e038371b7677719cf6e52b13d75c112682d96f",
+     "file": "tr-46-map.pmtiles",
+     "bytes": 29420801,
+     "sha256": "6fa1c4a27e6d5decd142f1975236a64374c6e1daa5b8658b975f5843c15a328a",
      "bbox": [
       36.2013,
       37.181,
       37.7519,
       38.5861
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-46.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-46-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-46-routing",
       "name": {
        "tr": "Kahramanmaraş rota verisi",
        "en": "Kahramanmaraş routing data"
       },
-      "file": "TR-46-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-46-routing.tar.gz",
-      "bytes": 19900711,
-      "sha256": "3d65bd03ce108e78ccb344eafa153e4e67f60e85ff4ba89c97e12fc2ed0543d1",
-      "built": "2026-11-20"
+      "file": "tr-46-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-46-routing.tar.gz",
+      "bytes": 19913211,
+      "sha256": "f828311b3a7cdd3793b2fdc07b4f7bd2b61fece2b9fc229208fbd83d36e68df1",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1164,28 +1164,28 @@
       "tr": "Karabük",
       "en": "Karabük"
      },
-     "file": "TR-78.pmtiles",
-     "bytes": 9141423,
-     "sha256": "e78e35dee199e12af22a5dc88f9b73be46a47cab16beb8e329077432d1dcc7b7",
+     "file": "tr-78-map.pmtiles",
+     "bytes": 9142200,
+     "sha256": "a585381615654ba0b99b64d608e5f9084f7a179942c774981375e7cd00e6d783",
      "bbox": [
       31.9738,
       40.8254,
       33.1373,
       41.5879
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-78.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-78-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-78-routing",
       "name": {
        "tr": "Karabük rota verisi",
        "en": "Karabük routing data"
       },
-      "file": "TR-78-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-78-routing.tar.gz",
-      "bytes": 3942470,
-      "sha256": "2f00cc36e4a74c84cc64eb1fa579acdf57853ea21a49b422a781efd204c1bee9",
-      "built": "2026-11-20"
+      "file": "tr-78-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-78-routing.tar.gz",
+      "bytes": 3942848,
+      "sha256": "67b8b4ca36dbf3571e7aa8684c4ff596159612c88cd43d16295fb556ed353c62",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1194,28 +1194,28 @@
       "tr": "Karaman",
       "en": "Karaman"
      },
-     "file": "TR-70.pmtiles",
-     "bytes": 8201415,
-     "sha256": "2fdd9d40cf2438bee75725f991e8c6e5d3453cb3aeff1d5dca485da30a356343",
+     "file": "tr-70-map.pmtiles",
+     "bytes": 8208039,
+     "sha256": "c6b66ef3fef2a7fabdc2402e909d06f21388c1b4e57e145bc3d0a1b909b2f682",
      "bbox": [
       32.4698,
       36.4519,
       34.2592,
       37.5617
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-70.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-70-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-70-routing",
       "name": {
        "tr": "Karaman rota verisi",
        "en": "Karaman routing data"
       },
-      "file": "TR-70-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-70-routing.tar.gz",
-      "bytes": 8365898,
-      "sha256": "b6dbbb9141644d1c8ee1e3afed6447c6a885e76c762d7a6a951ab4078f6aafce",
-      "built": "2026-11-20"
+      "file": "tr-70-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-70-routing.tar.gz",
+      "bytes": 8358426,
+      "sha256": "595021390bab0dec49805b2e9db1d868653c4100030b8659909b33b9a20223fa",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1224,28 +1224,28 @@
       "tr": "Kars",
       "en": "Kars"
      },
-     "file": "TR-36.pmtiles",
-     "bytes": 9305108,
-     "sha256": "87cf44a6281d4d76340d6028b710baaa43d88b3411e30d2050f513e96657d63c",
+     "file": "tr-36-map.pmtiles",
+     "bytes": 9302269,
+     "sha256": "13fbc4081fc14bb39b30358ac2e4d32de47fa2fed209699b1d8dcdcab0e9f87b",
      "bbox": [
       42.1007,
       39.9346,
       43.7483,
       41.0965
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-36.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-36-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-36-routing",
       "name": {
        "tr": "Kars rota verisi",
        "en": "Kars routing data"
       },
-      "file": "TR-36-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-36-routing.tar.gz",
-      "bytes": 2238672,
-      "sha256": "787f35d1c4d6e0bc924c37fa720075f704bf4d537b201347556f01eb3c4cf0c7",
-      "built": "2026-11-20"
+      "file": "tr-36-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-36-routing.tar.gz",
+      "bytes": 2235789,
+      "sha256": "52ca33a38f2ab232c838e4e2520638adbad8cfd17aaeac77269e244b71075cf0",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1254,28 +1254,28 @@
       "tr": "Kastamonu",
       "en": "Kastamonu"
      },
-     "file": "TR-37.pmtiles",
-     "bytes": 25272103,
-     "sha256": "f4dd6b179b2657b1805780e7585c55366c2c84a951405b815d73734f765ba7ea",
+     "file": "tr-37-map.pmtiles",
+     "bytes": 25272695,
+     "sha256": "0e755bdfcc2c5f0ac7692a8e6a08fb5baba66499e81cb64b33e1f6d2e86c4394",
      "bbox": [
       32.7468,
       40.8197,
       34.6068,
       42.0196
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-37.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-37-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-37-routing",
       "name": {
        "tr": "Kastamonu rota verisi",
        "en": "Kastamonu routing data"
       },
-      "file": "TR-37-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-37-routing.tar.gz",
-      "bytes": 6675201,
-      "sha256": "86f82d5b5edf5c2c132ba37bae46ac5ce8732a163339aa9e70f9a86f28541c51",
-      "built": "2026-11-20"
+      "file": "tr-37-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-37-routing.tar.gz",
+      "bytes": 6676110,
+      "sha256": "3b16ab98560a38859f9ebb70514a95a7c1e3c8117d51c16cf1dfe96cb2585581",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1284,28 +1284,28 @@
       "tr": "Kayseri",
       "en": "Kayseri"
      },
-     "file": "TR-38.pmtiles",
-     "bytes": 61031318,
-     "sha256": "c6a7b1276b138141014ae1e2590d452899326594c3327de463d8d3a6bef1768e",
+     "file": "tr-38-map.pmtiles",
+     "bytes": 61041802,
+     "sha256": "2e81f7a52c110d2dc140b591177205859446cb4fd1c2795eea03e14978e20c35",
      "bbox": [
       34.8469,
       37.6914,
       36.9598,
       39.3223
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-38.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-38-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-38-routing",
       "name": {
        "tr": "Kayseri rota verisi",
        "en": "Kayseri routing data"
       },
-      "file": "TR-38-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-38-routing.tar.gz",
-      "bytes": 18140944,
-      "sha256": "73c42b0c7c57535def40043d8110e1d581c6a6507fe6ec4cb9fa33e67437ab4d",
-      "built": "2026-11-20"
+      "file": "tr-38-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-38-routing.tar.gz",
+      "bytes": 18159330,
+      "sha256": "c3adf387767f4c11932bbc5fa074fa76a9abc469939d317bdd1ff37fe543f3f4",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1314,28 +1314,28 @@
       "tr": "Kilis",
       "en": "Kilis"
      },
-     "file": "TR-79.pmtiles",
-     "bytes": 5147219,
-     "sha256": "f8cd04f4844b1847ce9f656246d9ddec4cb728a9b29a3a6c0b51a6f3e2afedaf",
+     "file": "tr-79-map.pmtiles",
+     "bytes": 5156502,
+     "sha256": "31c24d667b8fffcd22a360b118295479b77d58d5aad92f85a5b08c5f50041deb",
      "bbox": [
       36.7124,
       36.6327,
       37.5727,
       37.0346
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-79.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-79-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-79-routing",
       "name": {
        "tr": "Kilis rota verisi",
        "en": "Kilis routing data"
       },
-      "file": "TR-79-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-79-routing.tar.gz",
-      "bytes": 8462459,
-      "sha256": "84c3b6fb7eda1b6d9ac2e27d9086f25d83642b810d09cc9d4d97f6a03edcad3a",
-      "built": "2026-11-20"
+      "file": "tr-79-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-79-routing.tar.gz",
+      "bytes": 8458947,
+      "sha256": "ea8562e521e65b8a5ba579f57b5a132b257db052f25151a94c59ebf4f34e0f16",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1344,28 +1344,28 @@
       "tr": "Kocaeli",
       "en": "Kocaeli"
      },
-     "file": "TR-41.pmtiles",
-     "bytes": 21547202,
-     "sha256": "34491fca33bb0712c7a6707c9115d9f79b1b3af93f4b23acabc91ca492010d65",
+     "file": "tr-41-map.pmtiles",
+     "bytes": 21559156,
+     "sha256": "6bb3d7c5c39f6399fb2cff12da3932bbe0e62f66a93339c9dfe56ceedfcd47be",
      "bbox": [
       29.3334,
       40.5248,
       30.3671,
       41.2172
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-41.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-41-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-41-routing",
       "name": {
        "tr": "Kocaeli rota verisi",
        "en": "Kocaeli routing data"
       },
-      "file": "TR-41-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-41-routing.tar.gz",
-      "bytes": 15235074,
-      "sha256": "bafe8ce13cd7cada91b252b30acaac7f690e252e0070e9c380b76d8d4004312e",
-      "built": "2026-11-20"
+      "file": "tr-41-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-41-routing.tar.gz",
+      "bytes": 15243836,
+      "sha256": "667626e988d1d51a20cab02ff907f26180bb3b64aab14e7a58bf57b78d206f79",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1374,28 +1374,28 @@
       "tr": "Konya",
       "en": "Konya"
      },
-     "file": "TR-42.pmtiles",
-     "bytes": 37488528,
-     "sha256": "80f9acde4a5a8ba261a3bbf701bbef7e34e0378c7be8908b17ff70883bd419cb",
+     "file": "tr-42-map.pmtiles",
+     "bytes": 37515859,
+     "sha256": "29a78ba2d4b0b529d0e1db5d64b1075f440cac220bf35c5dcc5e2945bb69366d",
      "bbox": [
       31.2586,
       36.7514,
       34.4365,
       39.3049
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-42.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-42-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-42-routing",
       "name": {
        "tr": "Konya rota verisi",
        "en": "Konya routing data"
       },
-      "file": "TR-42-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-42-routing.tar.gz",
-      "bytes": 21857496,
-      "sha256": "328114fddbada60fe00314a23fc1f99c5eb8cc6dafce3d6f22102e140f8b0339",
-      "built": "2026-11-20"
+      "file": "tr-42-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-42-routing.tar.gz",
+      "bytes": 21875740,
+      "sha256": "d4065c9a7f31c25a39e458112bb1d16b63861dd11e41de6fb0ab869ef9b1783e",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1404,28 +1404,28 @@
       "tr": "Kütahya",
       "en": "Kütahya"
      },
-     "file": "TR-43.pmtiles",
-     "bytes": 18307557,
-     "sha256": "5b5c3caedff50fc96b69f395f7c154f0c2d29aaa3059e39db02c581367a45cb0",
+     "file": "tr-43-map.pmtiles",
+     "bytes": 18320864,
+     "sha256": "94b3581d5e70b796268be2e2246f9d8a4b827c20a31a0b02a9603769b03584d1",
      "bbox": [
       28.6086,
       38.7914,
       30.4462,
       39.8789
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-43.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-43-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-43-routing",
       "name": {
        "tr": "Kütahya rota verisi",
        "en": "Kütahya routing data"
       },
-      "file": "TR-43-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-43-routing.tar.gz",
-      "bytes": 6727885,
-      "sha256": "70b6801e66953a55699c26f5307fbbfa568ac7d406feb9809b58eb93afb1445d",
-      "built": "2026-11-20"
+      "file": "tr-43-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-43-routing.tar.gz",
+      "bytes": 6724093,
+      "sha256": "376a96d64d5d49b274da79268374e83ab238ede010e8597ee1efdd6c6c40182e",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1434,28 +1434,28 @@
       "tr": "Kırklareli",
       "en": "Kırklareli"
      },
-     "file": "TR-39.pmtiles",
-     "bytes": 20269969,
-     "sha256": "f2579e3865dcb6d740561a0371c6fb9f868a7ad1134bdfe786092e1eb6549142",
+     "file": "tr-39-map.pmtiles",
+     "bytes": 20288122,
+     "sha256": "a3eb2ab151cd42c509c28909b4965843b6e426d4fce078e6c107912da3dc1596",
      "bbox": [
       26.8841,
       41.2171,
       28.1468,
       42.1048
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-39.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-39-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-39-routing",
       "name": {
        "tr": "Kırklareli rota verisi",
        "en": "Kırklareli routing data"
       },
-      "file": "TR-39-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-39-routing.tar.gz",
-      "bytes": 12059983,
-      "sha256": "44a4d666e4ebc13e2631e59bfad12ca6a5c591e1409694e7614aa08e8ec1a15d",
-      "built": "2026-11-20"
+      "file": "tr-39-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-39-routing.tar.gz",
+      "bytes": 12065974,
+      "sha256": "4d45fc871923537e2a64b97934640ddf4fee801fed2a7f06ac63c704abf9a0fd",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1464,28 +1464,28 @@
       "tr": "Kırıkkale",
       "en": "Kırıkkale"
      },
-     "file": "TR-71.pmtiles",
-     "bytes": 5482757,
-     "sha256": "15ca2906ceae9967a3c838d2249be7f6886be357091a05b697fb71fb393d3138",
+     "file": "tr-71-map.pmtiles",
+     "bytes": 5483004,
+     "sha256": "026467361effc49b4bec72f449c06634c56e16a16fe4ad73604ab704e8a1dde5",
      "bbox": [
       33.1861,
       39.3952,
       34.2081,
       40.3349
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-71.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-71-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-71-routing",
       "name": {
        "tr": "Kırıkkale rota verisi",
        "en": "Kırıkkale routing data"
       },
-      "file": "TR-71-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-71-routing.tar.gz",
-      "bytes": 4161587,
-      "sha256": "3eabb93b96e028fcd19e65d6db74581f37f5afd1eb0f5b85a89a3e3b72ad39f4",
-      "built": "2026-11-20"
+      "file": "tr-71-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-71-routing.tar.gz",
+      "bytes": 4161740,
+      "sha256": "b2bf6612b744c7c76796a9281d1a9e1642a25ec874e4537d36892ed27c38fe13",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1494,28 +1494,28 @@
       "tr": "Kırşehir",
       "en": "Kırşehir"
      },
-     "file": "TR-40.pmtiles",
-     "bytes": 6587420,
-     "sha256": "0f550d1b5d26223e039d02e8971d7e8f921da1d5fbba597b3379c365efd37571",
+     "file": "tr-40-map.pmtiles",
+     "bytes": 6588445,
+     "sha256": "91d09d6041ed74ebf01831ae989f1271c6e8192dec4db39ff7cce91f1da13bea",
      "bbox": [
       33.4063,
       38.8199,
       34.7048,
       39.7988
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-40.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-40-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-40-routing",
       "name": {
        "tr": "Kırşehir rota verisi",
        "en": "Kırşehir routing data"
       },
-      "file": "TR-40-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-40-routing.tar.gz",
-      "bytes": 4166139,
-      "sha256": "df46c7759a78e718d1475605547c2bafcc6b370eb07974c11f1b47d251a260dd",
-      "built": "2026-11-20"
+      "file": "tr-40-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-40-routing.tar.gz",
+      "bytes": 4168608,
+      "sha256": "56d2f179ebbb9322fef00cd348293742193074e541c864c8c0a95b658fe413a7",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1524,28 +1524,28 @@
       "tr": "Malatya",
       "en": "Malatya"
      },
-     "file": "TR-44.pmtiles",
-     "bytes": 18557053,
-     "sha256": "7846205a86395906494f76061b6c42f00ead1fc12a530f4051cc75a62dae9152",
+     "file": "tr-44-map.pmtiles",
+     "bytes": 18579177,
+     "sha256": "3e6fedb0e0397bac05a86ef50ea237b8d23883bfcd335946ecf56c4255717911",
      "bbox": [
       37.2608,
       37.8666,
       39.1514,
       39.1528
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-44.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-44-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-44-routing",
       "name": {
        "tr": "Malatya rota verisi",
        "en": "Malatya routing data"
       },
-      "file": "TR-44-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-44-routing.tar.gz",
-      "bytes": 9976652,
-      "sha256": "6a7975765c65d19bf3b0cd769ca0be18c9383ecb811eb4526693e2a040578fe7",
-      "built": "2026-11-20"
+      "file": "tr-44-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-44-routing.tar.gz",
+      "bytes": 9966607,
+      "sha256": "5403764826f7863d3e1f5b962e3aab9a3286d29bae3885462b8de8e08fd73a49",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1554,28 +1554,28 @@
       "tr": "Manisa",
       "en": "Manisa"
      },
-     "file": "TR-45.pmtiles",
-     "bytes": 25629789,
-     "sha256": "604cd2bb24f8d4ba3a208cffd825abdaf45bf4b1fc0045a599ed5c3a55d9b2d4",
+     "file": "tr-45-map.pmtiles",
+     "bytes": 25632893,
+     "sha256": "6303e5e98ada860d983453bc8b88d6b56ca415586c9f504165d377698cb9d171",
      "bbox": [
       27.1125,
       38.0853,
       29.1356,
       39.4071
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-45.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-45-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-45-routing",
       "name": {
        "tr": "Manisa rota verisi",
        "en": "Manisa routing data"
       },
-      "file": "TR-45-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-45-routing.tar.gz",
-      "bytes": 18776623,
-      "sha256": "1e0eda9e7c82d0b8e394676275bfc66c5ff9d1af02c424c9049926496fb2bbf9",
-      "built": "2026-11-20"
+      "file": "tr-45-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-45-routing.tar.gz",
+      "bytes": 18803837,
+      "sha256": "1ddc90333b85d58b30f5ec91a7696f55ea59be13dba0224a7b29c6a8c972afc1",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1584,28 +1584,28 @@
       "tr": "Mardin",
       "en": "Mardin"
      },
-     "file": "TR-47.pmtiles",
-     "bytes": 15488116,
-     "sha256": "c2e420d2d377fd56e3ea05c33ef849e166c1e59a2bea68fc7e28e216f3f0aa81",
+     "file": "tr-47-map.pmtiles",
+     "bytes": 15506508,
+     "sha256": "f37665f218a9f5dcf7b3ddb8e29c342b92b958a07399930a2b4a25b45cc90f20",
      "bbox": [
       39.8848,
       36.9114,
       41.8972,
       37.7364
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-47.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-47-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-47-routing",
       "name": {
        "tr": "Mardin rota verisi",
        "en": "Mardin routing data"
       },
-      "file": "TR-47-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-47-routing.tar.gz",
-      "bytes": 3426314,
-      "sha256": "6a7be0ddcfd9fbfdaed02f854a6dd9f18331a223ae6269e50f949471da89aed4",
-      "built": "2026-11-20"
+      "file": "tr-47-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-47-routing.tar.gz",
+      "bytes": 3440117,
+      "sha256": "7b3de3e8d55b61221e25b40bbf14e2fbf207406db8456e569eb00fd21dffeb75",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1614,28 +1614,28 @@
       "tr": "Mersin",
       "en": "Mersin"
      },
-     "file": "TR-33.pmtiles",
-     "bytes": 26881536,
-     "sha256": "0f229faeea21b7fa1b47c41f176d196379f9807ce9b7b42b6de6ebc2674805bf",
+     "file": "tr-33-map.pmtiles",
+     "bytes": 26892690,
+     "sha256": "1edec9019167fdad7798371ebc5766f829490d5fa5403733050239e419502e38",
      "bbox": [
       32.5109,
       36.0168,
       35.1516,
       37.4356
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-33.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-33-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-33-routing",
       "name": {
        "tr": "Mersin rota verisi",
        "en": "Mersin routing data"
       },
-      "file": "TR-33-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-33-routing.tar.gz",
-      "bytes": 11365610,
-      "sha256": "168ba19f6c136f69c9cacaee61f7fb690a376942419a996b68368daf71815ada",
-      "built": "2026-11-20"
+      "file": "tr-33-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-33-routing.tar.gz",
+      "bytes": 11377287,
+      "sha256": "4b41ba2ed76bfffb12324323167ae3859f250ad9f6511597baea03025be972bc",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1644,28 +1644,28 @@
       "tr": "Muğla",
       "en": "Muğla"
      },
-     "file": "TR-48.pmtiles",
-     "bytes": 24614244,
-     "sha256": "7920034f9ff878a04a8834545fc453e8f65e7c95c0c5c77a3376dcfd08c6df43",
+     "file": "tr-48-map.pmtiles",
+     "bytes": 24829894,
+     "sha256": "418ee6eee6dc68681d98f253372ce75d4f09a2eb342c6d0f8b42ea2268b9e28d",
      "bbox": [
       27.1495,
       36.2932,
       29.7718,
       37.6007
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-48.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-48-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-48-routing",
       "name": {
        "tr": "Muğla rota verisi",
        "en": "Muğla routing data"
       },
-      "file": "TR-48-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-48-routing.tar.gz",
-      "bytes": 12195545,
-      "sha256": "eadbff6c264620ea01e65f2d2f78752ea94e00b09ff18fb9dad3cbedb5b90c97",
-      "built": "2026-11-20"
+      "file": "tr-48-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-48-routing.tar.gz",
+      "bytes": 12279181,
+      "sha256": "fd47dba49ece3442e631da4794bab514d409e15925dbee031f1d14431e3b3a0a",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1674,28 +1674,28 @@
       "tr": "Muş",
       "en": "Muş"
      },
-     "file": "TR-49.pmtiles",
-     "bytes": 7170917,
-     "sha256": "90cdbd9f5ef9b9a60094a9fa4b85715f703ad78b50364ad46ab87dc712960735",
+     "file": "tr-49-map.pmtiles",
+     "bytes": 7179347,
+     "sha256": "312e372878b93c8dec0bd502fc896cc4956e145051d6ba4bbdfa4ffb4e3fed28",
      "bbox": [
       41.1045,
       38.4833,
       42.7126,
       39.5382
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-49.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-49-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-49-routing",
       "name": {
        "tr": "Muş rota verisi",
        "en": "Muş routing data"
       },
-      "file": "TR-49-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-49-routing.tar.gz",
-      "bytes": 2409773,
-      "sha256": "7a56efb50ec1621934297ff5e41d160b676263f1e7bb6e0ba17147779ffe5fb0",
-      "built": "2026-11-20"
+      "file": "tr-49-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-49-routing.tar.gz",
+      "bytes": 2412228,
+      "sha256": "c3529918f1ac8a896bc420036a40dcae2b0def4f278d24f8b54a5fa7652c5058",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1704,28 +1704,28 @@
       "tr": "Nevşehir",
       "en": "Nevşehir"
      },
-     "file": "TR-50.pmtiles",
-     "bytes": 9992456,
-     "sha256": "93f16a2034f29ecf0ab98d97cdd647b06441d18171c0c8d2d36e04fdaa223958",
+     "file": "tr-50-map.pmtiles",
+     "bytes": 9993990,
+     "sha256": "076716bcb8f213bdcac56f824fe7f44c0f4401e613162abbea6e4bdbfb3c4e5c",
      "bbox": [
       34.2388,
       38.2812,
       35.1664,
       39.3836
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-50.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-50-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-50-routing",
       "name": {
        "tr": "Nevşehir rota verisi",
        "en": "Nevşehir routing data"
       },
-      "file": "TR-50-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-50-routing.tar.gz",
-      "bytes": 5908681,
-      "sha256": "4dc291a492796dc9752e95f09d525f2d36eca9a336d73056a3036588efe22788",
-      "built": "2026-11-20"
+      "file": "tr-50-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-50-routing.tar.gz",
+      "bytes": 5910247,
+      "sha256": "a2732dd5dd3644ae97566e62c3d6c58cf26d63ca0d24a9bd9cfd57531bff222e",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1734,28 +1734,28 @@
       "tr": "Niğde",
       "en": "Niğde"
      },
-     "file": "TR-51.pmtiles",
-     "bytes": 8484017,
-     "sha256": "55ec2b3ac60de27b03833759e10d19e9e75162d3e112a3a9465a694e23f42dc6",
+     "file": "tr-51-map.pmtiles",
+     "bytes": 8487075,
+     "sha256": "b4afef9b6b0db6e626b263f2da1c1e5189824887c628518709ca2da497aecf95",
      "bbox": [
       33.9755,
       37.3314,
       35.3111,
       38.3887
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-51.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-51-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-51-routing",
       "name": {
        "tr": "Niğde rota verisi",
        "en": "Niğde routing data"
       },
-      "file": "TR-51-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-51-routing.tar.gz",
-      "bytes": 7572912,
-      "sha256": "ff8cc2918544396754ae014fd467076b0411902f23b435ede41f3f3c61fdfbc2",
-      "built": "2026-11-20"
+      "file": "tr-51-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-51-routing.tar.gz",
+      "bytes": 7574914,
+      "sha256": "74db34eceb0ca028d2ee9a58ad49b104f2988d175504b8ac9f24f6b82852e339",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1764,28 +1764,28 @@
       "tr": "Ordu",
       "en": "Ordu"
      },
-     "file": "TR-52.pmtiles",
-     "bytes": 19423715,
-     "sha256": "4623689c468d00dd5b83c77a6dc54716bcfcf0bd616fabbb16a4126207778e64",
+     "file": "tr-52-map.pmtiles",
+     "bytes": 19439248,
+     "sha256": "32e1904395e8540d0408e12ed638aa67ac8882c5f72a2653f3b77ec2f0ef1d57",
      "bbox": [
       36.6824,
       40.3258,
       38.116,
       41.1476
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-52.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-52-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-52-routing",
       "name": {
        "tr": "Ordu rota verisi",
        "en": "Ordu routing data"
       },
-      "file": "TR-52-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-52-routing.tar.gz",
-      "bytes": 7577538,
-      "sha256": "de8a8041ff87a08276c405b43ebfe79b1e5c48f18fd06d0f0eb01ff9b16a4534",
-      "built": "2026-11-20"
+      "file": "tr-52-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-52-routing.tar.gz",
+      "bytes": 7583953,
+      "sha256": "4f6b364af3dfcfe893c5eb03187ad40f2f90b8fde6a15f25c4462e56e360d164",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1794,28 +1794,28 @@
       "tr": "Osmaniye",
       "en": "Osmaniye"
      },
-     "file": "TR-80.pmtiles",
-     "bytes": 13852854,
-     "sha256": "33d777a52ec1aa5f0c784de186e89ceda1b7541a42df7c4df09788141baeed83",
+     "file": "tr-80-map.pmtiles",
+     "bytes": 13864983,
+     "sha256": "3580b40a05f0417c653c52f261d052112f1344c4f375639e48b45e085144b608",
      "bbox": [
       35.8765,
       36.9297,
       36.6965,
       37.7498
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-80.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-80-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-80-routing",
       "name": {
        "tr": "Osmaniye rota verisi",
        "en": "Osmaniye routing data"
       },
-      "file": "TR-80-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-80-routing.tar.gz",
-      "bytes": 5945164,
-      "sha256": "359d7793448cc1ae3c17d2515c247450e80fda6b97ea412e7b9f48eb43a1968b",
-      "built": "2026-11-20"
+      "file": "tr-80-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-80-routing.tar.gz",
+      "bytes": 5952098,
+      "sha256": "bd76d7270f5ce73aaa59a8782a32db11a43995dd740088994d12054dfd576b5b",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1824,28 +1824,28 @@
       "tr": "Rize",
       "en": "Rize"
      },
-     "file": "TR-53.pmtiles",
-     "bytes": 12695732,
-     "sha256": "1740b53f15b371dd07c87f4f845d3c4006b9a7d6cdebb262e5c1f4061e912da0",
+     "file": "tr-53-map.pmtiles",
+     "bytes": 12698972,
+     "sha256": "d6fe543083519707c068dba358c05bdd9a4f04dcd7a52fb1e1a2fbca13fe7e92",
      "bbox": [
       40.3298,
       40.516,
       41.3758,
       41.3243
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-53.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-53-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-53-routing",
       "name": {
        "tr": "Rize rota verisi",
        "en": "Rize routing data"
       },
-      "file": "TR-53-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-53-routing.tar.gz",
-      "bytes": 3252536,
-      "sha256": "a8b38967d73b20dc0a0fc4e3ee20c0bf0acb87a68b32cfd58ccd0f8b4651830c",
-      "built": "2026-11-20"
+      "file": "tr-53-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-53-routing.tar.gz",
+      "bytes": 3257367,
+      "sha256": "a0cd4206f6f770f74705a1fed4933c70847134912991d448b23fdab88c1de639",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1854,28 +1854,28 @@
       "tr": "Sakarya",
       "en": "Sakarya"
      },
-     "file": "TR-54.pmtiles",
-     "bytes": 15505789,
-     "sha256": "79ff271d450992dcc6a74fa8671646e7a8afcdfddfc82a00003c8437d95e51c7",
+     "file": "tr-54-map.pmtiles",
+     "bytes": 15542204,
+     "sha256": "bea8d21bd8741b6ee6d69c3a9e9acdb5537f0b83cac6c22557aa391212cf5758",
      "bbox": [
       29.967,
       40.2861,
       31.0125,
       41.1792
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-54.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-54-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-54-routing",
       "name": {
        "tr": "Sakarya rota verisi",
        "en": "Sakarya routing data"
       },
-      "file": "TR-54-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-54-routing.tar.gz",
-      "bytes": 12400616,
-      "sha256": "258eaf47c4a9b1cefa43d80a7f1eee34f78e89da4b6f2cd0aac60af3f508fb6d",
-      "built": "2026-11-20"
+      "file": "tr-54-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-54-routing.tar.gz",
+      "bytes": 12404017,
+      "sha256": "6919e6b191b42b60669e526cb283d7655492d8ca25a2952d2738ed93f26425a1",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1884,28 +1884,28 @@
       "tr": "Samsun",
       "en": "Samsun"
      },
-     "file": "TR-55.pmtiles",
-     "bytes": 28786556,
-     "sha256": "be854c9e47c7464bad2fd8654caae9a9ec9d21793829fa981b5abed074cb288d",
+     "file": "tr-55-map.pmtiles",
+     "bytes": 28807307,
+     "sha256": "e8f4cb48aea074b87c7901142355dbe554598b150e9170ced21271d02eacb215",
      "bbox": [
       34.8787,
       40.822,
       37.1699,
       41.7379
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-55.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-55-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-55-routing",
       "name": {
        "tr": "Samsun rota verisi",
        "en": "Samsun routing data"
       },
-      "file": "TR-55-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-55-routing.tar.gz",
-      "bytes": 10084626,
-      "sha256": "ecd3e64fd743298ba192e14950c69d5fa476276062b0ee5f97b6b67872854a3d",
-      "built": "2026-11-20"
+      "file": "tr-55-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-55-routing.tar.gz",
+      "bytes": 10090490,
+      "sha256": "8e282e2170b1fb12a9abf17016a7d496a334a013dccfa6b2e68eff7153c8c7a6",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1914,28 +1914,28 @@
       "tr": "Siirt",
       "en": "Siirt"
      },
-     "file": "TR-56.pmtiles",
-     "bytes": 7280916,
-     "sha256": "69a0c82bc3ed8f5202a74839b97f52a903aea8f31426f001b53612314692905b",
+     "file": "tr-56-map.pmtiles",
+     "bytes": 7280527,
+     "sha256": "a3973ea5dc598f2a4ae87bf015e4fc7b8370362659f6f514391977118020a0f0",
      "bbox": [
       41.3615,
       37.5818,
       42.8845,
       38.2673
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-56.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-56-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-56-routing",
       "name": {
        "tr": "Siirt rota verisi",
        "en": "Siirt routing data"
       },
-      "file": "TR-56-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-56-routing.tar.gz",
-      "bytes": 2048672,
-      "sha256": "925d4d3ab804586d4298952244306ca5a782f40063179c78993a84f6f72d6037",
-      "built": "2026-11-20"
+      "file": "tr-56-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-56-routing.tar.gz",
+      "bytes": 2054960,
+      "sha256": "62f92b95727f8e8b65d81e7b9ed941fcabdd279902285fe222aa0fe2069920d1",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1944,28 +1944,28 @@
       "tr": "Sinop",
       "en": "Sinop"
      },
-     "file": "TR-57.pmtiles",
-     "bytes": 13209795,
-     "sha256": "af219a9c63210ebf901d6dcd6fb23868efed221dafcb6d2f88dcb2a9d687ff2d",
+     "file": "tr-57-map.pmtiles",
+     "bytes": 13210784,
+     "sha256": "84a2555818aa22383253a2b3a73a8087776a1f12bfd7db44ee9c5cfef7f6e372",
      "bbox": [
       34.2237,
       41.202,
       35.4783,
       42.098
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-57.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-57-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-57-routing",
       "name": {
        "tr": "Sinop rota verisi",
        "en": "Sinop routing data"
       },
-      "file": "TR-57-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-57-routing.tar.gz",
-      "bytes": 4511339,
-      "sha256": "77fa882803092ee7e26638258cdf258a2d2d397685c6f3e992730efb9a6f255b",
-      "built": "2026-11-20"
+      "file": "tr-57-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-57-routing.tar.gz",
+      "bytes": 4511334,
+      "sha256": "6017b5a242dfd3ff38414dc90d6b66f7a0b8ab1889938b73bea2812b5ac2776e",
+      "built": "2026-12-05"
      }
     },
     {
@@ -1974,28 +1974,28 @@
       "tr": "Sivas",
       "en": "Sivas"
      },
-     "file": "TR-58.pmtiles",
-     "bytes": 28174281,
-     "sha256": "cba73402d45d25b53bee3d99147d031b187540f8bed87dd492fa6f8ed4961b4d",
+     "file": "tr-58-map.pmtiles",
+     "bytes": 28175617,
+     "sha256": "c4eac4a788e8059861bd0acfbfbb59f213cfb5b57010208a74fc6332fc9e084d",
      "bbox": [
       35.8538,
       38.5371,
       38.7722,
       40.5526
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-58.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-58-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-58-routing",
       "name": {
        "tr": "Sivas rota verisi",
        "en": "Sivas routing data"
       },
-      "file": "TR-58-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-58-routing.tar.gz",
-      "bytes": 13374077,
-      "sha256": "e2b79ab429f53708a5ed1032972b8aed09bfa428942b98d659f75457c7e51fee",
-      "built": "2026-11-20"
+      "file": "tr-58-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-58-routing.tar.gz",
+      "bytes": 13373760,
+      "sha256": "47c35b5d8e63fa5c25ebcd90e5ffe0a8c42ba9db94698c76e0be8b3aacb3d0ba",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2004,28 +2004,28 @@
       "tr": "Tekirdağ",
       "en": "Tekirdağ"
      },
-     "file": "TR-59.pmtiles",
-     "bytes": 26097658,
-     "sha256": "85828755db2354fa6c54b81ef123ef2d6a33640035294143e1c856992a9712b1",
+     "file": "tr-59-map.pmtiles",
+     "bytes": 26104924,
+     "sha256": "0881dc8d885b0b792ea802048e1791be8b3b91d258f8a34899fd4608a8339e89",
      "bbox": [
       26.6933,
       40.5383,
       28.1443,
       41.6097
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-59.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-59-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-59-routing",
       "name": {
        "tr": "Tekirdağ rota verisi",
        "en": "Tekirdağ routing data"
       },
-      "file": "TR-59-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-59-routing.tar.gz",
-      "bytes": 14925785,
-      "sha256": "a6e94c274c6836686aca0d6d6736b95f21f635d03f185ad986146a2ae52e1201",
-      "built": "2026-11-20"
+      "file": "tr-59-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-59-routing.tar.gz",
+      "bytes": 14932270,
+      "sha256": "35435e9e62b3af773c6cea90c4421d839ff96f1761e2b3b7578a56c97a87a43d",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2034,28 +2034,28 @@
       "tr": "Tokat",
       "en": "Tokat"
      },
-     "file": "TR-60.pmtiles",
-     "bytes": 24298738,
-     "sha256": "3eabe3fcd8ae176a42219f1215ef5905dc4e065a61220ff6c129dd0623e66d0f",
+     "file": "tr-60-map.pmtiles",
+     "bytes": 24299283,
+     "sha256": "492f5fa4d3e5c96ebd7262e46799e7c5c56958b42e283601d194ef37307e2b33",
      "bbox": [
       35.4326,
       39.8932,
       37.6654,
       40.9103
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-60.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-60-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-60-routing",
       "name": {
        "tr": "Tokat rota verisi",
        "en": "Tokat routing data"
       },
-      "file": "TR-60-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-60-routing.tar.gz",
-      "bytes": 9091516,
-      "sha256": "637e157fc16aef2f1a0e957546fc1baf185d385c75740d8aa53e76e8272011c9",
-      "built": "2026-11-20"
+      "file": "tr-60-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-60-routing.tar.gz",
+      "bytes": 9091589,
+      "sha256": "0e3b9320e7a20b6a08e1038e9d89e86eacfe9185e858907d8f34949d091143e0",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2064,28 +2064,28 @@
       "tr": "Trabzon",
       "en": "Trabzon"
      },
-     "file": "TR-61.pmtiles",
-     "bytes": 24608493,
-     "sha256": "dbf5cc30c82baad3630758cf4f3c475e3bdfcdd2855179b397dad6954d7889ad",
+     "file": "tr-61-map.pmtiles",
+     "bytes": 24609712,
+     "sha256": "fac1e58b5064900a84befbb39908e54b41ddbc4427a354abf7e9c7c86aea20ce",
      "bbox": [
       39.1233,
       40.5135,
       40.5075,
       41.1077
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-61.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-61-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-61-routing",
       "name": {
        "tr": "Trabzon rota verisi",
        "en": "Trabzon routing data"
       },
-      "file": "TR-61-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-61-routing.tar.gz",
-      "bytes": 8027766,
-      "sha256": "c1d17b225470d86ae791f901991bd63d9596012d6308597b85b4f0362cd3a9de",
-      "built": "2026-11-20"
+      "file": "tr-61-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-61-routing.tar.gz",
+      "bytes": 8027962,
+      "sha256": "a0601d767303d6bb4a65772bf4420cfbeab8913b4ebc449acd27f9a92cbbf1da",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2094,28 +2094,28 @@
       "tr": "Tunceli",
       "en": "Tunceli"
      },
-     "file": "TR-62.pmtiles",
-     "bytes": 12156859,
-     "sha256": "572b54f9e408bcac138479ec61783ae86b3be4e5091f3a6fbe5be7b22b341a1c",
+     "file": "tr-62-map.pmtiles",
+     "bytes": 12181093,
+     "sha256": "16445455c8fa918c0c20cc2329989b4c638795a605cb97bf76794dceff7a9980",
      "bbox": [
       38.7319,
       38.7632,
       40.4038,
       39.615
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-62.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-62-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-62-routing",
       "name": {
        "tr": "Tunceli rota verisi",
        "en": "Tunceli routing data"
       },
-      "file": "TR-62-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-62-routing.tar.gz",
-      "bytes": 2551250,
-      "sha256": "13facb9becdc545164503962554d8b090e984f7c8974de2141bd49a42025b8fe",
-      "built": "2026-11-20"
+      "file": "tr-62-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-62-routing.tar.gz",
+      "bytes": 2552652,
+      "sha256": "4f25517ff14768b22d60ae38a989f94a71183743a8e6540921080beada3e86eb",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2124,28 +2124,28 @@
       "tr": "Uşak",
       "en": "Uşak"
      },
-     "file": "TR-64.pmtiles",
-     "bytes": 10255318,
-     "sha256": "670b7213ae4a77cbb2ae50655f11b7439c6a34a22c379776a475a4c898a49199",
+     "file": "tr-64-map.pmtiles",
+     "bytes": 10282392,
+     "sha256": "7b1f296d9add1cf1dad5cf4cdf8be196268691b802b93705397e9fd12b72b336",
      "bbox": [
       28.7544,
       38.1659,
       30.0341,
       38.9354
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-64.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-64-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-64-routing",
       "name": {
        "tr": "Uşak rota verisi",
        "en": "Uşak routing data"
       },
-      "file": "TR-64-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-64-routing.tar.gz",
-      "bytes": 4902482,
-      "sha256": "a3c548472de6d07b0c38c2e95e273627da39581100f394be3ad59482610b4981",
-      "built": "2026-11-20"
+      "file": "tr-64-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-64-routing.tar.gz",
+      "bytes": 4915822,
+      "sha256": "5fb553b9eb94f833e349a4609b311c6d95fbfc1a5b52b514f1723b26d1edef8f",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2154,28 +2154,28 @@
       "tr": "Van",
       "en": "Van"
      },
-     "file": "TR-65.pmtiles",
-     "bytes": 14455266,
-     "sha256": "1bffdea64ae3291dd6ba2721cf03682b8478e6fab59c243266213514b5d581d8",
+     "file": "tr-65-map.pmtiles",
+     "bytes": 14455514,
+     "sha256": "f2bc114d11c5ddb849ef835d600a690b4e39049eb05e0ad253d349ba02cc0517",
      "bbox": [
       42.6622,
       37.7201,
       44.5125,
       39.371
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-65.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-65-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-65-routing",
       "name": {
        "tr": "Van rota verisi",
        "en": "Van routing data"
       },
-      "file": "TR-65-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-65-routing.tar.gz",
-      "bytes": 4157731,
-      "sha256": "febeaf6d39bf17fdfd13cb0229ec1b3aeeee83bc51b906348a2a8deb57508a59",
-      "built": "2026-11-20"
+      "file": "tr-65-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-65-routing.tar.gz",
+      "bytes": 4157827,
+      "sha256": "5dbb199c7df0ab2f5a065b0c5741d3313623a2cac14fb32b182155fab0f22694",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2184,28 +2184,28 @@
       "tr": "Yalova",
       "en": "Yalova"
      },
-     "file": "TR-77.pmtiles",
-     "bytes": 4315251,
-     "sha256": "8202268c72aa7cbae892ed5475869513c243962b70e8cf3ea30b02a9f5789d68",
+     "file": "tr-77-map.pmtiles",
+     "bytes": 4318582,
+     "sha256": "c921fef421a1b088e9f3487fd297ee5ad810d09686fb5e4f19f9a91b1ca61006",
      "bbox": [
       28.7805,
       40.4562,
       29.5583,
       40.7431
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-77.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-77-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-77-routing",
       "name": {
        "tr": "Yalova rota verisi",
        "en": "Yalova routing data"
       },
-      "file": "TR-77-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-77-routing.tar.gz",
-      "bytes": 3834909,
-      "sha256": "ae7b95d1608a7b08ac4e6db1be0a11a6ad9f4408e581f4f323eb9cafaeb2deb0",
-      "built": "2026-11-20"
+      "file": "tr-77-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-77-routing.tar.gz",
+      "bytes": 3843248,
+      "sha256": "45953437d3561e96ae1b691770f70245f9d91e245994b3f56de3296286874b8e",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2214,28 +2214,28 @@
       "tr": "Yozgat",
       "en": "Yozgat"
      },
-     "file": "TR-66.pmtiles",
-     "bytes": 14896040,
-     "sha256": "0b63c3b69a15113832e40d3dd4bbcfce51da020d56848fe8ffa779a7aeec322c",
+     "file": "tr-66-map.pmtiles",
+     "bytes": 14896155,
+     "sha256": "1fb98768bb6a6395e859e92e619d1b14b9f10e07665562f698214a61d456b7d8",
      "bbox": [
       34.0607,
       38.986,
       36.1683,
       40.2551
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-66.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-66-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-66-routing",
       "name": {
        "tr": "Yozgat rota verisi",
        "en": "Yozgat routing data"
       },
-      "file": "TR-66-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-66-routing.tar.gz",
-      "bytes": 10161178,
-      "sha256": "5f3d4bc5ae0bb1efd68d8b0ddd88ccff2c3afd7de7798e786743f43b42450301",
-      "built": "2026-11-20"
+      "file": "tr-66-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-66-routing.tar.gz",
+      "bytes": 10161839,
+      "sha256": "06568f13791b574d350f97533a859361a0f23bc50df4dad672177206daa8c3eb",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2244,28 +2244,28 @@
       "tr": "Zonguldak",
       "en": "Zonguldak"
      },
-     "file": "TR-67.pmtiles",
-     "bytes": 8615878,
-     "sha256": "cd4466b5f2807f09a7c083ae064a9ddd483554938c64cd6c50c6b24eb3ee4d3c",
+     "file": "tr-67-map.pmtiles",
+     "bytes": 8619265,
+     "sha256": "adf8acf51b3f85d4b5f982b1db717d3cc15d8e48fffd933ab326763d337a821b",
      "bbox": [
       31.293,
       41.007,
       32.2947,
       41.5896
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-67.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-67-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-67-routing",
       "name": {
        "tr": "Zonguldak rota verisi",
        "en": "Zonguldak routing data"
       },
-      "file": "TR-67-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-67-routing.tar.gz",
-      "bytes": 2308181,
-      "sha256": "bc2e50063277576134f85e74294cc8d28368a349501f93c93e21172ea6461c30",
-      "built": "2026-11-20"
+      "file": "tr-67-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-67-routing.tar.gz",
+      "bytes": 2308415,
+      "sha256": "bae8df9350408e8bc888f2f4c325ae270ed30e300629f40e2e72ac842128f293",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2274,28 +2274,28 @@
       "tr": "Çanakkale",
       "en": "Çanakkale"
      },
-     "file": "TR-17.pmtiles",
-     "bytes": 23572846,
-     "sha256": "f08147bbc99079be37dfe6779f87a5c0287667f8aaf21fbfe91156683c648ccf",
+     "file": "tr-17-map.pmtiles",
+     "bytes": 23631210,
+     "sha256": "782c175730a2ff52bef7cac4c9fd51a0d366761cf8cc8ca47f9faa9d11d9873a",
      "bbox": [
       25.6654,
       39.4533,
       27.5487,
       40.762
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-17.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-17-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-17-routing",
       "name": {
        "tr": "Çanakkale rota verisi",
        "en": "Çanakkale routing data"
       },
-      "file": "TR-17-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-17-routing.tar.gz",
-      "bytes": 12068314,
-      "sha256": "7c6ed7fed859242a540e33f35012b7121e9f86edad57f93e00215cad2169c8eb",
-      "built": "2026-11-20"
+      "file": "tr-17-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-17-routing.tar.gz",
+      "bytes": 12097067,
+      "sha256": "47679e60400a00a0953659b42560c47d6383719b8efe9e7ae64575d0f2d15701",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2304,28 +2304,28 @@
       "tr": "Çankırı",
       "en": "Çankırı"
      },
-     "file": "TR-18.pmtiles",
-     "bytes": 10566994,
-     "sha256": "d807c0be17a47a0c0f28e1bd99b75f51469b937b37cfdc9f7a9fd16f1db97dff",
+     "file": "tr-18-map.pmtiles",
+     "bytes": 10567138,
+     "sha256": "f60c6142f779061a7f27e755a78f3492f7115bf6a6141a10b229d68736f2d14b",
      "bbox": [
       32.5692,
       40.2548,
       34.1657,
       41.0892
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-18.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-18-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-18-routing",
       "name": {
        "tr": "Çankırı rota verisi",
        "en": "Çankırı routing data"
       },
-      "file": "TR-18-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-18-routing.tar.gz",
-      "bytes": 3439298,
-      "sha256": "2bf335fcd19e7950ee6b383b1f17685d4096af64a7cdce94d89a59f6c7bbb5ab",
-      "built": "2026-11-20"
+      "file": "tr-18-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-18-routing.tar.gz",
+      "bytes": 3440230,
+      "sha256": "58dda7cec8f6d00c3769a237021752790d289977f9fc170b326d7ce2ac335d49",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2334,28 +2334,28 @@
       "tr": "Çorum",
       "en": "Çorum"
      },
-     "file": "TR-19.pmtiles",
-     "bytes": 16967261,
-     "sha256": "a586f00dc073dfc3c29ebed3f3c56d59616c369201f5d8db52825721fda33c12",
+     "file": "tr-19-map.pmtiles",
+     "bytes": 16983751,
+     "sha256": "c44c298282ab2478e69885be618fb08c544850c4a2af98f17e2878e7ca97a5f3",
      "bbox": [
       33.9613,
       39.9394,
       35.5309,
       41.3509
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-19.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-19-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-19-routing",
       "name": {
        "tr": "Çorum rota verisi",
        "en": "Çorum routing data"
       },
-      "file": "TR-19-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-19-routing.tar.gz",
-      "bytes": 8059198,
-      "sha256": "e7614bb63f2297667b2e1577f6ae752393ffec62fe8f89651ac23b0e730f7151",
-      "built": "2026-11-20"
+      "file": "tr-19-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-19-routing.tar.gz",
+      "bytes": 8063450,
+      "sha256": "b50f183fdb3dc6e3fceca7b8b8e466659f5fcd9db48bf4cea54b83c09bf05a29",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2364,28 +2364,28 @@
       "tr": "İstanbul",
       "en": "İstanbul"
      },
-     "file": "TR-34.pmtiles",
-     "bytes": 66809051,
-     "sha256": "6335e953d0c916b453bd5d04a5e1878b6984a447b0e1ea5578978761f598f216",
+     "file": "tr-34-map.pmtiles",
+     "bytes": 67162846,
+     "sha256": "c4c089adcbafedce8e11da8836a7fa676bad646ca8b671d251a359fece410a51",
      "bbox": [
       27.9708,
       40.7907,
       29.9588,
       41.5906
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-34.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-34-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-34-routing",
       "name": {
        "tr": "İstanbul rota verisi",
        "en": "İstanbul routing data"
       },
-      "file": "TR-34-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-34-routing.tar.gz",
-      "bytes": 36635466,
-      "sha256": "f21274b76107731ae6296bf231b983be5ff2ee3d738178a3afc682e8f2be0912",
-      "built": "2026-11-20"
+      "file": "tr-34-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-34-routing.tar.gz",
+      "bytes": 36693314,
+      "sha256": "287482061ac9fe8b68b69693c1e2ef684e9f7898b6c6ad0b2715b4aab524e937",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2394,28 +2394,28 @@
       "tr": "İzmir",
       "en": "İzmir"
      },
-     "file": "TR-35.pmtiles",
-     "bytes": 45638288,
-     "sha256": "c89514ede1e36814341e2b5e08afa217ff3ea373afe1212ac97b51b4cf29993f",
+     "file": "tr-35-map.pmtiles",
+     "bytes": 45780972,
+     "sha256": "df13badad4a8fd77417a2b44316e420bc6fd1eaa8a3b9070308b9e76fb478f75",
      "bbox": [
       26.2081,
       37.8152,
       28.493,
       39.3855
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-35.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-35-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-35-routing",
       "name": {
        "tr": "İzmir rota verisi",
        "en": "İzmir routing data"
       },
-      "file": "TR-35-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-35-routing.tar.gz",
-      "bytes": 25055611,
-      "sha256": "bd9fd7ef8e60f882f036fe23fd3f1806205685e68f9c9949673d0433412915a6",
-      "built": "2026-11-20"
+      "file": "tr-35-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-35-routing.tar.gz",
+      "bytes": 25083035,
+      "sha256": "ba10024802513c69e57bacd8bce6008feef274a4fd9a3ea929f24f7679e1ff50",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2424,28 +2424,28 @@
       "tr": "Şanlıurfa",
       "en": "Şanlıurfa"
      },
-     "file": "TR-63.pmtiles",
-     "bytes": 27878279,
-     "sha256": "0581b20bc05512472e4eb6345e606c35e9356df58904cd5ad74388a24f840708",
+     "file": "tr-63-map.pmtiles",
+     "bytes": 27889261,
+     "sha256": "0b03d184910fed28cdaae6035fe96a1f3ac4adb2fc1e10492b55c2162689114e",
      "bbox": [
       37.8352,
       36.6691,
       40.2385,
       38.0205
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-63.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-63-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-63-routing",
       "name": {
        "tr": "Şanlıurfa rota verisi",
        "en": "Şanlıurfa routing data"
       },
-      "file": "TR-63-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-63-routing.tar.gz",
-      "bytes": 14572187,
-      "sha256": "721dc8d6d3824d9124a7307876bf091fd9cf0fb857850befc96aadb3f82d3bd9",
-      "built": "2026-11-20"
+      "file": "tr-63-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-63-routing.tar.gz",
+      "bytes": 14599112,
+      "sha256": "db921c4ad8b5bfbed68cecb8c455936ed8f5d875f52dcef3a318d430d0e0645b",
+      "built": "2026-12-05"
      }
     },
     {
@@ -2454,28 +2454,28 @@
       "tr": "Şırnak",
       "en": "Şırnak"
      },
-     "file": "TR-73.pmtiles",
-     "bytes": 10548029,
-     "sha256": "596ca3d576c9474296a591c40dd1c9f65edd7fa4f0c236cb79ae5a4f3f15c0ee",
+     "file": "tr-73-map.pmtiles",
+     "bytes": 10556628,
+     "sha256": "b68600ad4e6f1fe9c2464e54fa6a8fb1bf2a321f45d737b69b1f4fde455a4f79",
      "bbox": [
       41.5455,
       37.1053,
       43.4992,
       37.7698
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-provinces-20261120/TR-73.pmtiles",
-     "built": "2026-11-20",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-73-map.pmtiles",
+     "built": "2026-12-05",
      "routing": {
       "id": "TR-73-routing",
       "name": {
        "tr": "Şırnak rota verisi",
        "en": "Şırnak routing data"
       },
-      "file": "TR-73-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-73-routing.tar.gz",
-      "bytes": 2220400,
-      "sha256": "e015d6be1303cd1422526434fd9af899a65c95784848e124450aa608a59fbed2",
-      "built": "2026-11-20"
+      "file": "tr-73-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-73-routing.tar.gz",
+      "bytes": 2221950,
+      "sha256": "c93f137e452e1018a1d80f163a581559a9b47eceb54c9f72c676083b79a4ba8d",
+      "built": "2026-12-05"
      }
     }
    ],
@@ -2486,10 +2486,10 @@
      "en": "Turkey routing data"
     },
     "file": "tr-routing.tar.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-20261120/tr-routing.tar.gz",
-    "bytes": 466892791,
-    "sha256": "6a41a774b2963b13e43babc497705bf18b88ec25a415c6d5fb87a47740c62f64",
-    "built": "2026-11-20"
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-routing.tar.gz",
+    "bytes": 467604543,
+    "sha256": "c213bb3fd86636fb8f856c426273a4493f951d2ff59ff72b03d4f8ea920e3d2c",
+    "built": "2026-12-05"
    },
    "search": {
     "id": "TR-search",
@@ -2498,10 +2498,10 @@
      "en": "Turkey search data"
     },
     "file": "tr-search.sqlite.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-search-20261120/tr-search.sqlite.gz",
-    "bytes": 44074946,
-    "sha256": "c525edfcdd56b8de6f961ede130a9973931767593eb1bf4d81c5302c90edbfec",
-    "built": "2026-11-20"
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-search.sqlite.gz",
+    "bytes": 44515473,
+    "sha256": "2ef29bb7ffbe667a149b3761ab8294b59cf36a653a94ec34f9b72fd3b3e4177a",
+    "built": "2026-12-05"
    },
    "elevation": {
     "id": "TR-elevation",
@@ -2510,7 +2510,7 @@
      "en": "Turkey elevation data"
     },
     "file": "tr-elevation.bin.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-elevation-20261113/tr-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-elevation.bin.gz",
     "bytes": 110924818,
     "sha256": "5796fd17fe66061b4880cbd92a7a6048b0dd2db0c964be65a9c83535d31b3e3f",
     "built": "2026-11-13"
@@ -2521,11 +2521,11 @@
      "tr": "Türkiye ana yollar rota verisi",
      "en": "Turkey main roads routing data"
     },
-    "file": "TR-routing-base.tar.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-routing-split-20261120/TR-routing-base.tar.gz",
-    "bytes": 117373191,
-    "sha256": "fe904268b68cfb32038d401c731706ca930b14d3c0e6a998c43711237b7fd2ce",
-    "built": "2026-11-20"
+    "file": "tr-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-routing-base.tar.gz",
+    "bytes": 117651151,
+    "sha256": "4b2d941e983ef73af43a7447413ecbfde08dc0d3fc278bacaec3577848e61d71",
+    "built": "2026-12-05"
    }
   },
   {
