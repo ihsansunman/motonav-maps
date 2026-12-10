@@ -1,0 +1,35 @@
+# Ülke yükseklik paketi (bir kerelik, elle): Copernicus GLO-90 -> <ülke>-elevation.bin.gz, ülkenin güncel Release'ine
+# yüklenir ve katalogdaki "elevation" girdisi yazılır (pipeline/elevation.sh). Aylık koşu dosyayı yeni Release'e taşır.
+name: Yükseklik paketi
+on:
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: Ülke kodları, boşlukla (örn. DE IT ES FR)
+        required: true
+permissions:
+  contents: write
+jobs:
+  countries:
+    runs-on: ubuntu-24.04
+    outputs:
+      list: ${{ steps.list.outputs.list }}
+    steps:
+      - id: list
+        env:
+          COUNTRIES: ${{ inputs.countries }}
+        run: echo "list=$(python3 -c 'import json,os; print(json.dumps(os.environ["COUNTRIES"].upper().split()))')" >> "$GITHUB_OUTPUT"
+  elevation:
+    needs: countries
+    strategy:
+      fail-fast: false
+      matrix:
+        country: ${{ fromJSON(needs.countries.outputs.list) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Yükseklik
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: pipeline/elevation.sh "${{ matrix.country }}" "$RUNNER_TEMP/work"

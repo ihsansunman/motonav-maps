@@ -20,7 +20,7 @@ File names follow one pattern, all lowercase: `<region>-<pack>[-<variant>].<ext>
 | Elevation | `tr-elevation.bin.gz` | 90 m elevation grid (MNEL v1) for climb and elevation profile |
 
 Other countries use the same pattern with their own codes (e.g. `de-by-map.pmtiles`, `de-routing-base.tar.gz`). They
-have no whole-country map, no whole-country routing pack and, for now, no elevation pack.
+have no whole-country map and no whole-country routing pack.
 
 Only the current Release and the one before it are kept (an app with a month-old cached catalog can still download);
 older ones are deleted after each publish ([`pipeline/prune-releases.py`](pipeline/prune-releases.py)).
@@ -54,8 +54,11 @@ Inside a country, the stages run as separate jobs so that a large country fits G
 
 The app compares each pack's `built` date and offers the update.
 
-The elevation pack (Turkey only so far) doesn't change and isn't rebuilt monthly; the same file is carried into each
-new Release. A manual run ("Run workflow") takes a comma-separated country list; without "publish" it only builds the
+The elevation pack doesn't change and isn't rebuilt monthly; the same file is carried into each new Release. It is
+built once per country by [`.github/workflows/elevation.yml`](.github/workflows/elevation.yml) ("Run workflow" with
+country codes, e.g. `DE IT ES FR`): [`pipeline/elevation.sh`](pipeline/elevation.sh) fetches the Copernicus DEM GLO-90
+tiles that touch the country's regions, uploads `<country>-elevation.bin.gz` to the country's current Release and writes
+the `elevation` entry in `regions.json`. A manual run ("Run workflow") takes a comma-separated country list; without "publish" it only builds the
 packs and reports their sizes.
 
 The scripts are copied here from the MotoNav source repository (`infra/maps-repo/sync-pipeline.sh`).
