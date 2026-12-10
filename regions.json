@@ -2566,7 +2566,628 @@
     "tr": "İtalya",
     "en": "Italy"
    },
-   "available": false
+   "available": false,
+   "parts": [
+    {
+     "id": "IT-65",
+     "name": {
+      "tr": "Abruzzo",
+      "en": "Abruzzo"
+     },
+     "file": "it-65-map.pmtiles",
+     "bytes": 160019085,
+     "sha256": "c4e844e9d51d8ab6e028eb0033db49a61660e5b07c602f89377a2b7f917b50f2",
+     "bbox": [
+      13.0185,
+      41.6821,
+      14.7829,
+      42.8947
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-65-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-65-routing",
+      "name": {
+       "tr": "Abruzzo rota verisi",
+       "en": "Abruzzo routing data"
+      },
+      "file": "it-65-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-65-routing.tar.gz",
+      "bytes": 41685834,
+      "sha256": "637549c346e380be393783831655c44f117c7faf242658b01d62b756e5baad5e",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-77",
+     "name": {
+      "tr": "Basilicata",
+      "en": "Basilicata"
+     },
+     "file": "it-77-map.pmtiles",
+     "bytes": 58298811,
+     "sha256": "0742cdb9c37e7368902ecda6e460de47bea7856a9e0768b5ed338fff450de929",
+     "bbox": [
+      15.335,
+      39.8948,
+      16.8665,
+      41.1399
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-77-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-77-routing",
+      "name": {
+       "tr": "Basilicata rota verisi",
+       "en": "Basilicata routing data"
+      },
+      "file": "it-77-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-77-routing.tar.gz",
+      "bytes": 29280725,
+      "sha256": "625bf3dd936faed038ed963141648acec041001a3702a4f82c4029fb8e70f99a",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-78",
+     "name": {
+      "tr": "Calabria",
+      "en": "Calabria"
+     },
+     "file": "it-78-map.pmtiles",
+     "bytes": 77236503,
+     "sha256": "cf26de2ca74c6e61206bec725cc79244cb047c11dc7d82f5c6c51007adbc3886",
+     "bbox": [
+      15.6297,
+      37.9158,
+      17.2065,
+      40.1439
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-78-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-78-routing",
+      "name": {
+       "tr": "Calabria rota verisi",
+       "en": "Calabria routing data"
+      },
+      "file": "it-78-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-78-routing.tar.gz",
+      "bytes": 27940702,
+      "sha256": "34d08b2fbc57383b1bf040c84f309631e4b49ece44d03e9607ae423dbe1f1780",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-72",
+     "name": {
+      "tr": "Campania",
+      "en": "Campania"
+     },
+     "file": "it-72-map.pmtiles",
+     "bytes": 110495217,
+     "sha256": "15a674793670b95dbb5960ba78ab509398c8ec4b173487dac01a5ced1b4a50cc",
+     "bbox": [
+      13.7621,
+      39.9906,
+      15.8064,
+      41.5074
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-72-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-72-routing",
+      "name": {
+       "tr": "Campania rota verisi",
+       "en": "Campania routing data"
+      },
+      "file": "it-72-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-72-routing.tar.gz",
+      "bytes": 49479665,
+      "sha256": "6ea56b85fe1e181170d516a84b80fa88ffcd5f51c5bb99be2ac5873306a11777",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-45",
+     "name": {
+      "tr": "Emilia-Romagna",
+      "en": "Emilia-Romagna"
+     },
+     "file": "it-45-map.pmtiles",
+     "bytes": 249725409,
+     "sha256": "87109848a3906248417833f5bb59eb8e1b5fb0b13085c71f930195586e29376e",
+     "bbox": [
+      9.1979,
+      43.7319,
+      12.7556,
+      45.1391
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-45-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-45-routing",
+      "name": {
+       "tr": "Emilia-Romagna rota verisi",
+       "en": "Emilia-Romagna routing data"
+      },
+      "file": "it-45-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-45-routing.tar.gz",
+      "bytes": 136265277,
+      "sha256": "08e6888965c10cf8c33f26bde50f5b4ef5abdefc7a6970dc74459bc914c4303d",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-36",
+     "name": {
+      "tr": "Friuli Venezia Giulia",
+      "en": "Friuli Venezia Giulia"
+     },
+     "file": "it-36-map.pmtiles",
+     "bytes": 111317352,
+     "sha256": "98c708aaacea5cad50770ebe2abf6b066638aa3cff455f00771648a3b62ba595",
+     "bbox": [
+      12.3212,
+      45.5809,
+      13.9189,
+      46.6472
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-36-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-36-routing",
+      "name": {
+       "tr": "Friuli Venezia Giulia rota verisi",
+       "en": "Friuli Venezia Giulia routing data"
+      },
+      "file": "it-36-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-36-routing.tar.gz",
+      "bytes": 40897168,
+      "sha256": "9c08578e7b17a284501cd9877e7b5ff85a59e7807d659db7b9d8cc4f664f4127",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-62",
+     "name": {
+      "tr": "Lazio",
+      "en": "Lazio"
+     },
+     "file": "it-62-map.pmtiles",
+     "bytes": 144874587,
+     "sha256": "17f8a6ad8ede2926de0626f665218151e236712954200ac79ffa1abd01f4aae7",
+     "bbox": [
+      11.4498,
+      40.7849,
+      14.0275,
+      42.8387
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-62-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-62-routing",
+      "name": {
+       "tr": "Lazio rota verisi",
+       "en": "Lazio routing data"
+      },
+      "file": "it-62-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-62-routing.tar.gz",
+      "bytes": 91440983,
+      "sha256": "82ed3dc6e308b5c16aa71c89a50be7f8fd64e6e8cb3796c35d76f6e027979b93",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-42",
+     "name": {
+      "tr": "Liguria",
+      "en": "Liguria"
+     },
+     "file": "it-42-map.pmtiles",
+     "bytes": 82846626,
+     "sha256": "0fa5ff8bd915cc39962c744ddeb307de9ec94e59c6c1d280eec0b3c2e1508e4d",
+     "bbox": [
+      7.4948,
+      43.7757,
+      10.0709,
+      44.6764
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-42-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-42-routing",
+      "name": {
+       "tr": "Liguria rota verisi",
+       "en": "Liguria routing data"
+      },
+      "file": "it-42-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-42-routing.tar.gz",
+      "bytes": 46941348,
+      "sha256": "e053b5433c3a8a6cfc4ecfb1ca3587dcb44646db9d95cb7926c76fa856db5c0d",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-25",
+     "name": {
+      "tr": "Lombardia",
+      "en": "Lombardia"
+     },
+     "file": "it-25-map.pmtiles",
+     "bytes": 332938049,
+     "sha256": "45c934dc7c29a25d1ace097cec813854e66403b2d089a77d110aa83caab293b3",
+     "bbox": [
+      8.4979,
+      44.6797,
+      11.4267,
+      46.6351
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-25-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-25-routing",
+      "name": {
+       "tr": "Lombardia rota verisi",
+       "en": "Lombardia routing data"
+      },
+      "file": "it-25-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-25-routing.tar.gz",
+      "bytes": 218052922,
+      "sha256": "e8f74a31db15a4009ac4720cc944ff19cf88f755d936f1f8e680d80fe00075d0",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-57",
+     "name": {
+      "tr": "Marche",
+      "en": "Marche"
+     },
+     "file": "it-57-map.pmtiles",
+     "bytes": 82493532,
+     "sha256": "5dfc39dbdb670bf04ba8093cc8283a7728b4f1265736c4d65ac7defe7ffe543a",
+     "bbox": [
+      12.1859,
+      42.6872,
+      13.9167,
+      43.9696
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-57-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-57-routing",
+      "name": {
+       "tr": "Marche rota verisi",
+       "en": "Marche routing data"
+      },
+      "file": "it-57-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-57-routing.tar.gz",
+      "bytes": 48481526,
+      "sha256": "8044c50502f2f9654ac03b4658525c8bee862b802e7ebae9442d2d63c77fe865",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-67",
+     "name": {
+      "tr": "Molise",
+      "en": "Molise"
+     },
+     "file": "it-67-map.pmtiles",
+     "bytes": 32226194,
+     "sha256": "330e28ef41363b0f012ce086a98b8947c3deaaf3dd95c7c8ec36c96d5233afab",
+     "bbox": [
+      13.941,
+      41.364,
+      15.1615,
+      42.0698
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-67-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-67-routing",
+      "name": {
+       "tr": "Molise rota verisi",
+       "en": "Molise routing data"
+      },
+      "file": "it-67-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-67-routing.tar.gz",
+      "bytes": 18134379,
+      "sha256": "a367fb52c9f936922fc7f76d8dacbb410c55702dd6a9e36a55eacb6b29c22042",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-21",
+     "name": {
+      "tr": "Piemonte",
+      "en": "Piemonte"
+     },
+     "file": "it-21-map.pmtiles",
+     "bytes": 281768696,
+     "sha256": "aaa98a7f45ac791e34d7cd6dfb5157e1c437addcab0984a611a3e3713acb15dc",
+     "bbox": [
+      6.6266,
+      44.0603,
+      9.2142,
+      46.4644
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-21-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-21-routing",
+      "name": {
+       "tr": "Piemonte rota verisi",
+       "en": "Piemonte routing data"
+      },
+      "file": "it-21-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-21-routing.tar.gz",
+      "bytes": 141646356,
+      "sha256": "e392a4aae105d7c2235543291a91974b63852c35abb99ac5fdf3a1130ee539b2",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-75",
+     "name": {
+      "tr": "Puglia",
+      "en": "Puglia"
+     },
+     "file": "it-75-map.pmtiles",
+     "bytes": 128155643,
+     "sha256": "91d37c76a251338f90d1774f425307509d9dde95a4e1f551b97e1e7028c77d32",
+     "bbox": [
+      14.9341,
+      39.7896,
+      18.5204,
+      42.2265
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-75-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-75-routing",
+      "name": {
+       "tr": "Puglia rota verisi",
+       "en": "Puglia routing data"
+      },
+      "file": "it-75-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-75-routing.tar.gz",
+      "bytes": 69702394,
+      "sha256": "49dc1a9474475865478523c79dfc2e286d68f8d6568f8902e246bed782a42f94",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-88",
+     "name": {
+      "tr": "Sardegna",
+      "en": "Sardegna"
+     },
+     "file": "it-88-map.pmtiles",
+     "bytes": 116607407,
+     "sha256": "b1de8da8c904e573166145b587f1e62696a22861ed2ed7beb49c14f3eedea412",
+     "bbox": [
+      8.1307,
+      38.8592,
+      9.8284,
+      41.3128
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-88-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-88-routing",
+      "name": {
+       "tr": "Sardegna rota verisi",
+       "en": "Sardegna routing data"
+      },
+      "file": "it-88-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-88-routing.tar.gz",
+      "bytes": 40817458,
+      "sha256": "05204cdf78e12d27e79d2daa8f83c867e44ac37c2df31ffeb90bf3e5c32fd155",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-82",
+     "name": {
+      "tr": "Sicilia",
+      "en": "Sicilia"
+     },
+     "file": "it-82-map.pmtiles",
+     "bytes": 139459585,
+     "sha256": "4ae1e2958157ddbd050130c0368df4c3e1c4c3bf7125731648a85d1317f5612e",
+     "bbox": [
+      11.9257,
+      35.4929,
+      15.6528,
+      38.812
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-82-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-82-routing",
+      "name": {
+       "tr": "Sicilia rota verisi",
+       "en": "Sicilia routing data"
+      },
+      "file": "it-82-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-82-routing.tar.gz",
+      "bytes": 56878903,
+      "sha256": "02edfdc05bc9633585ad4553e1aa58ea24b5f63bf53833cd0a6130b9e536f767",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-52",
+     "name": {
+      "tr": "Toscana",
+      "en": "Toscana"
+     },
+     "file": "it-52-map.pmtiles",
+     "bytes": 225977014,
+     "sha256": "db574cba4d0859380bfe76baa06bd6d1c7e68a1d55efb9890c019ca0a87f0795",
+     "bbox": [
+      9.6867,
+      42.2377,
+      12.3713,
+      44.4727
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-52-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-52-routing",
+      "name": {
+       "tr": "Toscana rota verisi",
+       "en": "Toscana routing data"
+      },
+      "file": "it-52-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-52-routing.tar.gz",
+      "bytes": 109306711,
+      "sha256": "385433f18055d9fcfd0cc09ae1570f70dfadfbf1c55d6bbb5b0701032f73cd24",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-32",
+     "name": {
+      "tr": "Trentino-Alto Adige",
+      "en": "Trentino-Alto Adige"
+     },
+     "file": "it-32-map.pmtiles",
+     "bytes": 147117092,
+     "sha256": "6a9e88a3c3adfb12c41099163dbf2ff98df58368c05e651ecb81f3ac5f690f13",
+     "bbox": [
+      10.3818,
+      45.6735,
+      12.4776,
+      47.0918
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-32-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-32-routing",
+      "name": {
+       "tr": "Trentino-Alto Adige rota verisi",
+       "en": "Trentino-Alto Adige routing data"
+      },
+      "file": "it-32-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-32-routing.tar.gz",
+      "bytes": 84027938,
+      "sha256": "0030b30d6c237d1c45850855c0440cfc0b144184cc3ecd644aa7397976bdadf3",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-55",
+     "name": {
+      "tr": "Umbria",
+      "en": "Umbria"
+     },
+     "file": "it-55-map.pmtiles",
+     "bytes": 62732869,
+     "sha256": "d052dd044a5013470f63d8b5884a9cb86e7bb18c01798b1e45dd044eac58d1e1",
+     "bbox": [
+      11.8919,
+      42.3641,
+      13.2642,
+      43.6173
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-55-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-55-routing",
+      "name": {
+       "tr": "Umbria rota verisi",
+       "en": "Umbria routing data"
+      },
+      "file": "it-55-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-55-routing.tar.gz",
+      "bytes": 41844202,
+      "sha256": "d4a4861bd6077be7c2ba6a73eab8464bac7d4333d3e8cf39c68a8dd86b26e97e",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-23",
+     "name": {
+      "tr": "Valle d'Aosta",
+      "en": "Valle d'Aosta"
+     },
+     "file": "it-23-map.pmtiles",
+     "bytes": 26482484,
+     "sha256": "f6379a27b90541707c984ad59dba87065ea84ce89dac421f8e2d3156928a03b5",
+     "bbox": [
+      6.8013,
+      45.467,
+      7.939,
+      45.9878
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-23-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-23-routing",
+      "name": {
+       "tr": "Valle d'Aosta rota verisi",
+       "en": "Valle d'Aosta routing data"
+      },
+      "file": "it-23-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-23-routing.tar.gz",
+      "bytes": 12410034,
+      "sha256": "67b37334e830c3e1efc69c7339f61b67b51b75b0ec8bb3787ed1d30bf9b69804",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "IT-34",
+     "name": {
+      "tr": "Veneto",
+      "en": "Veneto"
+     },
+     "file": "it-34-map.pmtiles",
+     "bytes": 268886149,
+     "sha256": "0be482dd72e1b3c03c4d88f3c8a88ec1b7c77d09763034f5c085cc47674f76cf",
+     "bbox": [
+      10.6236,
+      44.7907,
+      13.1021,
+      46.6805
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-34-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "IT-34-routing",
+      "name": {
+       "tr": "Veneto rota verisi",
+       "en": "Veneto routing data"
+      },
+      "file": "it-34-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-34-routing.tar.gz",
+      "bytes": 128524871,
+      "sha256": "d22a67963996d5b291736826e024252135e4fa160f4e57d9e3d444f82174d01a",
+      "built": "2026-12-10"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "IT-routing-base",
+    "name": {
+     "tr": "İtalya ana yollar rota verisi",
+     "en": "Italy main roads routing data"
+    },
+    "file": "it-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-routing-base.tar.gz",
+    "bytes": 158500126,
+    "sha256": "694783993ebc82023fad9035bc69ae5a534cec3de42b37b6b17f6e657afc68da",
+    "built": "2026-12-10"
+   },
+   "search": {
+    "file": "it-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-search.sqlite.gz",
+    "bytes": 283027337,
+    "sha256": "3dcafb96f002d4d0ed5096296c8a5e89225057a866f543f7c1f8008a70ff9ecf",
+    "built": "2026-12-10"
+   }
   },
   {
    "id": "FR",
