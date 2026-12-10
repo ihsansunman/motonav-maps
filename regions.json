@@ -3203,7 +3203,598 @@
     "tr": "İspanya",
     "en": "Spain"
    },
-   "available": false
+   "available": false,
+   "parts": [
+    {
+     "id": "ES-AN",
+     "name": {
+      "tr": "Andalucía",
+      "en": "Andalucía"
+     },
+     "file": "es-an-map.pmtiles",
+     "bytes": 284883660,
+     "sha256": "f4bb08dc03e94716572d36ed2e79a6df676fec8f6c46407a0b2697f6b6625c97",
+     "bbox": [
+      -7.5228,
+      35.9377,
+      -1.6301,
+      38.7291
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-an-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-AN-routing",
+      "name": {
+       "tr": "Andalucía rota verisi",
+       "en": "Andalucía routing data"
+      },
+      "file": "es-an-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-an-routing.tar.gz",
+      "bytes": 121511301,
+      "sha256": "a5079285602a4da5a29ea3a560313ff8fd641f46bab023c7039c707bd1e368a9",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-AR",
+     "name": {
+      "tr": "Aragón",
+      "en": "Aragón"
+     },
+     "file": "es-ar-map.pmtiles",
+     "bytes": 196363973,
+     "sha256": "44e417740fbf5e6d3938a1f1f0c66311559cd26ebd09fc05146586c53dd46c8b",
+     "bbox": [
+      -2.1737,
+      39.8468,
+      0.7713,
+      42.9245
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ar-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-AR-routing",
+      "name": {
+       "tr": "Aragón rota verisi",
+       "en": "Aragón routing data"
+      },
+      "file": "es-ar-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ar-routing.tar.gz",
+      "bytes": 111824083,
+      "sha256": "83eb6635dd03448b1de47cd5f3b300e2720d087e44ba14540fbe79dc8a12bae8",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-CN",
+     "name": {
+      "tr": "Canarias",
+      "en": "Canarias"
+     },
+     "file": "es-cn-map.pmtiles",
+     "bytes": 62234594,
+     "sha256": "8d74376b72ba30bc52bccac6f4ea43d2400e5969f75f98dc306c5ef4e20cb011",
+     "bbox": [
+      -18.1608,
+      27.6377,
+      -13.335,
+      29.416
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-cn-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-CN-routing",
+      "name": {
+       "tr": "Canarias rota verisi",
+       "en": "Canarias routing data"
+      },
+      "file": "es-cn-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-cn-routing.tar.gz",
+      "bytes": 1137,
+      "sha256": "af70def0597c9e4e0da59c679ef762fa056ad3740f4bcb0f5d9c8b3906e25807",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-CB",
+     "name": {
+      "tr": "Cantabria",
+      "en": "Cantabria"
+     },
+     "file": "es-cb-map.pmtiles",
+     "bytes": 44367109,
+     "sha256": "8fe5ed6abbc6684045a08bb4e78b99790ed050f03873080405d3a1cf1caf4afa",
+     "bbox": [
+      -4.8517,
+      42.7581,
+      -3.1496,
+      43.5137
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-cb-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-CB-routing",
+      "name": {
+       "tr": "Cantabria rota verisi",
+       "en": "Cantabria routing data"
+      },
+      "file": "es-cb-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-cb-routing.tar.gz",
+      "bytes": 25019318,
+      "sha256": "fbb64397191a911f6c4b546676877a10d211ebbb9802d16d9f50c71ee5f7b002",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-CL",
+     "name": {
+      "tr": "Castilla y León",
+      "en": "Castilla y León"
+     },
+     "file": "es-cl-map.pmtiles",
+     "bytes": 353703660,
+     "sha256": "6b01bdb0b99c29b9cdedd97346000ea8eeef8048bcf3c83c286bcf4964566c18",
+     "bbox": [
+      -7.0771,
+      40.0825,
+      -1.7754,
+      43.2382
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-cl-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-CL-routing",
+      "name": {
+       "tr": "Castilla y León rota verisi",
+       "en": "Castilla y León routing data"
+      },
+      "file": "es-cl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-cl-routing.tar.gz",
+      "bytes": 210018916,
+      "sha256": "bb2d0c8fe1a54f027063303a2e05be9b46bbe7631601a2a8a8bbc0191606eb0c",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-CM",
+     "name": {
+      "tr": "Castilla-La Mancha",
+      "en": "Castilla-La Mancha"
+     },
+     "file": "es-cm-map.pmtiles",
+     "bytes": 210059781,
+     "sha256": "0b1c33a629a62a0c2606864859692c04144084fd8bc982f8780ad76bfd06729f",
+     "bbox": [
+      -5.4061,
+      38.0224,
+      -0.9158,
+      41.3276
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-cm-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-CM-routing",
+      "name": {
+       "tr": "Castilla-La Mancha rota verisi",
+       "en": "Castilla-La Mancha routing data"
+      },
+      "file": "es-cm-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-cm-routing.tar.gz",
+      "bytes": 158578335,
+      "sha256": "62c61342a0c7ae6a76727fae44403549f20208097a6bc0b6176954e9d6691c9c",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-CT",
+     "name": {
+      "tr": "Cataluña/Catalunya",
+      "en": "Cataluña/Catalunya"
+     },
+     "file": "es-ct-map.pmtiles",
+     "bytes": 314082283,
+     "sha256": "6d92dbed5f94ae1dea5d3082ba7480c76ada5e09d61cd2870de8e5285defee73",
+     "bbox": [
+      0.1592,
+      40.523,
+      3.3238,
+      42.8615
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ct-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-CT-routing",
+      "name": {
+       "tr": "Cataluña/Catalunya rota verisi",
+       "en": "Cataluña/Catalunya routing data"
+      },
+      "file": "es-ct-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ct-routing.tar.gz",
+      "bytes": 134332445,
+      "sha256": "613319fd824cd878d32a13dcf6d864c6dc6637a15bb91a82a61d8cec4c40671d",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-CE",
+     "name": {
+      "tr": "Ciudad Autónoma de Ceuta",
+      "en": "Ciudad Autónoma de Ceuta"
+     },
+     "file": "es-ce-map.pmtiles",
+     "bytes": 1309693,
+     "sha256": "9fe418ea484458242d73fb181daae10ccfbe86b85e93a28436045a34a8b41f69",
+     "bbox": [
+      -5.4218,
+      35.8707,
+      -5.2783,
+      35.918
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ce-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-CE-routing",
+      "name": {
+       "tr": "Ciudad Autónoma de Ceuta rota verisi",
+       "en": "Ciudad Autónoma de Ceuta routing data"
+      },
+      "file": "es-ce-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ce-routing.tar.gz",
+      "bytes": 337590,
+      "sha256": "cfea577d3edf9ed43f02025e573dca8b422f3ce999a6321bdc68041ebf1bfd8b",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-ML",
+     "name": {
+      "tr": "Ciudad Autónoma de Melilla",
+      "en": "Ciudad Autónoma de Melilla"
+     },
+     "file": "es-ml-map.pmtiles",
+     "bytes": 1780435,
+     "sha256": "d1f689a42d74bc0b90efb829429623a8753bdc6ec167c4420ff43c6ac29958e0",
+     "bbox": [
+      -4.3012,
+      35.1706,
+      -2.4187,
+      35.3203
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ml-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-ML-routing",
+      "name": {
+       "tr": "Ciudad Autónoma de Melilla rota verisi",
+       "en": "Ciudad Autónoma de Melilla routing data"
+      },
+      "file": "es-ml-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ml-routing.tar.gz",
+      "bytes": 464889,
+      "sha256": "3a5580bb434c046cb1460c13b4c314355b75227e5e5799a52854d6fdecfb0b04",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-NC",
+     "name": {
+      "tr": "Comunidad Foral de Navarra",
+      "en": "Comunidad Foral de Navarra"
+     },
+     "file": "es-nc-map.pmtiles",
+     "bytes": 71430624,
+     "sha256": "99e7b81e790125f87fa2bc74d4a130caf0de8f956fd956b5e6f96ac14fc0926b",
+     "bbox": [
+      -2.5001,
+      41.9099,
+      -0.724,
+      43.3148
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-nc-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-NC-routing",
+      "name": {
+       "tr": "Comunidad Foral de Navarra rota verisi",
+       "en": "Comunidad Foral de Navarra routing data"
+      },
+      "file": "es-nc-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-nc-routing.tar.gz",
+      "bytes": 55080926,
+      "sha256": "ca6c8b586373997202674c5fbbe203934d63e1e2b8a39f6cb2a8251f994c3c73",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-MD",
+     "name": {
+      "tr": "Comunidad de Madrid",
+      "en": "Comunidad de Madrid"
+     },
+     "file": "es-md-map.pmtiles",
+     "bytes": 84937017,
+     "sha256": "2173e59b24ae4245d86781db17f9c0abbb90ff9d1a9eb2b97c3d980519d5fc90",
+     "bbox": [
+      -4.5791,
+      39.8847,
+      -3.053,
+      41.1657
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-md-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-MD-routing",
+      "name": {
+       "tr": "Comunidad de Madrid rota verisi",
+       "en": "Comunidad de Madrid routing data"
+      },
+      "file": "es-md-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-md-routing.tar.gz",
+      "bytes": 68980477,
+      "sha256": "ad46df9a127dd9ee63f29658365162bd1d30635bc004be07154808a6e15be83b",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-VC",
+     "name": {
+      "tr": "Comunitat Valenciana",
+      "en": "Comunitat Valenciana"
+     },
+     "file": "es-vc-map.pmtiles",
+     "bytes": 168071317,
+     "sha256": "0d84dc42b82d63e9d96a8801a2965f7dbc43f390ab23dc2103a264eb97f906cd",
+     "bbox": [
+      -1.5289,
+      37.8438,
+      0.6886,
+      40.7886
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-vc-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-VC-routing",
+      "name": {
+       "tr": "Comunitat Valenciana rota verisi",
+       "en": "Comunitat Valenciana routing data"
+      },
+      "file": "es-vc-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-vc-routing.tar.gz",
+      "bytes": 107318801,
+      "sha256": "2037393924bd414fc8eee21e5745998f5e98fede34f0689a10c208daa5eb5d7d",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-EX",
+     "name": {
+      "tr": "Extremadura",
+      "en": "Extremadura"
+     },
+     "file": "es-ex-map.pmtiles",
+     "bytes": 85177356,
+     "sha256": "be1de30ab314a412a4dfec39a9181dd0955321d990152a25813f13a98cdfa67d",
+     "bbox": [
+      -7.545,
+      37.941,
+      -4.6478,
+      40.4866
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ex-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-EX-routing",
+      "name": {
+       "tr": "Extremadura rota verisi",
+       "en": "Extremadura routing data"
+      },
+      "file": "es-ex-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ex-routing.tar.gz",
+      "bytes": 37830026,
+      "sha256": "0e884dbd8cbb3f58035e9a216ac7b1803e84ed1b45195c329c7df8033285a734",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-GA",
+     "name": {
+      "tr": "Galicia",
+      "en": "Galicia"
+     },
+     "file": "es-ga-map.pmtiles",
+     "bytes": 184646177,
+     "sha256": "d9fffbe1ea4eb40c2494b1bf6b6f677c74b10aa35fb9653477e150e5a7a660e2",
+     "bbox": [
+      -9.3011,
+      41.8072,
+      -6.734,
+      43.7914
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ga-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-GA-routing",
+      "name": {
+       "tr": "Galicia rota verisi",
+       "en": "Galicia routing data"
+      },
+      "file": "es-ga-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ga-routing.tar.gz",
+      "bytes": 72391689,
+      "sha256": "703de3f64a599ee5edbfc47b7da22896cd578db4ffa259cd79ca66ab268b81a0",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-IB",
+     "name": {
+      "tr": "Illes Balears",
+      "en": "Illes Balears"
+     },
+     "file": "es-ib-map.pmtiles",
+     "bytes": 51357349,
+     "sha256": "b0e33926730cdafcf9b4a1d9a21f4fb175440738f12caa8d55e908df5d1f172d",
+     "bbox": [
+      1.1587,
+      38.6404,
+      4.3278,
+      40.0946
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ib-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-IB-routing",
+      "name": {
+       "tr": "Illes Balears rota verisi",
+       "en": "Illes Balears routing data"
+      },
+      "file": "es-ib-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ib-routing.tar.gz",
+      "bytes": 18046932,
+      "sha256": "3a1eefa4b0a9d8e5836bb72782ab359233b622940a639b84944651547011b873",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-RI",
+     "name": {
+      "tr": "La Rioja",
+      "en": "La Rioja"
+     },
+     "file": "es-ri-map.pmtiles",
+     "bytes": 26922930,
+     "sha256": "8d507248e17328b1381920a16299814ce0d499dd8693b0bf3a811dc23f4ddfbf",
+     "bbox": [
+      -3.1343,
+      41.9191,
+      -1.679,
+      42.6443
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ri-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-RI-routing",
+      "name": {
+       "tr": "La Rioja rota verisi",
+       "en": "La Rioja routing data"
+      },
+      "file": "es-ri-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-ri-routing.tar.gz",
+      "bytes": 21670451,
+      "sha256": "8df1c0cab6cd376a0d183ae6b483801a7bc065aaf7c2047e8b808c1b499c4ce6",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-PV",
+     "name": {
+      "tr": "País Vasco/Euskadi",
+      "en": "País Vasco/Euskadi"
+     },
+     "file": "es-pv-map.pmtiles",
+     "bytes": 100266727,
+     "sha256": "01788105055bc4393e4484652cb537f6de87ac8567e4f703d618e6f1e507e9fd",
+     "bbox": [
+      -3.4501,
+      42.4723,
+      -1.7294,
+      43.457
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-pv-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-PV-routing",
+      "name": {
+       "tr": "País Vasco/Euskadi rota verisi",
+       "en": "País Vasco/Euskadi routing data"
+      },
+      "file": "es-pv-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-pv-routing.tar.gz",
+      "bytes": 59984660,
+      "sha256": "48841dd1ddcd35447e6cc0789bc60b66c5fce948f7505479dff8174291535c6e",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-AS",
+     "name": {
+      "tr": "Principado de Asturias",
+      "en": "Principado de Asturias"
+     },
+     "file": "es-as-map.pmtiles",
+     "bytes": 59051294,
+     "sha256": "4b5e3b1c5283169c47a647302d4424117d9f95548f64aa85e6785117ff4b714a",
+     "bbox": [
+      -7.1825,
+      42.8826,
+      -4.5113,
+      43.6645
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-as-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-AS-routing",
+      "name": {
+       "tr": "Principado de Asturias rota verisi",
+       "en": "Principado de Asturias routing data"
+      },
+      "file": "es-as-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-as-routing.tar.gz",
+      "bytes": 24210918,
+      "sha256": "aadd966bea86a8f6e09f37f7e40caf385724ca1d68b586a248ad9c7d7ad162a9",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "ES-MC",
+     "name": {
+      "tr": "Región de Murcia",
+      "en": "Región de Murcia"
+     },
+     "file": "es-mc-map.pmtiles",
+     "bytes": 55680526,
+     "sha256": "8b480bd4b6fde41f6b7a55a8057319ed3866befe843e421afc290538dc602cec",
+     "bbox": [
+      -2.3444,
+      37.3738,
+      -0.6881,
+      38.7551
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-mc-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "ES-MC-routing",
+      "name": {
+       "tr": "Región de Murcia rota verisi",
+       "en": "Región de Murcia routing data"
+      },
+      "file": "es-mc-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-mc-routing.tar.gz",
+      "bytes": 53703529,
+      "sha256": "4dcc2b449a7ccca2df183e21902b74fc00c9b35a45dc801944138ebdf87c44e4",
+      "built": "2026-12-10"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "ES-routing-base",
+    "name": {
+     "tr": "İspanya ana yollar rota verisi",
+     "en": "Spain main roads routing data"
+    },
+    "file": "es-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-routing-base.tar.gz",
+    "bytes": 126552946,
+    "sha256": "280c53dad9bcf25aa4fbfe4f63d64a84ec4af875dd365196c6f4029a6d006a17",
+    "built": "2026-12-10"
+   },
+   "search": {
+    "file": "es-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-search.sqlite.gz",
+    "bytes": 195347629,
+    "sha256": "a752660625525653402993d6afcd2a4871aaf0895168a5aeb97e2ea3b37e7d24",
+    "built": "2026-12-10"
+   }
   },
   {
    "id": "AT",
