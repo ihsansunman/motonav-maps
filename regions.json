@@ -4146,6 +4146,18 @@
     "bytes": 529725270,
     "sha256": "28bb0b3d331d1f9a497d63915d094cd65c80225dd32388648d9f30026bff5b69",
     "built": "2026-12-10"
+   },
+   "elevation": {
+    "id": "FR-elevation",
+    "name": {
+     "tr": "Fransa yükseklik verisi",
+     "en": "France elevation data"
+    },
+    "file": "fr-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-elevation.bin.gz",
+    "bytes": 83708375,
+    "sha256": "964b2efceedb06e3cc34ae2b6180fabba061bdb9e71262e43a097f336c6d8432",
+    "built": "2026-12-10"
    }
   },
   {
