@@ -2534,7 +2534,7 @@
     "tr": "Almanya",
     "en": "Germany"
    },
-   "available": false,
+   "available": true,
    "parts": [
     {
      "id": "DE-BW",
@@ -3084,7 +3084,7 @@
     "tr": "İtalya",
     "en": "Italy"
    },
-   "available": false,
+   "available": true,
    "parts": [
     {
      "id": "IT-65",
@@ -3730,7 +3730,7 @@
     "tr": "Fransa",
     "en": "France"
    },
-   "available": false,
+   "available": true,
    "parts": [
     {
      "id": "FR-ARA",
@@ -4166,7 +4166,7 @@
     "tr": "İspanya",
     "en": "Spain"
    },
-   "available": false,
+   "available": true,
    "parts": [
     {
      "id": "ES-AN",

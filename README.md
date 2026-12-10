@@ -39,8 +39,8 @@ box, side by side, through [`.github/workflows/country.yml`](.github/workflows/c
    Releases. Countries publish in parallel; if the catalog push is rejected, the job takes the latest catalog and
    writes its entry again.
 
-New countries stay `"available": false` in the catalog until an app version supports them. Only Turkey's Release is
-marked "Latest".
+New countries stay `"available": false` in the catalog until an app version supports them (Germany, Italy, Spain and
+France were opened on 2026-12-10, app 0.7.14). Only Turkey's Release is marked "Latest".
 
 Inside a country, the stages run as separate jobs so that a large country fits GitHub's 6-hour job limit:
 
