@@ -3706,7 +3706,423 @@
     "tr": "Fransa",
     "en": "France"
    },
-   "available": false
+   "available": false,
+   "parts": [
+    {
+     "id": "FR-ARA",
+     "name": {
+      "tr": "Auvergne-Rhône-Alpes",
+      "en": "Auvergne-Rhône-Alpes"
+     },
+     "file": "fr-ara-map.pmtiles",
+     "bytes": 794394337,
+     "sha256": "2c56cc78815181a462cd8fc870e828c080797f34940e42ba7940f857a218b2c4",
+     "bbox": [
+      2.0629,
+      44.1155,
+      7.1856,
+      46.8043
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-ara-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-ARA-routing",
+      "name": {
+       "tr": "Auvergne-Rhône-Alpes rota verisi",
+       "en": "Auvergne-Rhône-Alpes routing data"
+      },
+      "file": "fr-ara-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-ara-routing.tar.gz",
+      "bytes": 328891338,
+      "sha256": "5fc7c2acbebbae255fcedb73a2debdf38e6510c5c579e78ce55ebee337ba800f",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-BFC",
+     "name": {
+      "tr": "Bourgogne-Franche-Comté",
+      "en": "Bourgogne-Franche-Comté"
+     },
+     "file": "fr-bfc-map.pmtiles",
+     "bytes": 464586316,
+     "sha256": "75953fe134f3121270eec99194a3f59d381559c4f1a2230b9e9c3a49f07266bb",
+     "bbox": [
+      2.8449,
+      46.1561,
+      7.1434,
+      48.4001
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-bfc-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-BFC-routing",
+      "name": {
+       "tr": "Bourgogne-Franche-Comté rota verisi",
+       "en": "Bourgogne-Franche-Comté routing data"
+      },
+      "file": "fr-bfc-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-bfc-routing.tar.gz",
+      "bytes": 171080204,
+      "sha256": "78192a08d0919e2564fc2f816614490beb8dc177c822459e6df97f5edaaca962",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-BRE",
+     "name": {
+      "tr": "Bretagne",
+      "en": "Bretagne"
+     },
+     "file": "fr-bre-map.pmtiles",
+     "bytes": 339939065,
+     "sha256": "dee044aa780b8b9d00e4a60c57ea19602971507d6df890fbeeaf9630e1f03ff0",
+     "bbox": [
+      -5.1413,
+      47.2779,
+      -1.0156,
+      48.901
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-bre-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-BRE-routing",
+      "name": {
+       "tr": "Bretagne rota verisi",
+       "en": "Bretagne routing data"
+      },
+      "file": "fr-bre-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-bre-routing.tar.gz",
+      "bytes": 114879728,
+      "sha256": "b9cdfbd2daf37739d4339a879b733788ac6e92661786179718d90e24fcd5872f",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-CVL",
+     "name": {
+      "tr": "Centre-Val de Loire",
+      "en": "Centre-Val de Loire"
+     },
+     "file": "fr-cvl-map.pmtiles",
+     "bytes": 322186408,
+     "sha256": "c7da033ad0ecb70d6ced10f8e3a80e35b3739bed9718787285b3228083b9ac13",
+     "bbox": [
+      0.0527,
+      46.3471,
+      3.1287,
+      48.941
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-cvl-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-CVL-routing",
+      "name": {
+       "tr": "Centre-Val de Loire rota verisi",
+       "en": "Centre-Val de Loire routing data"
+      },
+      "file": "fr-cvl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-cvl-routing.tar.gz",
+      "bytes": 205464828,
+      "sha256": "702a6f1f40c6ceac61137de1e80501d6fb4267cd33d79295ab44260173e42049",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-20R",
+     "name": {
+      "tr": "Corse",
+      "en": "Corse"
+     },
+     "file": "fr-20r-map.pmtiles",
+     "bytes": 45948163,
+     "sha256": "cc4908ad2f2f13d6cb6cab1e1e86fa0f4e912b46bf695269e2f676686afcf112",
+     "bbox": [
+      8.5347,
+      41.3339,
+      9.5601,
+      43.0276
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-20r-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-20R-routing",
+      "name": {
+       "tr": "Corse rota verisi",
+       "en": "Corse routing data"
+      },
+      "file": "fr-20r-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-20r-routing.tar.gz",
+      "bytes": 9895785,
+      "sha256": "43d1056fdc33b9e21a0bf270f8553f854cd6e5cbd1c000a2a0cf9258168d7102",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-GES",
+     "name": {
+      "tr": "Grand Est",
+      "en": "Grand Est"
+     },
+     "file": "fr-ges-map.pmtiles",
+     "bytes": 505328493,
+     "sha256": "89aac6880ee51e0e74ab94a99eeb640d45d5961360cf33161e8b812c94d9d44c",
+     "bbox": [
+      3.3837,
+      47.4203,
+      8.2325,
+      50.1691
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-ges-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-GES-routing",
+      "name": {
+       "tr": "Grand Est rota verisi",
+       "en": "Grand Est routing data"
+      },
+      "file": "fr-ges-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-ges-routing.tar.gz",
+      "bytes": 172878065,
+      "sha256": "37aa94c95c524b09ff95bcebbc8c42dfdbc2e60a540055168e73fb93f0b88431",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-HDF",
+     "name": {
+      "tr": "Hauts-de-France",
+      "en": "Hauts-de-France"
+     },
+     "file": "fr-hdf-map.pmtiles",
+     "bytes": 384054384,
+     "sha256": "46f185a5da1fa2046dff3a4ea4e1dc86548f54cb1a779bcec484eabb7fb8e113",
+     "bbox": [
+      1.3806,
+      48.8372,
+      4.2558,
+      51.089
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-hdf-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-HDF-routing",
+      "name": {
+       "tr": "Hauts-de-France rota verisi",
+       "en": "Hauts-de-France routing data"
+      },
+      "file": "fr-hdf-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-hdf-routing.tar.gz",
+      "bytes": 177553345,
+      "sha256": "c854559efe7633e7cd71ff0134155b26c32c3389c89a5e8751c4ed909f707e04",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-NOR",
+     "name": {
+      "tr": "Normandie",
+      "en": "Normandie"
+     },
+     "file": "fr-nor-map.pmtiles",
+     "bytes": 296261812,
+     "sha256": "03365ebdf3b9059fa215acfac000b2172cc378a20f87aa0f9f703fde4da02997",
+     "bbox": [
+      -1.9485,
+      48.1799,
+      1.8029,
+      50.0722
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-nor-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-NOR-routing",
+      "name": {
+       "tr": "Normandie rota verisi",
+       "en": "Normandie routing data"
+      },
+      "file": "fr-nor-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-nor-routing.tar.gz",
+      "bytes": 126742251,
+      "sha256": "02ecf67033786ed12c38cf43037277c71d32cc43eb85b8fe95e8e405dfb4b8e5",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-NAQ",
+     "name": {
+      "tr": "Nouvelle-Aquitaine",
+      "en": "Nouvelle-Aquitaine"
+     },
+     "file": "fr-naq-map.pmtiles",
+     "bytes": 724733209,
+     "sha256": "0c89b98526d696d59dcf9acc61f658885813143d1f3e6e92129d938ae827b76c",
+     "bbox": [
+      -1.7921,
+      42.7779,
+      2.6112,
+      47.176
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-naq-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-NAQ-routing",
+      "name": {
+       "tr": "Nouvelle-Aquitaine rota verisi",
+       "en": "Nouvelle-Aquitaine routing data"
+      },
+      "file": "fr-naq-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-naq-routing.tar.gz",
+      "bytes": 353078681,
+      "sha256": "8393fdf939aa272d97966dffbecb0ee20d2009480d92465624ded22732c01178",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-OCC",
+     "name": {
+      "tr": "Occitanie",
+      "en": "Occitanie"
+     },
+     "file": "fr-occ-map.pmtiles",
+     "bytes": 715245748,
+     "sha256": "6cbb8f1d2c754489a43c8b64ef63ef5d667d0aab426ee90fe6b257f486b31cf9",
+     "bbox": [
+      -0.3272,
+      42.3335,
+      4.8456,
+      45.0467
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-occ-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-OCC-routing",
+      "name": {
+       "tr": "Occitanie rota verisi",
+       "en": "Occitanie routing data"
+      },
+      "file": "fr-occ-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-occ-routing.tar.gz",
+      "bytes": 294412880,
+      "sha256": "c233f02353528fa72ed0131ff9889996492abd393911d9c2f3b9656a8e4030b8",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-PDL",
+     "name": {
+      "tr": "Pays de la Loire",
+      "en": "Pays de la Loire"
+     },
+     "file": "fr-pdl-map.pmtiles",
+     "bytes": 384197908,
+     "sha256": "f5cb95a3e55e73164b95d80123ae93553805e74534685f685dcc91e4fb8bc7ec",
+     "bbox": [
+      -2.6257,
+      46.2667,
+      0.9167,
+      48.568
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-pdl-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-PDL-routing",
+      "name": {
+       "tr": "Pays de la Loire rota verisi",
+       "en": "Pays de la Loire routing data"
+      },
+      "file": "fr-pdl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-pdl-routing.tar.gz",
+      "bytes": 186108604,
+      "sha256": "a4f1b8f27658433893db47f63fe3f691a40e3d0ba3b3947d597391aea41a434a",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-PAC",
+     "name": {
+      "tr": "Provence-Alpes-Côte d'Azur",
+      "en": "Provence-Alpes-Côte d'Azur"
+     },
+     "file": "fr-pac-map.pmtiles",
+     "bytes": 342085955,
+     "sha256": "63213e37ea2ad813fe47e1b06d1aa99734cca672735ee4dace4ed067875adf5f",
+     "bbox": [
+      4.2302,
+      42.9821,
+      7.719,
+      45.1268
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-pac-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-PAC-routing",
+      "name": {
+       "tr": "Provence-Alpes-Côte d'Azur rota verisi",
+       "en": "Provence-Alpes-Côte d'Azur routing data"
+      },
+      "file": "fr-pac-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-pac-routing.tar.gz",
+      "bytes": 191427334,
+      "sha256": "a193176acea177e6f05246ad13878e3caef478b6eaa229c67787aeb36951fe90",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "FR-IDF",
+     "name": {
+      "tr": "Île-de-France",
+      "en": "Île-de-France"
+     },
+     "file": "fr-idf-map.pmtiles",
+     "bytes": 251019884,
+     "sha256": "c39536c8f8585897a4a7eed119724486c37995ed0d39ef4130d7283449682fa8",
+     "bbox": [
+      1.4463,
+      48.1201,
+      3.559,
+      49.2415
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-idf-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "FR-IDF-routing",
+      "name": {
+       "tr": "Île-de-France rota verisi",
+       "en": "Île-de-France routing data"
+      },
+      "file": "fr-idf-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-idf-routing.tar.gz",
+      "bytes": 129604220,
+      "sha256": "a8127cf7a4715211ddbf8be37d6e2874cf9eaa7b49a3182bb11c3d6e7d80f0fa",
+      "built": "2026-12-10"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "FR-routing-base",
+    "name": {
+     "tr": "Fransa ana yollar rota verisi",
+     "en": "France main roads routing data"
+    },
+    "file": "fr-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-routing-base.tar.gz",
+    "bytes": 295839170,
+    "sha256": "0cfbd7aa0079e1f7e27e0766b50452cd4f824d7af60d2dc6c89c84cc9aeb8ddb",
+    "built": "2026-12-10"
+   },
+   "search": {
+    "id": "FR-search",
+    "name": {
+     "tr": "Fransa arama verisi",
+     "en": "France search data"
+    },
+    "file": "fr-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/fr-2026-12-10/fr-search.sqlite.gz",
+    "bytes": 529725270,
+    "sha256": "28bb0b3d331d1f9a497d63915d094cd65c80225dd32388648d9f30026bff5b69",
+    "built": "2026-12-10"
+   }
   },
   {
    "id": "ES",
