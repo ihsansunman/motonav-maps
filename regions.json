@@ -3040,6 +3040,18 @@
     "bytes": 1076756063,
     "sha256": "254e781c0dbc3625e7d51f76ebf1187efb5014a3ede7838e73d634fd1950eebd",
     "built": "2026-12-10"
+   },
+   "elevation": {
+    "id": "DE-elevation",
+    "name": {
+     "tr": "Almanya yükseklik verisi",
+     "en": "Germany elevation data"
+    },
+    "file": "de-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-elevation.bin.gz",
+    "bytes": 51432879,
+    "sha256": "787c8152ee2c12899a5db7aeed956939c5651981bcdf962926b99fbf7cff3ee3",
+    "built": "2026-12-10"
    }
   },
   {
