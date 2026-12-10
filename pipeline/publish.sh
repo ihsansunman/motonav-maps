@@ -14,7 +14,9 @@ TAG="$cc-$BUILT"
 CATALOG="$HERE/../regions.json"
 NAME=$(python3 -c 'import json,sys; print(next(c for c in json.load(open(sys.argv[1]))["countries"] if c["id"]==sys.argv[2])["name"]["tr"])' "$CATALOG" "$CC")
 HAS_ELEV=$(python3 -c 'import json,sys; print("elevation" in next(c for c in json.load(open(sys.argv[1]))["countries"] if c["id"]==sys.argv[2]))' "$CATALOG" "$CC")
-NOTES="MotoNav çevrimdışı veri, $NAME, $BUILT: harita, rota (Valhalla 3.9.0; ana yollar ve bölge bölge), arama dizini$([ "$HAS_ELEV" = True ] && echo ", yükseklik").
+ELEV_NOTE=""
+if [ "$HAS_ELEV" = True ]; then ELEV_NOTE=", yükseklik"; fi
+NOTES="MotoNav çevrimdışı veri, $NAME, $BUILT: harita, rota (Valhalla 3.9.0; ana yollar ve bölge bölge), arama dizini$ELEV_NOTE.
 
 Map data © OpenStreetMap contributors, ODbL 1.0 (https://opendatacommons.org/licenses/odbl/).
 Elevation produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
