@@ -4750,6 +4750,18 @@
     "bytes": 195347629,
     "sha256": "a752660625525653402993d6afcd2a4871aaf0895168a5aeb97e2ea3b37e7d24",
     "built": "2026-12-10"
+   },
+   "elevation": {
+    "id": "ES-elevation",
+    "name": {
+     "tr": "İspanya yükseklik verisi",
+     "en": "Spain elevation data"
+    },
+    "file": "es-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-elevation.bin.gz",
+    "bytes": 71133420,
+    "sha256": "2d33c0fd3775539977c62c2172724025908b7ebcadb58da43da12ced39e0a348",
+    "built": "2026-12-10"
    }
   },
   {
