@@ -2534,7 +2534,513 @@
     "tr": "Almanya",
     "en": "Germany"
    },
-   "available": false
+   "available": false,
+   "parts": [
+    {
+     "id": "DE-BW",
+     "name": {
+      "tr": "Baden-Württemberg",
+      "en": "Baden-Württemberg"
+     },
+     "file": "de-bw-map.pmtiles",
+     "bytes": 687476423,
+     "sha256": "17697724324f38428dc3797ff9735292b5e8897235920b2aea567639b312e251",
+     "bbox": [
+      7.5119,
+      47.5324,
+      10.4957,
+      49.7915
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-bw-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-BW-routing",
+      "name": {
+       "tr": "Baden-Württemberg rota verisi",
+       "en": "Baden-Württemberg routing data"
+      },
+      "file": "de-bw-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-bw-routing.tar.gz",
+      "bytes": 369196044,
+      "sha256": "732696a579cec6d5d5bbce367f882b75e76414026f9943092dd0cd2a71a60e6c",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-BY",
+     "name": {
+      "tr": "Bayern",
+      "en": "Bayern"
+     },
+     "file": "de-by-map.pmtiles",
+     "bytes": 989273720,
+     "sha256": "803b76a691b4bd480308b940c2012435f4ae6b214f455a35314feeca018abf35",
+     "bbox": [
+      8.9765,
+      47.2703,
+      13.8395,
+      50.5642
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-by-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-BY-routing",
+      "name": {
+       "tr": "Bayern rota verisi",
+       "en": "Bayern routing data"
+      },
+      "file": "de-by-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-by-routing.tar.gz",
+      "bytes": 586987572,
+      "sha256": "9a1fbcc5564cbe18e7aaa1d082a968da58dfe0a6964fb06e77ab504efa5d0b3e",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-BE",
+     "name": {
+      "tr": "Berlin",
+      "en": "Berlin"
+     },
+     "file": "de-be-map.pmtiles",
+     "bytes": 65316714,
+     "sha256": "64940239ef4aa0bf2d57bfade3947094b05ab960768039a1d38fe119bf521ee9",
+     "bbox": [
+      13.0883,
+      52.3382,
+      13.7605,
+      52.6749
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-be-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-BE-routing",
+      "name": {
+       "tr": "Berlin rota verisi",
+       "en": "Berlin routing data"
+      },
+      "file": "de-be-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-be-routing.tar.gz",
+      "bytes": 71324917,
+      "sha256": "670418e426278f257ca36473fa9a34bb51cc44dcb15884b095ce65518d251f53",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-BB",
+     "name": {
+      "tr": "Brandenburg",
+      "en": "Brandenburg"
+     },
+     "file": "de-bb-map.pmtiles",
+     "bytes": 277555303,
+     "sha256": "1c69cfb14e2b4e8d37421b2358c08adc06100e43d0465c810526de424a47278d",
+     "bbox": [
+      11.2657,
+      51.359,
+      14.7649,
+      53.5586
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-bb-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-BB-routing",
+      "name": {
+       "tr": "Brandenburg rota verisi",
+       "en": "Brandenburg routing data"
+      },
+      "file": "de-bb-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-bb-routing.tar.gz",
+      "bytes": 203479580,
+      "sha256": "64feb872d2198caa638a410dee42ac709f65ba6b84364635896ed2baa1261926",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-HB",
+     "name": {
+      "tr": "Bremen",
+      "en": "Bremen"
+     },
+     "file": "de-hb-map.pmtiles",
+     "bytes": 22882172,
+     "sha256": "baa0c303caec10179a89082f2bb26c12efd3ad8e5a2e3fa19d1d474975343451",
+     "bbox": [
+      8.4817,
+      53.011,
+      8.9909,
+      53.6101
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-hb-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-HB-routing",
+      "name": {
+       "tr": "Bremen rota verisi",
+       "en": "Bremen routing data"
+      },
+      "file": "de-hb-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-hb-routing.tar.gz",
+      "bytes": 18026937,
+      "sha256": "0e013e2a33ebdd48c8d3621338360a41fa736a4563ba79615cf4d19f8f721b8c",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-HH",
+     "name": {
+      "tr": "Hamburg",
+      "en": "Hamburg"
+     },
+     "file": "de-hh-map.pmtiles",
+     "bytes": 43954606,
+     "sha256": "997243fad18e49d57a711a008eb4925800310fde4b8f985be066c60a268d6dbb",
+     "bbox": [
+      8.4199,
+      53.3953,
+      10.326,
+      53.9643
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-hh-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-HH-routing",
+      "name": {
+       "tr": "Hamburg rota verisi",
+       "en": "Hamburg routing data"
+      },
+      "file": "de-hh-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-hh-routing.tar.gz",
+      "bytes": 58577527,
+      "sha256": "b404cac5c1db19c4756d2c8fa137a994d6dae3f183636bbfbd155933a027275a",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-HE",
+     "name": {
+      "tr": "Hessen",
+      "en": "Hessen"
+     },
+     "file": "de-he-map.pmtiles",
+     "bytes": 383425816,
+     "sha256": "49aaa9c34edfefb1dbad9790f9d9f95f7c47a738602dae4c2790615b43bc5c3c",
+     "bbox": [
+      7.7725,
+      49.3954,
+      10.2358,
+      51.6574
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-he-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-HE-routing",
+      "name": {
+       "tr": "Hessen rota verisi",
+       "en": "Hessen routing data"
+      },
+      "file": "de-he-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-he-routing.tar.gz",
+      "bytes": 279293312,
+      "sha256": "780395a5f3d7eb007b5b0d977e0fc9f04f4a5cd8794f81bd07943c6174775b1b",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-MV",
+     "name": {
+      "tr": "Mecklenburg-Vorpommern",
+      "en": "Mecklenburg-Vorpommern"
+     },
+     "file": "de-mv-map.pmtiles",
+     "bytes": 204899506,
+     "sha256": "f33249d8496eb24a5a06680acfd0caeebd081be831581aa02fa30a06a344042c",
+     "bbox": [
+      10.5937,
+      53.1103,
+      14.4124,
+      54.6849
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-mv-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-MV-routing",
+      "name": {
+       "tr": "Mecklenburg-Vorpommern rota verisi",
+       "en": "Mecklenburg-Vorpommern routing data"
+      },
+      "file": "de-mv-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-mv-routing.tar.gz",
+      "bytes": 62809768,
+      "sha256": "7343950a86127d882bb435001d96d57e0086b86a7c57ae8ddb851f2c9c9036cb",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-NI",
+     "name": {
+      "tr": "Niedersachsen",
+      "en": "Niedersachsen"
+     },
+     "file": "de-ni-map.pmtiles",
+     "bytes": 642551823,
+     "sha256": "75bf5bc7a1bdd5646b143519610cfb42061c64de9544ca12618999361fd9d15f",
+     "bbox": [
+      6.6393,
+      51.2952,
+      11.5978,
+      53.8921
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-ni-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-NI-routing",
+      "name": {
+       "tr": "Niedersachsen rota verisi",
+       "en": "Niedersachsen routing data"
+      },
+      "file": "de-ni-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-ni-routing.tar.gz",
+      "bytes": 456185699,
+      "sha256": "da809afff2231e096342793a42fbfb8d2923ee72c8fb73bbcbd60ef2a4c38604",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-NW",
+     "name": {
+      "tr": "Nordrhein-Westfalen",
+      "en": "Nordrhein-Westfalen"
+     },
+     "file": "de-nw-map.pmtiles",
+     "bytes": 877057225,
+     "sha256": "144daf08c88d7472885c8e7679bef79aa4e5c991570c301d7e38dae30ad5c844",
+     "bbox": [
+      5.8668,
+      50.323,
+      9.4603,
+      52.5314
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-nw-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-NW-routing",
+      "name": {
+       "tr": "Nordrhein-Westfalen rota verisi",
+       "en": "Nordrhein-Westfalen routing data"
+      },
+      "file": "de-nw-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-nw-routing.tar.gz",
+      "bytes": 401540013,
+      "sha256": "a75d654c8abfa1e0749f24d9bbf8ee2d78d9c9a0089ede9bbaf35362be81b540",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-RP",
+     "name": {
+      "tr": "Rheinland-Pfalz",
+      "en": "Rheinland-Pfalz"
+     },
+     "file": "de-rp-map.pmtiles",
+     "bytes": 339159395,
+     "sha256": "96a4c6f47a5101a4fedfe872ef198b2f896733ea9c9f5caf5e40cda144e28aa5",
+     "bbox": [
+      6.1124,
+      48.9666,
+      8.5082,
+      50.9423
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-rp-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-RP-routing",
+      "name": {
+       "tr": "Rheinland-Pfalz rota verisi",
+       "en": "Rheinland-Pfalz routing data"
+      },
+      "file": "de-rp-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-rp-routing.tar.gz",
+      "bytes": 267123929,
+      "sha256": "82e161cbeb6e9f80ffe8753de589615eda211da1b6e857a9ab2dfa5d175918b4",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-SL",
+     "name": {
+      "tr": "Saarland",
+      "en": "Saarland"
+     },
+     "file": "de-sl-map.pmtiles",
+     "bytes": 59772342,
+     "sha256": "e56d3aef4bca3ba259ef1dde1b1cfc3ba3d88cc791b8e560e64a7603ed95cee4",
+     "bbox": [
+      6.357,
+      49.1121,
+      7.4038,
+      49.6394
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-sl-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-SL-routing",
+      "name": {
+       "tr": "Saarland rota verisi",
+       "en": "Saarland routing data"
+      },
+      "file": "de-sl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-sl-routing.tar.gz",
+      "bytes": 24180991,
+      "sha256": "d29e7a0ea567593a75adc1c4525ad9c6ee74a1d083afdfa5a95dba8cced9eeea",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-SN",
+     "name": {
+      "tr": "Sachsen",
+      "en": "Sachsen"
+     },
+     "file": "de-sn-map.pmtiles",
+     "bytes": 299104665,
+     "sha256": "91d62a91fadb0623050aee93c6b1ed5eae2c3b0e8a06823b88f742c3c517c1a8",
+     "bbox": [
+      11.8715,
+      50.1717,
+      15.0418,
+      51.685
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-sn-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-SN-routing",
+      "name": {
+       "tr": "Sachsen rota verisi",
+       "en": "Sachsen routing data"
+      },
+      "file": "de-sn-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-sn-routing.tar.gz",
+      "bytes": 135311005,
+      "sha256": "0b9fa08e6012d3f3016757d13aaa05d741f8ad10536109a6f6c09d13586b934c",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-ST",
+     "name": {
+      "tr": "Sachsen-Anhalt",
+      "en": "Sachsen-Anhalt"
+     },
+     "file": "de-st-map.pmtiles",
+     "bytes": 221063390,
+     "sha256": "8cf46ad928c81cc851643c5c38d0d6463d972d16b9da6d1f0ab4a5c42ffe2aae",
+     "bbox": [
+      10.5612,
+      50.938,
+      13.1871,
+      53.0417
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-st-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-ST-routing",
+      "name": {
+       "tr": "Sachsen-Anhalt rota verisi",
+       "en": "Sachsen-Anhalt routing data"
+      },
+      "file": "de-st-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-st-routing.tar.gz",
+      "bytes": 165335085,
+      "sha256": "83c152ae5d1649e2a0bbb403b3776ed45b9ea8aa7082b723dc881226a0254fdb",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-SH",
+     "name": {
+      "tr": "Schleswig-Holstein",
+      "en": "Schleswig-Holstein"
+     },
+     "file": "de-sh-map.pmtiles",
+     "bytes": 212817441,
+     "sha256": "d6321884c1385d5bacf239041679932a69444f678c0fe454c63109e651af5a72",
+     "bbox": [
+      7.8691,
+      53.3599,
+      11.3127,
+      55.0583
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-sh-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-SH-routing",
+      "name": {
+       "tr": "Schleswig-Holstein rota verisi",
+       "en": "Schleswig-Holstein routing data"
+      },
+      "file": "de-sh-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-sh-routing.tar.gz",
+      "bytes": 109414030,
+      "sha256": "4bea7e75ae794760c095a76867b68b940c884bf246c466815bde526f938cd18d",
+      "built": "2026-12-10"
+     }
+    },
+    {
+     "id": "DE-TH",
+     "name": {
+      "tr": "Thüringen",
+      "en": "Thüringen"
+     },
+     "file": "de-th-map.pmtiles",
+     "bytes": 209951119,
+     "sha256": "39ffe2943a85ae0deae23f758ea6412fe51c5cc08d1e05e4575ba7061ea90fe6",
+     "bbox": [
+      9.8773,
+      50.2048,
+      12.6541,
+      51.649
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-th-map.pmtiles",
+     "built": "2026-12-10",
+     "routing": {
+      "id": "DE-TH-routing",
+      "name": {
+       "tr": "Thüringen rota verisi",
+       "en": "Thüringen routing data"
+      },
+      "file": "de-th-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-th-routing.tar.gz",
+      "bytes": 159171218,
+      "sha256": "7831c05a7c278f82a75dd9244e2248d4e41daafd128809451f21b9b64b0748d4",
+      "built": "2026-12-10"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "DE-routing-base",
+    "name": {
+     "tr": "Almanya ana yollar rota verisi",
+     "en": "Germany main roads routing data"
+    },
+    "file": "de-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-routing-base.tar.gz",
+    "bytes": 225803405,
+    "sha256": "be821dfae16ffb29137224520fb61bc75f4794d4ce77e2e9b162651dfe2a26a5",
+    "built": "2026-12-10"
+   },
+   "search": {
+    "id": "DE-search",
+    "name": {
+     "tr": "Almanya arama verisi",
+     "en": "Germany search data"
+    },
+    "file": "de-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/de-2026-12-10/de-search.sqlite.gz",
+    "bytes": 1076756063,
+    "sha256": "254e781c0dbc3625e7d51f76ebf1187efb5014a3ede7838e73d634fd1950eebd",
+    "built": "2026-12-10"
+   }
   },
   {
    "id": "GR",
