@@ -43,9 +43,14 @@ def main(catalog_path, work, date, tag, release_dir):
     lc = cc.lower()
     entry = next(c for c in catalog["countries"] if c["id"] == cc)
     have = lambda name: os.path.exists(os.path.join(work, name))  # noqa: E731
+    n = entry["name"]
+
+    def pack(key, pack_id, tr, en):
+        """Ülke paketi girdisi; yeni ülkede kimlik ve ad eklenir (uygulama her girdide id ister, yoksa katalog okunmaz)."""
+        return entry.setdefault(key, {"id": pack_id, "name": {"tr": f"{n['tr']} {tr}", "en": f"{n['en']} {en}"}})
     if have(f"{lc}-{date}.pmtiles"):  # ülkenin tek parça haritası (yalnızca TR)
         whole = publish(os.path.join(work, f"{lc}-{date}.pmtiles"), f"{lc}-map.pmtiles")
-        entry.setdefault("whole", {}).update(whole)
+        pack("whole", cc, "tamamı", "whole country").update(whole)
         if cc == "TR":
             catalog["regions"][0].update(whole)  # 0.4.x uygulamalar (katalog v1)
     parts = json.load(open(os.path.join(work, "provinces", "parts.json")))
@@ -67,17 +72,30 @@ def main(catalog_path, work, date, tag, release_dir):
 
     entry["parts"] = sorted((with_routing(p) for p in parts), key=lambda p: p["name"]["tr"])
     if f"{cc}-routing-base" in split:
-        n = entry["name"]
         entry["routing_base"] = split_entry(f"{cc}-routing-base", {"tr": f"{n['tr']} ana yollar rota verisi", "en": f"{n['en']} main roads routing data"})
     if have(f"{lc}-routing.tar.gz"):  # eski tek parça rota (yalnızca TR, 0.6.x)
-        entry.setdefault("routing", {}).update(publish(os.path.join(work, f"{lc}-routing.tar.gz"), f"{lc}-routing.tar.gz"))
-    entry.setdefault("search", {}).update(publish(os.path.join(work, f"{lc}-search.sqlite.gz"), f"{lc}-search.sqlite.gz"))
+        pack("routing", f"{cc}-routing", "rota verisi", "routing data").update(publish(os.path.join(work, f"{lc}-routing.tar.gz"), f"{lc}-routing.tar.gz"))
+    pack("search", f"{cc}-search", "arama verisi", "search data").update(publish(os.path.join(work, f"{lc}-search.sqlite.gz"), f"{lc}-search.sqlite.gz"))
     if "elevation" in entry:  # yükseklik bir kerelik üretilir; yayındaki dosya taşınır (publish.sh)
         elevation = publish(os.path.join(work, f"{lc}-elevation.bin.gz"), f"{lc}-elevation.bin.gz", entry["elevation"]["sha256"])
         entry["elevation"].update({k: v for k, v in elevation.items() if k != "built"})
+    missing = [p.get("file") for p in _parts_with_url(entry) if not all(k in p for k in ("id", "url", "bytes", "sha256", "built"))]
+    if missing:  # uygulamanın katalog okuyucusu (shared Catalog.kt parsePart) bu alanları zorunlu tutar
+        raise SystemExit(f"katalog girdisinde eksik alan: {missing}")
     with open(catalog_path, "w") as f:
         f.write(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
     print(f"regions.json: {cc} {built}, {len(parts)} bölge")
+
+
+def _parts_with_url(o):
+    if isinstance(o, dict):
+        if "url" in o:
+            yield o
+        for v in o.values():
+            yield from _parts_with_url(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from _parts_with_url(v)
 
 
 if __name__ == "__main__":
