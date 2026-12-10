@@ -3698,6 +3698,18 @@
     "bytes": 283027337,
     "sha256": "3dcafb96f002d4d0ed5096296c8a5e89225057a866f543f7c1f8008a70ff9ecf",
     "built": "2026-12-10"
+   },
+   "elevation": {
+    "id": "IT-elevation",
+    "name": {
+     "tr": "İtalya yükseklik verisi",
+     "en": "Italy elevation data"
+    },
+    "file": "it-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-elevation.bin.gz",
+    "bytes": 54908832,
+    "sha256": "b451fc3c81c1ecd44a4ff781673749c2b1d4d5c28ce340695fecce7abc436623",
+    "built": "2026-12-10"
    }
   },
   {
