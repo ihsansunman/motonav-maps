@@ -3182,6 +3182,11 @@
     "built": "2026-12-10"
    },
    "search": {
+    "id": "IT-search",
+    "name": {
+     "tr": "İtalya arama verisi",
+     "en": "Italy search data"
+    },
     "file": "it-search.sqlite.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/it-2026-12-10/it-search.sqlite.gz",
     "bytes": 283027337,
@@ -3789,6 +3794,11 @@
     "built": "2026-12-10"
    },
    "search": {
+    "id": "ES-search",
+    "name": {
+     "tr": "İspanya arama verisi",
+     "en": "Spain search data"
+    },
     "file": "es-search.sqlite.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/es-2026-12-10/es-search.sqlite.gz",
     "bytes": 195347629,
