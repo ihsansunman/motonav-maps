@@ -1,0 +1,31 @@
+# Harita parçalarının Cloudflare R2'deki kopyası (pipeline/online.py): eksik parçalar, dünya genel bakışı (z0-10),
+# katalogdaki "online" alanı, eski dosyaların silinmesi. Aylık koşunun sonunda; ilk kurulumda elle ("Run workflow").
+name: İnternetten harita
+on:
+  workflow_call:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  online:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ vars.R2_BUCKET }}
+      ONLINE_BASE: ${{ vars.ONLINE_BASE }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # aylık koşuda ülkelerin yeni yazdığı katalog
+      - name: Dünya genel bakışı
+        if: env.R2_ACCESS_KEY_ID != ''
+        env:
+          DATE: ""
+          STAGES: world
+        run: pipeline/monthly.sh "$RUNNER_TEMP/work"
+      - name: R2 kopyası ve katalog
+        run: python3 pipeline/online.py sync regions.json --world "$(ls "$RUNNER_TEMP"/work/world-*.pmtiles 2>/dev/null)"

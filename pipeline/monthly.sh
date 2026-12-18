@@ -3,7 +3,7 @@
 # Türkiye'de ayrıca tamamı), rota (Valhalla; ana yollar + bölge bölge, Türkiye'de ayrıca eski tek parça) ve arama
 # (SQLite FTS4) paketlerini üretir. Yayın: publish.sh. Yükseklik paketi (Copernicus) değişmediği için yok.
 # Kullanım: COUNTRY=<kod> pipeline/monthly.sh <çalışma klasörü>   (varsayılan TR; ülkeler: pipeline/countries.json)
-# STAGES: çalışacak aşamalar (varsayılan hepsi: "map routing search summary"; "osm" yalnızca PBF indirir). Workflow aşamaları ayrı işlerde,
+# STAGES: çalışacak aşamalar (varsayılan hepsi: "map routing search summary"; "osm" yalnızca PBF indirir, "world" yalnızca dünya genel bakışı). Workflow aşamaları ayrı işlerde,
 # paralel çalıştırır; routing, map'in provinces/parts.json dosyasını ister. Tüm işlerde aynı DATE verilmeli.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -44,8 +44,8 @@ pbf() {
 
 if has osm; then pbf; fi
 
-if has map; then
-step "Harita: Protomaps derlemesinden $CC bölgeleri"
+# Protomaps'in en yeni günlük derlemesi (src) ve pmtiles aracı.
+protomaps() {
 curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 "https://github.com/protomaps/go-pmtiles/releases/download/v$PMTILES_VERSION/go-pmtiles_${PMTILES_VERSION}_Linux_x86_64.tar.gz" | tar -xz -C "$W" pmtiles
 src=""
 for d in "$DATE" $(date -u -d "${BUILT} -1 day" +%Y%m%d) $(date -u -d "${BUILT} -2 day" +%Y%m%d); do
@@ -53,6 +53,20 @@ for d in "$DATE" $(date -u -d "${BUILT} -1 day" +%Y%m%d) $(date -u -d "${BUILT} 
 done
 [ -n "$src" ] || { echo "Protomaps derlemesi bulunamadı" >&2; exit 1; }
 echo "Kaynak: $src"
+}
+
+# Dünya genel bakışı (z0-10): internetten haritada desteklenmeyen ülkeler ve uzak yakınlaştırma (online.py).
+if has world; then
+  step "Dünya genel bakışı"
+  protomaps
+  "$W/pmtiles" extract "$src" "$W/world-$DATE.pmtiles" --maxzoom=10
+  ls -l "$W/world-$DATE.pmtiles"
+  end
+fi
+
+if has map; then
+step "Harita: Protomaps derlemesinden $CC bölgeleri"
+protomaps
 if [ "$WHOLE" = "True" ]; then
   # Türkiye: ülkenin tamamı da yayınlanır (eski sürümler); iller bu arşivden kesilir.
   "$W/pmtiles" extract "$src" "$W/$cc-$DATE.pmtiles" --bbox="$BBOX" --maxzoom=15

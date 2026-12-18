@@ -40,6 +40,10 @@ LATEST=$([ "$CC" = TR ] && echo --latest || echo --latest=false)
 gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$NAME $BUILT" --notes "$NOTES" "$LATEST"
 gh release upload "$TAG" --clobber "$W"/release/*
 
+# İnternetten harita kopyası (R2) katalogdan önce: yeni adres yazıldığında dosya yerinde olsun. Başarısızlık yayını
+# durdurmaz; koşunun sonundaki online.yml eksik parçaları tamamlar.
+python3 "$HERE/online.py" upload "$TAG" "$W/release" || echo "::warning::R2 kopyası eksik kaldı ($CC)"
+
 # Katalog: ülkeler paralel yayınlar; itme reddedilirse en güncel katalog alınır, bu ülkenin girdisi yeniden yazılır.
 cd "$HERE/.."
 git config user.name "github-actions[bot]"

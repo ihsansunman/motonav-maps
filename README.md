@@ -52,6 +52,11 @@ Inside a country, the stages run as separate jobs so that a large country fits G
 | `search` | search pack | OSM extract from `osm` (runs alongside `routing`) |
 | `publish` | size summary, then `publish.sh` | all three; their files come over as artifacts (kept 2 days) |
 
+After the countries, [`.github/workflows/online.yml`](.github/workflows/online.yml) copies the region maps and a world
+overview (z0–10) to the project's own Cloudflare R2 bucket ([`pipeline/online.py`](pipeline/online.py)) and writes the
+address to `online` in `regions.json`. The app uses that copy to show regions that aren't downloaded; routing, search
+and elevation still come only from downloaded packs. Without the R2 secrets the step does nothing.
+
 The app compares each pack's `built` date and offers the update.
 
 The elevation pack doesn't change and isn't rebuilt monthly; the same file is carried into each new Release. It is

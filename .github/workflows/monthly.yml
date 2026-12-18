@@ -60,3 +60,11 @@ jobs:
       date: ${{ needs.setup.outputs.date }}
       publish: ${{ github.event_name == 'schedule' || inputs.publish }}
       growth_limit: ${{ inputs.growth_limit || '0.20' }}
+    secrets: inherit
+  online:
+    name: İnternetten harita
+    needs: country
+    # Bir ülke başarısız olsa da diğerlerinin kopyası ve eski dosyaların temizliği yapılır.
+    if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.publish) }}
+    uses: ./.github/workflows/online.yml
+    secrets: inherit
