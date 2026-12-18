@@ -4816,5 +4816,10 @@
    },
    "available": false
   }
- ]
+ ],
+ "online": {
+  "base": "https://tiles.motonav.net",
+  "overview": "world-20261218.pmtiles",
+  "overview_max_zoom": 10
+ }
 }
