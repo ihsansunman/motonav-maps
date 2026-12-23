@@ -329,6 +329,18 @@
     "bytes": 99141154,
     "sha256": "293a3aafceed4dc79344db541ac6dcf43897ee76177a856ccfadb5412f7753b3",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "AT-elevation",
+    "name": {
+     "tr": "Avusturya yükseklik verisi",
+     "en": "Austria elevation data"
+    },
+    "file": "at-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-elevation.bin.gz",
+    "bytes": 31950084,
+    "sha256": "2920ae1e8758c651622dbda6c3562b8796a243e77eb92d97a06b131584e4a0a8",
+    "built": "2026-12-23"
    }
   },
   {
