@@ -1,5 +1,5 @@
 {
- "_doc": "Aylık hattın ülkeleri (monthly.sh COUNTRY=<kod>). bounds: geoBoundaries bölge sınırları (yalnızca kesim için); ids: sınır dosyasında ISO kodu yoksa bölge adı -> ISO 3166-2. whole/legacy_routing yalnızca TR (eski uygulama sürümleri).",
+ "_doc": "Aylık hattın ülkeleri (monthly.sh COUNTRY=<kod>). bounds: geoBoundaries bölge sınırları (yalnızca kesim için); ids: sınır dosyasında ISO kodu yoksa bölge adı -> ISO 3166-2; names: sınır dosyasındaki ad bozuk ya da büyük harfse kimlik -> ad. whole/legacy_routing yalnızca TR (eski uygulama sürümleri).",
  "TR": {
   "name": {"tr": "Türkiye", "en": "Turkey"},
   "geofabrik": "https://download.geofabrik.de/europe/turkey-latest.osm.pbf",
@@ -40,5 +40,61 @@
   "name": {"tr": "Almanya", "en": "Germany"},
   "geofabrik": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
   "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/DEU/ADM1/geoBoundaries-DEU-ADM1_simplified.geojson"
+ },
+ "AT": {
+  "name": {"tr": "Avusturya", "en": "Austria"},
+  "geofabrik": "https://download.geofabrik.de/europe/austria-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AUT/ADM1/geoBoundaries-AUT-ADM1_simplified.geojson"
+ },
+ "CH": {
+  "name": {"tr": "İsviçre", "en": "Switzerland"},
+  "geofabrik": "https://download.geofabrik.de/europe/switzerland-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CHE/ADM1/geoBoundaries-CHE-ADM1_simplified.geojson"
+ },
+ "PT": {
+  "name": {"tr": "Portekiz", "en": "Portugal"},
+  "geofabrik": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PRT/ADM1/geoBoundaries-PRT-ADM1_simplified.geojson",
+  "names": {"PT-01": "Aveiro", "PT-02": "Beja", "PT-03": "Braga", "PT-04": "Bragança", "PT-05": "Castelo Branco", "PT-06": "Coimbra", "PT-07": "Évora", "PT-08": "Faro", "PT-09": "Guarda", "PT-10": "Leiria", "PT-11": "Lisboa", "PT-12": "Portalegre", "PT-13": "Porto", "PT-14": "Santarém", "PT-15": "Setúbal", "PT-16": "Viana do Castelo", "PT-17": "Vila Real", "PT-18": "Viseu", "PT-20": "Açores", "PT-30": "Madeira"}
+ },
+ "HR": {
+  "name": {"tr": "Hırvatistan", "en": "Croatia"},
+  "geofabrik": "https://download.geofabrik.de/europe/croatia-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/HRV/ADM1/geoBoundaries-HRV-ADM1_simplified.geojson"
+ },
+ "SI": {
+  "name": {"tr": "Slovenya", "en": "Slovenia"},
+  "geofabrik": "https://download.geofabrik.de/europe/slovenia-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SVN/ADM1/geoBoundaries-SVN-ADM1_simplified.geojson",
+  "ids": {"Vzhodna": "SI-03", "Zahodna Slovenija": "SI-04"},
+  "names": {"SI-03": "Vzhodna Slovenija", "SI-04": "Zahodna Slovenija"}
+ },
+ "RO": {
+  "name": {"tr": "Romanya", "en": "Romania"},
+  "geofabrik": "https://download.geofabrik.de/europe/romania-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ROU/ADM1/geoBoundaries-ROU-ADM1_simplified.geojson",
+  "names": {"RO-AB": "Alba", "RO-AR": "Arad", "RO-AG": "Argeș", "RO-BC": "Bacău", "RO-BH": "Bihor", "RO-BN": "Bistrița-Năsăud", "RO-BT": "Botoșani", "RO-BR": "Brăila", "RO-BV": "Brașov", "RO-BZ": "Buzău", "RO-CL": "Călărași", "RO-CS": "Caraș-Severin", "RO-CJ": "Cluj", "RO-CT": "Constanța", "RO-CV": "Covasna", "RO-DB": "Dâmbovița", "RO-DJ": "Dolj", "RO-GL": "Galați", "RO-GR": "Giurgiu", "RO-GJ": "Gorj", "RO-HR": "Harghita", "RO-HD": "Hunedoara", "RO-IL": "Ialomița", "RO-IS": "Iași", "RO-IF": "Ilfov", "RO-MM": "Maramureș", "RO-MH": "Mehedinți", "RO-B": "București", "RO-MS": "Mureș", "RO-NT": "Neamț", "RO-OT": "Olt", "RO-PH": "Prahova", "RO-SJ": "Sălaj", "RO-SM": "Satu Mare", "RO-SB": "Sibiu", "RO-SV": "Suceava", "RO-TR": "Teleorman", "RO-TM": "Timiș", "RO-TL": "Tulcea", "RO-VL": "Vâlcea", "RO-VS": "Vaslui", "RO-VN": "Vrancea"}
+ },
+ "CZ": {
+  "name": {"tr": "Çekya", "en": "Czechia"},
+  "geofabrik": "https://download.geofabrik.de/europe/czech-republic-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CZE/ADM1/geoBoundaries-CZE-ADM1_simplified.geojson"
+ },
+ "PL": {
+  "name": {"tr": "Polonya", "en": "Poland"},
+  "geofabrik": "https://download.geofabrik.de/europe/poland-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/POL/ADM1/geoBoundaries-POL-ADM1_simplified.geojson"
+ },
+ "NL": {
+  "name": {"tr": "Hollanda", "en": "Netherlands"},
+  "geofabrik": "https://download.geofabrik.de/europe/netherlands-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NLD/ADM1/geoBoundaries-NLD-ADM1_simplified.geojson"
+ },
+ "BE": {
+  "name": {"tr": "Belçika", "en": "Belgium"},
+  "geofabrik": "https://download.geofabrik.de/europe/belgium-latest.osm.pbf",
+  "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BEL/ADM1/geoBoundaries-BEL-ADM1_simplified.geojson",
+  "ids": {"Brussels Hoofdstedelijk": "BE-BRU", "Vlaams Gewest": "BE-VLG", "Wallonne Gewest": "BE-WAL"},
+  "names": {"BE-BRU": "Bruxelles / Brussel", "BE-VLG": "Vlaanderen", "BE-WAL": "Wallonie"}
  }
 }

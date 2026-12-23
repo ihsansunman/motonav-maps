@@ -70,6 +70,7 @@ def main():
     country = "TR"
     bounds_url = BOUNDS_URL
     ids = {}
+    names = {}
     if len(sys.argv) >= 4:
         PMTILES, OUT = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[3])
         SRC = sys.argv[2]  # yol ya da https adresi (pmtiles extract uzak arşivden yalnızca gereken döşemeleri çeker)
@@ -77,6 +78,7 @@ def main():
         cfg = country_config(country)
         bounds_url = cfg["bounds"]
         ids = cfg.get("ids", {})
+        names = cfg.get("names", {})
         BOUNDS = OUT / f"{country.lower()}-bounds.geojson"
     if not BOUNDS.exists():
         BOUNDS.parent.mkdir(parents=True, exist_ok=True)
@@ -86,7 +88,7 @@ def main():
     parts = []
     for f in sorted(features, key=lambda f: region_id(f["properties"], ids)):
         iso = region_id(f["properties"], ids)
-        name = f["properties"]["shapeName"]
+        name = names.get(iso, f["properties"]["shapeName"])
         region = OUT / f"{iso}.geojson"
         region.write_text(json.dumps({"type": "FeatureCollection", "features": [f]}))
         out = OUT / f"{iso}.pmtiles"

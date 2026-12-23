@@ -4815,6 +4815,46 @@
     "en": "Portugal"
    },
    "available": false
+  },
+  {
+   "id": "SI",
+   "name": {
+    "tr": "Slovenya",
+    "en": "Slovenia"
+   },
+   "available": false
+  },
+  {
+   "id": "CZ",
+   "name": {
+    "tr": "Çekya",
+    "en": "Czechia"
+   },
+   "available": false
+  },
+  {
+   "id": "PL",
+   "name": {
+    "tr": "Polonya",
+    "en": "Poland"
+   },
+   "available": false
+  },
+  {
+   "id": "NL",
+   "name": {
+    "tr": "Hollanda",
+    "en": "Netherlands"
+   },
+   "available": false
+  },
+  {
+   "id": "BE",
+   "name": {
+    "tr": "Belçika",
+    "en": "Belgium"
+   },
+   "available": false
   }
  ],
  "online": {
