@@ -3635,7 +3635,513 @@
     "tr": "Polonya",
     "en": "Poland"
    },
-   "available": true
+   "available": true,
+   "parts": [
+    {
+     "id": "PL-WP",
+     "name": {
+      "tr": "Greater Poland Voivodeship",
+      "en": "Greater Poland Voivodeship"
+     },
+     "file": "pl-wp-map.pmtiles",
+     "bytes": 218754170,
+     "sha256": "f043113cb3ba9d309e16f183a1cf945ad892f50ec6c30188b49a0ac5c5f7e6ba",
+     "bbox": [
+      15.7763,
+      51.1038,
+      19.105,
+      53.6559
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-wp-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-WP-routing",
+      "name": {
+       "tr": "Greater Poland Voivodeship rota verisi",
+       "en": "Greater Poland Voivodeship routing data"
+      },
+      "file": "pl-wp-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-wp-routing.tar.gz",
+      "bytes": 151958086,
+      "sha256": "8c552c0734aa18adca66261f136ace1df7194b2b14bbda91544d5bdc7fd9cfab",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-KP",
+     "name": {
+      "tr": "Kuyavian-Pomeranian Voivodeship",
+      "en": "Kuyavian-Pomeranian Voivodeship"
+     },
+     "file": "pl-kp-map.pmtiles",
+     "bytes": 167995967,
+     "sha256": "4f58c0cd0a94842253b1aacb9dc79c9087c055efdf92200eb97b546c59e25a63",
+     "bbox": [
+      17.2473,
+      52.3306,
+      19.7616,
+      53.7811
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-kp-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-KP-routing",
+      "name": {
+       "tr": "Kuyavian-Pomeranian Voivodeship rota verisi",
+       "en": "Kuyavian-Pomeranian Voivodeship routing data"
+      },
+      "file": "pl-kp-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-kp-routing.tar.gz",
+      "bytes": 69492947,
+      "sha256": "47c85dcbdf8b8025696cd26c08c01aee9c9751d3574631a6f6e62ed1b794039b",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-MA",
+     "name": {
+      "tr": "Lesser Poland Voivodeship",
+      "en": "Lesser Poland Voivodeship"
+     },
+     "file": "pl-ma-map.pmtiles",
+     "bytes": 247925529,
+     "sha256": "a2ddbe2bb4364064ba9d10d23ea973063ab330bbf1770bfc3289421c676bd63d",
+     "bbox": [
+      19.0831,
+      49.1785,
+      21.4217,
+      50.5205
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-ma-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-MA-routing",
+      "name": {
+       "tr": "Lesser Poland Voivodeship rota verisi",
+       "en": "Lesser Poland Voivodeship routing data"
+      },
+      "file": "pl-ma-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-ma-routing.tar.gz",
+      "bytes": 117364814,
+      "sha256": "89dafea6883749d3d40a7ee5df0e996f30dafa8532dc2f093e0bc2c1ed9d3d9b",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-DS",
+     "name": {
+      "tr": "Lower Silesian Voivodeship",
+      "en": "Lower Silesian Voivodeship"
+     },
+     "file": "pl-ds-map.pmtiles",
+     "bytes": 217486682,
+     "sha256": "f088569a60e5e4fa9781ef6307f39f238033d0034ebfca06b24e6e033176f35a",
+     "bbox": [
+      14.8174,
+      50.0964,
+      17.7953,
+      51.8048
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-ds-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-DS-routing",
+      "name": {
+       "tr": "Lower Silesian Voivodeship rota verisi",
+       "en": "Lower Silesian Voivodeship routing data"
+      },
+      "file": "pl-ds-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-ds-routing.tar.gz",
+      "bytes": 101532133,
+      "sha256": "1df9ae2185c0f15555964bc27fec3c3864c8d3c27cf27357c275303042d86dd2",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-LU",
+     "name": {
+      "tr": "Lublin Voivodeship",
+      "en": "Lublin Voivodeship"
+     },
+     "file": "pl-lu-map.pmtiles",
+     "bytes": 206628702,
+     "sha256": "442792101c45dfd52933aca57830a78e9eb34dbddd33bbd5afcaf06a73b5133a",
+     "bbox": [
+      21.6155,
+      50.2518,
+      24.1457,
+      52.2878
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-lu-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-LU-routing",
+      "name": {
+       "tr": "Lublin Voivodeship rota verisi",
+       "en": "Lublin Voivodeship routing data"
+      },
+      "file": "pl-lu-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-lu-routing.tar.gz",
+      "bytes": 67569328,
+      "sha256": "1e92a4b689f28b839016b97dd9c6518ae7eb0ca807187b50ef1d8c21582f4d62",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-LB",
+     "name": {
+      "tr": "Lubusz Voivodeship",
+      "en": "Lubusz Voivodeship"
+     },
+     "file": "pl-lb-map.pmtiles",
+     "bytes": 100461877,
+     "sha256": "d4fd5c818c8e541197abcb0d5dd1be8d08fbc41684797389a83a38814996386b",
+     "bbox": [
+      14.5346,
+      51.3634,
+      16.4168,
+      53.1239
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-lb-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-LB-routing",
+      "name": {
+       "tr": "Lubusz Voivodeship rota verisi",
+       "en": "Lubusz Voivodeship routing data"
+      },
+      "file": "pl-lb-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-lb-routing.tar.gz",
+      "bytes": 46254188,
+      "sha256": "6da5875f104d8bbd83d1611da027749de8104da706120c668cdb9553bcc2f5e2",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-MZ",
+     "name": {
+      "tr": "Masovian Voivodeship",
+      "en": "Masovian Voivodeship"
+     },
+     "file": "pl-mz-map.pmtiles",
+     "bytes": 405491443,
+     "sha256": "c2ab688dacf8ba0e3aeb929b79d8c6bb944fe365837832894c3c909d2f1eb688",
+     "bbox": [
+      19.2592,
+      51.0131,
+      23.1284,
+      53.4818
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-mz-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-MZ-routing",
+      "name": {
+       "tr": "Masovian Voivodeship rota verisi",
+       "en": "Masovian Voivodeship routing data"
+      },
+      "file": "pl-mz-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-mz-routing.tar.gz",
+      "bytes": 191948595,
+      "sha256": "81ba6424fcbc55204e44342c07ffb325f54a706fad0a3506f1f5957fc7852a5e",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-OP",
+     "name": {
+      "tr": "Opole Voivodeship",
+      "en": "Opole Voivodeship"
+     },
+     "file": "pl-op-map.pmtiles",
+     "bytes": 80946369,
+     "sha256": "05572075eb855604b62b9f93658b877dc92020acad519c2b61c8cabc5f1a35c2",
+     "bbox": [
+      16.9079,
+      49.9725,
+      18.6955,
+      51.1946
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-op-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-OP-routing",
+      "name": {
+       "tr": "Opole Voivodeship rota verisi",
+       "en": "Opole Voivodeship routing data"
+      },
+      "file": "pl-op-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-op-routing.tar.gz",
+      "bytes": 63640271,
+      "sha256": "90eed429353b3b70ba37429aef7c0d85af7d7a2ad5092eca540a8aa2a660c976",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-PD",
+     "name": {
+      "tr": "Podlaskie Voivodeship",
+      "en": "Podlaskie Voivodeship"
+     },
+     "file": "pl-pd-map.pmtiles",
+     "bytes": 151698026,
+     "sha256": "b292ba5ce53d2c9bc76a6e78b4fc28a7e17a287af012db2b8c70fbe769731ce3",
+     "bbox": [
+      21.5928,
+      52.28,
+      23.9463,
+      54.4104
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-pd-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-PD-routing",
+      "name": {
+       "tr": "Podlaskie Voivodeship rota verisi",
+       "en": "Podlaskie Voivodeship routing data"
+      },
+      "file": "pl-pd-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-pd-routing.tar.gz",
+      "bytes": 38708111,
+      "sha256": "366d036f82c9e35c15f1a31b71f0c610c88f448b48aac546230517c37c87ebcb",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-PM",
+     "name": {
+      "tr": "Pomeranian Voivodeship",
+      "en": "Pomeranian Voivodeship"
+     },
+     "file": "pl-pm-map.pmtiles",
+     "bytes": 167932513,
+     "sha256": "119a0a61acded2abf7dde30188c86f9c9d39c1886ee73f5cd2c62585f9af25c4",
+     "bbox": [
+      16.6997,
+      53.491,
+      19.6486,
+      54.8357
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-pm-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-PM-routing",
+      "name": {
+       "tr": "Pomeranian Voivodeship rota verisi",
+       "en": "Pomeranian Voivodeship routing data"
+      },
+      "file": "pl-pm-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-pm-routing.tar.gz",
+      "bytes": 69481512,
+      "sha256": "3c4780c05e45f84ed95c126c5ab50c41ec4e676de8f6525a0ed25fa1f450638c",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-SL",
+     "name": {
+      "tr": "Silesian Voivodeship",
+      "en": "Silesian Voivodeship"
+     },
+     "file": "pl-sl-map.pmtiles",
+     "bytes": 210902010,
+     "sha256": "1d0952c34dc9cc85cfed6084d28aa73e2e5817eb6b1e5eed9eb6f87458368e2f",
+     "bbox": [
+      18.035,
+      49.394,
+      19.9741,
+      51.0994
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-sl-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-SL-routing",
+      "name": {
+       "tr": "Silesian Voivodeship rota verisi",
+       "en": "Silesian Voivodeship routing data"
+      },
+      "file": "pl-sl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-sl-routing.tar.gz",
+      "bytes": 117412455,
+      "sha256": "23e19a646e9d24f3e277ababc45e650a05eeaae4e5af4a29d2ef240e2a35a243",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-PK",
+     "name": {
+      "tr": "Subcarpathian Voivodeship",
+      "en": "Subcarpathian Voivodeship"
+     },
+     "file": "pl-pk-map.pmtiles",
+     "bytes": 226023732,
+     "sha256": "55bd0ca71207efe62e24c5f381b20a1f387554ea4bbc74d08ab59f039c15081d",
+     "bbox": [
+      21.14,
+      49.0024,
+      23.5479,
+      50.8205
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-pk-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-PK-routing",
+      "name": {
+       "tr": "Subcarpathian Voivodeship rota verisi",
+       "en": "Subcarpathian Voivodeship routing data"
+      },
+      "file": "pl-pk-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-pk-routing.tar.gz",
+      "bytes": 82587565,
+      "sha256": "11cc2f2c5f1ed5c2a2421dc96cdf8fb221935ef4e4c722cb15223f46d81a1c44",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-WN",
+     "name": {
+      "tr": "Warmian-Masurian Voivodeship",
+      "en": "Warmian-Masurian Voivodeship"
+     },
+     "file": "pl-wn-map.pmtiles",
+     "bytes": 160559533,
+     "sha256": "7469a11190dadf201e66eb8198436941f01629e5cc0a72aa16df7901d21dba82",
+     "bbox": [
+      19.1276,
+      53.1391,
+      22.8058,
+      54.4424
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-wn-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-WN-routing",
+      "name": {
+       "tr": "Warmian-Masurian Voivodeship rota verisi",
+       "en": "Warmian-Masurian Voivodeship routing data"
+      },
+      "file": "pl-wn-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-wn-routing.tar.gz",
+      "bytes": 47343324,
+      "sha256": "a763623b54c9bf4de6407c6e745ea08cd911690a2d6b7614ae195ed2292a3ee1",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-ZP",
+     "name": {
+      "tr": "West Pomeranian Voivodeship",
+      "en": "West Pomeranian Voivodeship"
+     },
+     "file": "pl-zp-map.pmtiles",
+     "bytes": 157741279,
+     "sha256": "5f50c1fefe8d4a63fc9594615647b7cf22739cac325be6f1911c204392bb85fc",
+     "bbox": [
+      14.123,
+      52.6247,
+      16.9821,
+      54.57
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-zp-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-ZP-routing",
+      "name": {
+       "tr": "West Pomeranian Voivodeship rota verisi",
+       "en": "West Pomeranian Voivodeship routing data"
+      },
+      "file": "pl-zp-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-zp-routing.tar.gz",
+      "bytes": 56309058,
+      "sha256": "3664eeb2c9f57555619858d1e8cea8d4cb7db2b7e37b1f91cc2c9d4577949cdc",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-LD",
+     "name": {
+      "tr": "Łódź Voivodeship",
+      "en": "Łódź Voivodeship"
+     },
+     "file": "pl-ld-map.pmtiles",
+     "bytes": 199179761,
+     "sha256": "ec68579d66c18d97b460a266548852615b4f96003ed88205bd97f6e9f2acc0b6",
+     "bbox": [
+      18.0749,
+      50.8433,
+      20.6593,
+      52.3941
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-ld-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-LD-routing",
+      "name": {
+       "tr": "Łódź Voivodeship rota verisi",
+       "en": "Łódź Voivodeship routing data"
+      },
+      "file": "pl-ld-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-ld-routing.tar.gz",
+      "bytes": 81511692,
+      "sha256": "ae256a0105ebfa2449007c19554ea417ccaa6f2ec465badad33202b622c4bbc3",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PL-SK",
+     "name": {
+      "tr": "Świętokrzyskie Voivodeship",
+      "en": "Świętokrzyskie Voivodeship"
+     },
+     "file": "pl-sk-map.pmtiles",
+     "bytes": 139177637,
+     "sha256": "f97e437f1d698de3cdda804cc014aac4df1668194f7e2cfc72e027e2435decdc",
+     "bbox": [
+      19.7043,
+      50.1855,
+      21.8688,
+      51.3425
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-sk-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PL-SK-routing",
+      "name": {
+       "tr": "Świętokrzyskie Voivodeship rota verisi",
+       "en": "Świętokrzyskie Voivodeship routing data"
+      },
+      "file": "pl-sk-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-sk-routing.tar.gz",
+      "bytes": 93237274,
+      "sha256": "0e107f1fac5a45d8819d3609471df23ec8cdcc73bd2648ac534d2c232dd966e1",
+      "built": "2026-12-23"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "PL-routing-base",
+    "name": {
+     "tr": "Polonya ana yollar rota verisi",
+     "en": "Poland main roads routing data"
+    },
+    "file": "pl-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-routing-base.tar.gz",
+    "bytes": 97809855,
+    "sha256": "c1e4095e55fabf92f83bcefaa0094615d1649b6735320edd4bcf9cbabb279176",
+    "built": "2026-12-23"
+   },
+   "search": {
+    "id": "PL-search",
+    "name": {
+     "tr": "Polonya arama verisi",
+     "en": "Poland search data"
+    },
+    "file": "pl-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-search.sqlite.gz",
+    "bytes": 291471179,
+    "sha256": "7769600b3fafab89f1fde65e07e3bf74608fe5466ff81f41935cf652cb854f7f",
+    "built": "2026-12-23"
+   }
   },
   {
    "id": "NL",
