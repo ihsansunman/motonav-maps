@@ -5215,6 +5215,18 @@
     "bytes": 368074926,
     "sha256": "5b6749f1bbd2605d4693a3210f21ed0f4e1203e082c759b209de1b7c7d237632",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "NL-elevation",
+    "name": {
+     "tr": "Hollanda yükseklik verisi",
+     "en": "Netherlands elevation data"
+    },
+    "file": "nl-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-elevation.bin.gz",
+    "bytes": 4935356,
+    "sha256": "86d792910e35562e6799c73cfd7e5b320d17550c0b473e890e6a29b2861a7905",
+    "built": "2026-12-23"
    }
   },
   {
