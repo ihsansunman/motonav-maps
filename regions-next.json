@@ -3181,7 +3181,453 @@
     "tr": "Çekya",
     "en": "Czechia"
    },
-   "available": true
+   "available": true,
+   "parts": [
+    {
+     "id": "CZ-10",
+     "name": {
+      "tr": "Hlavní město Praha",
+      "en": "Hlavní město Praha"
+     },
+     "file": "cz-10-map.pmtiles",
+     "bytes": 32523226,
+     "sha256": "aa73576996a5442c14efbc22d01cf48185c2aba266614e6300b23a945686618b",
+     "bbox": [
+      14.2245,
+      49.9419,
+      14.7068,
+      50.1774
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-10-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-10-routing",
+      "name": {
+       "tr": "Hlavní město Praha rota verisi",
+       "en": "Hlavní město Praha routing data"
+      },
+      "file": "cz-10-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-10-routing.tar.gz",
+      "bytes": 29160845,
+      "sha256": "17f6cd250c5e0b2b340282e5904ea7e90918d8cf5379cd0bb9bcddb0dce06558",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-64",
+     "name": {
+      "tr": "Jihomoravský kraj",
+      "en": "Jihomoravský kraj"
+     },
+     "file": "cz-64-map.pmtiles",
+     "bytes": 100700854,
+     "sha256": "b36e665c55f0180006846686cd659e229ae9f6b76a65ec350d87a06589c7a92a",
+     "bbox": [
+      15.5424,
+      48.6165,
+      17.6469,
+      49.6333
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-64-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-64-routing",
+      "name": {
+       "tr": "Jihomoravský kraj rota verisi",
+       "en": "Jihomoravský kraj routing data"
+      },
+      "file": "cz-64-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-64-routing.tar.gz",
+      "bytes": 52268931,
+      "sha256": "5ca88afcc42d3e0f22452421a3dfb5c98a94e4d182a0c941d3682eee70906e68",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-31",
+     "name": {
+      "tr": "Jihočeský kraj",
+      "en": "Jihočeský kraj"
+     },
+     "file": "cz-31-map.pmtiles",
+     "bytes": 137061060,
+     "sha256": "0750cb8303816b42ba88ad290ff5a8e05642f6995404c1ba2a552e9b8c3ce659",
+     "bbox": [
+      13.536,
+      48.5518,
+      15.6037,
+      49.6211
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-31-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-31-routing",
+      "name": {
+       "tr": "Jihočeský kraj rota verisi",
+       "en": "Jihočeský kraj routing data"
+      },
+      "file": "cz-31-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-31-routing.tar.gz",
+      "bytes": 33492816,
+      "sha256": "4a373fa529566ead40713eba59bbddd9b0a3e5216015220ee9f0bf420124045f",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-41",
+     "name": {
+      "tr": "Karlovarský kraj",
+      "en": "Karlovarský kraj"
+     },
+     "file": "cz-41-map.pmtiles",
+     "bytes": 42424669,
+     "sha256": "68374a5ff6ec2a9f17b23ff5cfcd7000d75744431ffcad02b72436d89bc463d0",
+     "bbox": [
+      12.0906,
+      49.8904,
+      13.3018,
+      50.4603
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-41-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-41-routing",
+      "name": {
+       "tr": "Karlovarský kraj rota verisi",
+       "en": "Karlovarský kraj routing data"
+      },
+      "file": "cz-41-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-41-routing.tar.gz",
+      "bytes": 15381158,
+      "sha256": "bbe2410d5ffd878f3d8858aac930b241ef5185f111e3b604dadab0d24351caf0",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-63",
+     "name": {
+      "tr": "Kraj Vysočina",
+      "en": "Kraj Vysočina"
+     },
+     "file": "cz-63-map.pmtiles",
+     "bytes": 101842819,
+     "sha256": "82b149b3b7538d314c09260d9802a9600538a082066d6d41f5f2bea080ade8ba",
+     "bbox": [
+      14.8882,
+      48.9376,
+      16.4183,
+      49.8611
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-63-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-63-routing",
+      "name": {
+       "tr": "Kraj Vysočina rota verisi",
+       "en": "Kraj Vysočina routing data"
+      },
+      "file": "cz-63-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-63-routing.tar.gz",
+      "bytes": 31092545,
+      "sha256": "6ad4836fa14a07a5627c368bc587744be01cd7ae7eaf7b7f404eb8cf6adfb037",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-52",
+     "name": {
+      "tr": "Královéhradecký kraj",
+      "en": "Královéhradecký kraj"
+     },
+     "file": "cz-52-map.pmtiles",
+     "bytes": 76619163,
+     "sha256": "faa5b517a2e740ce51708dc0ab7037dbe0a28d3f2e8dc3b5f54fc81dc8a457e4",
+     "bbox": [
+      15.1042,
+      50.0386,
+      16.5854,
+      50.7805
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-52-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-52-routing",
+      "name": {
+       "tr": "Královéhradecký kraj rota verisi",
+       "en": "Královéhradecký kraj routing data"
+      },
+      "file": "cz-52-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-52-routing.tar.gz",
+      "bytes": 26296939,
+      "sha256": "d08c4dc6a917ddb601f7efd99e3015764c6e4f626776c8774e9759b6a36d2bd9",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-51",
+     "name": {
+      "tr": "Liberecký kraj",
+      "en": "Liberecký kraj"
+     },
+     "file": "cz-51-map.pmtiles",
+     "bytes": 59303022,
+     "sha256": "03fafc4c66229e504fc115a92e2be125323f5a3491ddea11d0d0727e1d288fc4",
+     "bbox": [
+      14.3428,
+      50.4719,
+      15.6326,
+      51.0232
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-51-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-51-routing",
+      "name": {
+       "tr": "Liberecký kraj rota verisi",
+       "en": "Liberecký kraj routing data"
+      },
+      "file": "cz-51-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-51-routing.tar.gz",
+      "bytes": 21902537,
+      "sha256": "63de868f1384914d4017dd25c1f26c46f368af8f2407ee6e1fa65252cd502e98",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-80",
+     "name": {
+      "tr": "Moravskoslezský kraj",
+      "en": "Moravskoslezský kraj"
+     },
+     "file": "cz-80-map.pmtiles",
+     "bytes": 93963106,
+     "sha256": "83a767774d418debb7a9a3423da6c6e1d3ffe2e7651e2ed07db7c0fef4b86e2e",
+     "bbox": [
+      17.1465,
+      49.3928,
+      18.8592,
+      50.328
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-80-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-80-routing",
+      "name": {
+       "tr": "Moravskoslezský kraj rota verisi",
+       "en": "Moravskoslezský kraj routing data"
+      },
+      "file": "cz-80-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-80-routing.tar.gz",
+      "bytes": 38980137,
+      "sha256": "c5cd3931d88100339c9975050703bd281c32bdbc9694f01cda52713cbc9a1c4e",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-71",
+     "name": {
+      "tr": "Olomoucký kraj",
+      "en": "Olomoucký kraj"
+     },
+     "file": "cz-71-map.pmtiles",
+     "bytes": 73548123,
+     "sha256": "c136c70d1fef73da024f886cd912ac33a380d32aa71903b46475b46793df7bf8",
+     "bbox": [
+      16.712,
+      49.2688,
+      17.9181,
+      50.4495
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-71-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-71-routing",
+      "name": {
+       "tr": "Olomoucký kraj rota verisi",
+       "en": "Olomoucký kraj routing data"
+      },
+      "file": "cz-71-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-71-routing.tar.gz",
+      "bytes": 30545512,
+      "sha256": "a17c056e1ceb4cc3dc2bbaf16839e7e2725cd2af361b33a86b4876c03a009ea3",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-53",
+     "name": {
+      "tr": "Pardubický kraj",
+      "en": "Pardubický kraj"
+     },
+     "file": "cz-53-map.pmtiles",
+     "bytes": 69103720,
+     "sha256": "f08afe015458bf57a45ccc7124b74dea77cee143efa2de0c6ee4d4a4f875c8e9",
+     "bbox": [
+      15.3628,
+      49.5722,
+      16.8673,
+      50.2076
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-53-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-53-routing",
+      "name": {
+       "tr": "Pardubický kraj rota verisi",
+       "en": "Pardubický kraj routing data"
+      },
+      "file": "cz-53-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-53-routing.tar.gz",
+      "bytes": 25365750,
+      "sha256": "e2ede605d4b6b8913e34d41edbd6bd3cb111cf1b9821344cdde49be519ecbb09",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-32",
+     "name": {
+      "tr": "Plzeňský kraj",
+      "en": "Plzeňský kraj"
+     },
+     "file": "cz-32-map.pmtiles",
+     "bytes": 97053165,
+     "sha256": "3288b6801ddc354b8605ebfed0b9821d0eb84c0f605cc2ad4a46b11e83e3928e",
+     "bbox": [
+      12.4006,
+      48.9415,
+      13.8404,
+      50.1043
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-32-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-32-routing",
+      "name": {
+       "tr": "Plzeňský kraj rota verisi",
+       "en": "Plzeňský kraj routing data"
+      },
+      "file": "cz-32-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-32-routing.tar.gz",
+      "bytes": 28748018,
+      "sha256": "a37a824b6e902729a393936beba3702e399652b2179da03d7dc64ecf7e3cddd4",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-20",
+     "name": {
+      "tr": "Středočeský kraj",
+      "en": "Středočeský kraj"
+     },
+     "file": "cz-20-map.pmtiles",
+     "bytes": 164189062,
+     "sha256": "d8ba7b488f24b626bec9287c35a735f83dc8a1205b68c820f55c534b9546f193",
+     "bbox": [
+      13.3967,
+      49.5013,
+      15.5355,
+      50.619
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-20-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-20-routing",
+      "name": {
+       "tr": "Středočeský kraj rota verisi",
+       "en": "Středočeský kraj routing data"
+      },
+      "file": "cz-20-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-20-routing.tar.gz",
+      "bytes": 79661518,
+      "sha256": "8147fed933252ad6e154bbc5062c83de94e8078774cab3604d52d1dacdb9b088",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-72",
+     "name": {
+      "tr": "Zlínský kraj",
+      "en": "Zlínský kraj"
+     },
+     "file": "cz-72-map.pmtiles",
+     "bytes": 64948191,
+     "sha256": "1c1e33550fba3bfc2d5b628b367a36d0ea9d6168fcdd34ef843b14dc3776f866",
+     "bbox": [
+      17.1097,
+      48.8542,
+      18.4156,
+      49.5398
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-72-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-72-routing",
+      "name": {
+       "tr": "Zlínský kraj rota verisi",
+       "en": "Zlínský kraj routing data"
+      },
+      "file": "cz-72-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-72-routing.tar.gz",
+      "bytes": 33155562,
+      "sha256": "2b40a8f876ad1a4464a243e3c9111d5a6638197a3541bece04d3f720906bd5ad",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "CZ-42",
+     "name": {
+      "tr": "Ústecký kraj",
+      "en": "Ústecký kraj"
+     },
+     "file": "cz-42-map.pmtiles",
+     "bytes": 81900972,
+     "sha256": "c8ccd965e15660baacccfd8e0a75f5b6cb8415dfe50a41097c9d4cebcc4d9088",
+     "bbox": [
+      12.941,
+      50.0769,
+      14.6528,
+      51.0553
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-42-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "CZ-42-routing",
+      "name": {
+       "tr": "Ústecký kraj rota verisi",
+       "en": "Ústecký kraj routing data"
+      },
+      "file": "cz-42-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-42-routing.tar.gz",
+      "bytes": 49480869,
+      "sha256": "1cb824a2fcc2bb6248d36bf38f3b269bfdfc373881a5d47339ed7e37ce0e1606",
+      "built": "2026-12-23"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "CZ-routing-base",
+    "name": {
+     "tr": "Çekya ana yollar rota verisi",
+     "en": "Czechia main roads routing data"
+    },
+    "file": "cz-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-routing-base.tar.gz",
+    "bytes": 35357991,
+    "sha256": "30ffd2674b73bdfd0ac1ce2ef5fd18958f62b1b896f08b0816a3fc57a4df4d63",
+    "built": "2026-12-23"
+   },
+   "search": {
+    "id": "CZ-search",
+    "name": {
+     "tr": "Çekya arama verisi",
+     "en": "Czechia search data"
+    },
+    "file": "cz-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-search.sqlite.gz",
+    "bytes": 99895724,
+    "sha256": "0f3fbc33549b83531a8f9f8cfae08926066450e9809bc5ac25808543531c8646",
+    "built": "2026-12-23"
+   }
   },
   {
    "id": "PL",
