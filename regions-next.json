@@ -364,8 +364,8 @@
       },
       "file": "ch-ag-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ag-routing.tar.gz",
-      "bytes": 52022959,
-      "sha256": "2f180a5270ab344910d919460fa6e12a1ab848e401f29d8febbbb270b1434a88",
+      "bytes": 52022810,
+      "sha256": "9334059ad601ce6930104cefb3ba9b28e0e7ea774d62245a7cbbf3d834478f54",
       "built": "2026-12-23"
      }
     },
@@ -394,8 +394,8 @@
       },
       "file": "ch-ar-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ar-routing.tar.gz",
-      "bytes": 21420901,
-      "sha256": "8f934bcc3fc6045dbfd865d0bf764d060dc4f65de9179d453d2c7a76402e57af",
+      "bytes": 21420961,
+      "sha256": "c32a2604886959a339d935263a03746c3b73b27afb761c0cb01098633256c8ef",
       "built": "2026-12-23"
      }
     },
@@ -424,8 +424,8 @@
       },
       "file": "ch-ai-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ai-routing.tar.gz",
-      "bytes": 13891849,
-      "sha256": "d82f1440d95ce84122b93a6d7cd020bb8278a1b7fc10eb54d629379278c07261",
+      "bytes": 13891867,
+      "sha256": "532546415805c9fc81ef7317c235bca6b95f22f5a6f358d2e5a095a6a4b195e5",
       "built": "2026-12-23"
      }
     },
@@ -454,8 +454,8 @@
       },
       "file": "ch-bl-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-bl-routing.tar.gz",
-      "bytes": 15169907,
-      "sha256": "c914a971e661e40024f0137c914ea8cd207910f2f96d2c87be574fad988e6163",
+      "bytes": 15170101,
+      "sha256": "da82f33806e7ba30fb8ac88b9c009e4b3a384c486aac95627e9f8cc34ec4db30",
       "built": "2026-12-23"
      }
     },
@@ -484,8 +484,8 @@
       },
       "file": "ch-bs-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-bs-routing.tar.gz",
-      "bytes": 3696005,
-      "sha256": "860de1b13f9b77dab26a3c638c0ea49c5b88129718f69002a890502ab1a76d2a",
+      "bytes": 3696335,
+      "sha256": "abbdfaa797838f42224fb954dbbb2eea8f6c565e3345c8ea082cf01d1169ccbb",
       "built": "2026-12-23"
      }
     },
@@ -514,8 +514,8 @@
       },
       "file": "ch-be-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-be-routing.tar.gz",
-      "bytes": 101497142,
-      "sha256": "fe71e6674e22996cec358b32360f2290910c97d5e04337f9fc9fb5106c10403c",
+      "bytes": 101496845,
+      "sha256": "c6d4f30801d0600e3581b1d1ecaaac6360b7533aa69025c5cefbca906860a883",
       "built": "2026-12-23"
      }
     },
@@ -544,8 +544,8 @@
       },
       "file": "ch-fr-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-fr-routing.tar.gz",
-      "bytes": 45900268,
-      "sha256": "a57b628e3a1e995353453f3c0b89969fd144a437df7e376043f31b8a50598aeb",
+      "bytes": 45900286,
+      "sha256": "da9f4269719af405fca6bbdf0f777bce5672d48440f7e527b971550eab185652",
       "built": "2026-12-23"
      }
     },
@@ -574,8 +574,8 @@
       },
       "file": "ch-ge-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ge-routing.tar.gz",
-      "bytes": 11088196,
-      "sha256": "9b4cbaedd28c3daf76d85e9f8ca6e0eeaf6296400f269a57f04f24e33504ff66",
+      "bytes": 11088097,
+      "sha256": "4dcedc516369adacf724e9e5632c8a1ab0fa2ba6f10a4caf8b32e1c1e9c77cf1",
       "built": "2026-12-23"
      }
     },
@@ -604,8 +604,8 @@
       },
       "file": "ch-gl-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-gl-routing.tar.gz",
-      "bytes": 12351530,
-      "sha256": "9b4e6b2a8c127d57a1370d2033b49007d24c545ab75cecea011da1e021e3e89b",
+      "bytes": 12351537,
+      "sha256": "0e66c6682958940a7328169eb03102dfa02c27f7de6d666a9692fbc80a6dbfdb",
       "built": "2026-12-23"
      }
     },
@@ -634,8 +634,8 @@
       },
       "file": "ch-gr-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-gr-routing.tar.gz",
-      "bytes": 36214058,
-      "sha256": "2ef4936eb0d6080319e0e680de6064bd5c54535a5962d540ae5e31ab4d7412d0",
+      "bytes": 36214236,
+      "sha256": "375018215092d19c0d6f94f4c9e1d85c182510cc86e41432c296862cc4ec92b7",
       "built": "2026-12-23"
      }
     },
@@ -664,8 +664,8 @@
       },
       "file": "ch-ju-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ju-routing.tar.gz",
-      "bytes": 25926179,
-      "sha256": "f183387c4302e768b2c0b68ad6892ef12d896a5a992fb7013d3cb6bb1cfee4a3",
+      "bytes": 25926533,
+      "sha256": "90d044645bf5631e2a9cd2f0ff499e64148ef4dfeb9546874feb3b5fd08210a7",
       "built": "2026-12-23"
      }
     },
@@ -694,8 +694,8 @@
       },
       "file": "ch-lu-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-lu-routing.tar.gz",
-      "bytes": 62583153,
-      "sha256": "1bd504b6f24a18df079ca3e90a0df21be8296415f326a25e2f92600badc359fa",
+      "bytes": 62582642,
+      "sha256": "f16620dde174c62d39030f8d837ca1974d9b695c9f6b1e9b3119dc6d6d3344a5",
       "built": "2026-12-23"
      }
     },
@@ -724,8 +724,8 @@
       },
       "file": "ch-ne-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ne-routing.tar.gz",
-      "bytes": 15527433,
-      "sha256": "08cde2666f3e78b993c5fb78867eec922227419662bef85416b9bd421c1d2ef0",
+      "bytes": 15527282,
+      "sha256": "e02563dd56dceca4ac1c28cdd03cdbe980c40cd0aab0e348e53e7cbb6897a2ac",
       "built": "2026-12-23"
      }
     },
@@ -754,8 +754,8 @@
       },
       "file": "ch-nw-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-nw-routing.tar.gz",
-      "bytes": 21145918,
-      "sha256": "abeb6b61a4fa0a255f15e97a84fcadc30b5679a86c9dce113ef67272c8c357ec",
+      "bytes": 21146591,
+      "sha256": "2f92ef6ac25427e42ed21ae7c0b21413929d9b5a3e9df624c10383971d39e85c",
       "built": "2026-12-23"
      }
     },
@@ -784,8 +784,8 @@
       },
       "file": "ch-ow-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ow-routing.tar.gz",
-      "bytes": 5613009,
-      "sha256": "4e86ce7ba1a304f5439fd900b7a53444a69ec516b4fea55d729d14bbfc5017f3",
+      "bytes": 5613015,
+      "sha256": "81ae8734b28cdf26a2ddd14f8c8deef11c526b95de5905d3dd5533faa68f04c1",
       "built": "2026-12-23"
      }
     },
@@ -814,8 +814,8 @@
       },
       "file": "ch-sh-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-sh-routing.tar.gz",
-      "bytes": 11302369,
-      "sha256": "be0bdfb46ca2d53b351c38970da55fd25f7660cd547fcff0dbad4db5c2002f3d",
+      "bytes": 11302455,
+      "sha256": "3b1cfe40b43f87a55e1e3328bdf0236fe76cb9acb1ba4cf308f5999ec412df19",
       "built": "2026-12-23"
      }
     },
@@ -844,8 +844,8 @@
       },
       "file": "ch-sz-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-sz-routing.tar.gz",
-      "bytes": 23338873,
-      "sha256": "a17b87fc1ccb78bf595127cafdf1e73416c7a2c35951a33348e36e4401bfae9b",
+      "bytes": 23339668,
+      "sha256": "e214991b50400b61cd87978b4b69e8d458b29dd652d0f5810e76e82442be0a7c",
       "built": "2026-12-23"
      }
     },
@@ -874,8 +874,8 @@
       },
       "file": "ch-so-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-so-routing.tar.gz",
-      "bytes": 40169257,
-      "sha256": "84f4190cacfba7cafe1ff84161abc998de0c6cee78026b642971eb9c613707ed",
+      "bytes": 40169312,
+      "sha256": "225a82a2eec44eca625cb0e42e0678d4efd74248fea16276eea08e016e2c9146",
       "built": "2026-12-23"
      }
     },
@@ -904,8 +904,8 @@
       },
       "file": "ch-sg-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-sg-routing.tar.gz",
-      "bytes": 45450203,
-      "sha256": "9ed8faa7f592d07a3872ba960e4133297d2e28c71e9bd4da8804f970660fefa6",
+      "bytes": 45450388,
+      "sha256": "770119c49cbe57bd09d677c54e25a4b0a70f1e1a598db37073de60522d36e3da",
       "built": "2026-12-23"
      }
     },
@@ -934,8 +934,8 @@
       },
       "file": "ch-tg-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-tg-routing.tar.gz",
-      "bytes": 51126042,
-      "sha256": "c37dad64b86f3592ad894d2d55dbd98e31bcbb8535cc9073927ffdd40ddabd30",
+      "bytes": 51126233,
+      "sha256": "379d0311b23ae65e40271a3eae4c36367b747a84cc84ae355cd2a4c9798a2da5",
       "built": "2026-12-23"
      }
     },
@@ -964,8 +964,8 @@
       },
       "file": "ch-ti-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ti-routing.tar.gz",
-      "bytes": 11496516,
-      "sha256": "ad58c1e8d71f6bc79acf4a25ff0bb91cb71616a85092af3c97d646363edc03a8",
+      "bytes": 11496586,
+      "sha256": "e26ba67e973b3c3a64975ed1c8933c4eecbfaa5224098097375940553d814ef8",
       "built": "2026-12-23"
      }
     },
@@ -994,8 +994,8 @@
       },
       "file": "ch-ur-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ur-routing.tar.gz",
-      "bytes": 6464984,
-      "sha256": "ed9923496821843326fd8908ae7ee49462ad3957ea2f9ed9284a21d50f037d0d",
+      "bytes": 6465049,
+      "sha256": "0d079c90491afc54243e358d1774af671c21a36e9f7abb3905a7b4fc916f03e5",
       "built": "2026-12-23"
      }
     },
@@ -1024,8 +1024,8 @@
       },
       "file": "ch-vs-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-vs-routing.tar.gz",
-      "bytes": 30655345,
-      "sha256": "0715cf14829027f4dde67bf5c444e56ddb29e2d57faa436043332a1ec9746709",
+      "bytes": 30655334,
+      "sha256": "9c455d66411ebc29a5b009d57f7fd73e45bb14751ee24f225f8e3be52a6e8132",
       "built": "2026-12-23"
      }
     },
@@ -1054,8 +1054,8 @@
       },
       "file": "ch-vd-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-vd-routing.tar.gz",
-      "bytes": 44542657,
-      "sha256": "ea1d732f890f4688d02100fc546c0532fd880131785419e7a52dda018bed8782",
+      "bytes": 44543237,
+      "sha256": "c3fa8d68a636681ffc7f6acec36e8f8d39a26c24686d9de8884f46f146bec1c8",
       "built": "2026-12-23"
      }
     },
@@ -1084,8 +1084,8 @@
       },
       "file": "ch-zg-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-zg-routing.tar.gz",
-      "bytes": 11478661,
-      "sha256": "fe486acee32e6249eb318a51105048a0b525c5e339bbd713abdd8b7abb5d9d4b",
+      "bytes": 11479344,
+      "sha256": "31fedebb25380174ec7261f5698063378a85f496db1585806d3a82563d956a21",
       "built": "2026-12-23"
      }
     },
@@ -1114,8 +1114,8 @@
       },
       "file": "ch-zh-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-zh-routing.tar.gz",
-      "bytes": 56435331,
-      "sha256": "71ed85e9993c53cf9056e7b6f604cf6a0bd324826d3621d9d7a1f5e182ed6720",
+      "bytes": 56436722,
+      "sha256": "34f716646ebb836dc46dee0c26deae252ddcd78669b31966e5503999bd34dc57",
       "built": "2026-12-23"
      }
     }
@@ -1128,8 +1128,8 @@
     },
     "file": "ch-routing-base.tar.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-routing-base.tar.gz",
-    "bytes": 26653835,
-    "sha256": "c0fdb484ac55c6913913bfd7f68888cc2fb2beaa6f77c5e2bd685dd3d8ffc354",
+    "bytes": 26644008,
+    "sha256": "c00ef486581ecfce18c13a11967bf29300faae4f362307f20455a93c13468e6a",
     "built": "2026-12-23"
    },
    "search": {
@@ -1140,8 +1140,8 @@
     },
     "file": "ch-search.sqlite.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-search.sqlite.gz",
-    "bytes": 106531912,
-    "sha256": "23514cab4122961924fbb7ba5790b26666bd420d7f46d062194776848357753e",
+    "bytes": 107984417,
+    "sha256": "39151d7a940cd1eb57cb48e99ae186171696c43952f17457a9857c903662ba13",
     "built": "2026-12-23"
    }
   },
