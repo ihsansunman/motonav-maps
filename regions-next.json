@@ -65,7 +65,633 @@
     "tr": "Portekiz",
     "en": "Portugal"
    },
-   "available": true
+   "available": true,
+   "parts": [
+    {
+     "id": "PT-01",
+     "name": {
+      "tr": "Aveiro",
+      "en": "Aveiro"
+     },
+     "file": "pt-01-map.pmtiles",
+     "bytes": 31539008,
+     "sha256": "4d5b72acf2793e6ca0e0c62983a367e505a9df863baf15aef866f0e3496f2205",
+     "bbox": [
+      -8.784,
+      40.2788,
+      -8.0892,
+      41.0801
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-01-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-01-routing",
+      "name": {
+       "tr": "Aveiro rota verisi",
+       "en": "Aveiro routing data"
+      },
+      "file": "pt-01-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-01-routing.tar.gz",
+      "bytes": 27741695,
+      "sha256": "901bbcbb3d28038a17c3fa7b3986584c15240d96a415b23ad060fa4fbb066dd9",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-20",
+     "name": {
+      "tr": "Açores",
+      "en": "Açores"
+     },
+     "file": "pt-20-map.pmtiles",
+     "bytes": 23546870,
+     "sha256": "ecf14ca33732566f97bbb4ab70a078cf4f77e8cb2dc5f79d8d342b1115b09a4e",
+     "bbox": [
+      -31.2688,
+      36.9276,
+      -25.0132,
+      39.726
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-20-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-20-routing",
+      "name": {
+       "tr": "Açores rota verisi",
+       "en": "Açores routing data"
+      },
+      "file": "pt-20-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-20-routing.tar.gz",
+      "bytes": 4570060,
+      "sha256": "69c8a4ee39ed61f2f0b2d0529d4a7aa05eaab9fec3fd54a172778b8aae22897e",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-02",
+     "name": {
+      "tr": "Beja",
+      "en": "Beja"
+     },
+     "file": "pt-02-map.pmtiles",
+     "bytes": 36144438,
+     "sha256": "237bd5b0c3d6994b5bd38d5f7c979b31f8478b6c580b4de6f3202062a532179d",
+     "bbox": [
+      -8.8195,
+      37.3189,
+      -6.9315,
+      38.3311
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-02-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-02-routing",
+      "name": {
+       "tr": "Beja rota verisi",
+       "en": "Beja routing data"
+      },
+      "file": "pt-02-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-02-routing.tar.gz",
+      "bytes": 13587833,
+      "sha256": "1e2373e8f978de4019a5c53bfc80cda8ac514b1850849d7edec912f2aa207cdf",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-03",
+     "name": {
+      "tr": "Braga",
+      "en": "Braga"
+     },
+     "file": "pt-03-map.pmtiles",
+     "bytes": 40407017,
+     "sha256": "cd112538b026b4ad622c4ed1294a7a57ff29f6385323da0112e85ca9a20b78e4",
+     "bbox": [
+      -8.8116,
+      41.3188,
+      -7.8107,
+      41.8206
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-03-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-03-routing",
+      "name": {
+       "tr": "Braga rota verisi",
+       "en": "Braga routing data"
+      },
+      "file": "pt-03-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-03-routing.tar.gz",
+      "bytes": 24267530,
+      "sha256": "82ab46ea5d83b7923d6b928c448e59264c98490a66fab20e3315729852e19e19",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-04",
+     "name": {
+      "tr": "Bragança",
+      "en": "Bragança"
+     },
+     "file": "pt-04-map.pmtiles",
+     "bytes": 37332370,
+     "sha256": "25b0c84b19df864d0bbcf84b73b39d78ed3b900d0b9745b13b52afc7b05724e0",
+     "bbox": [
+      -7.4319,
+      41.025,
+      -6.1892,
+      41.9925
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-04-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-04-routing",
+      "name": {
+       "tr": "Bragança rota verisi",
+       "en": "Bragança routing data"
+      },
+      "file": "pt-04-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-04-routing.tar.gz",
+      "bytes": 13902637,
+      "sha256": "e194c961fdf1600164418a60878b2a08ccdb24dcdddc5d69be7a0dd2c3424edd",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-05",
+     "name": {
+      "tr": "Castelo Branco",
+      "en": "Castelo Branco"
+     },
+     "file": "pt-05-map.pmtiles",
+     "bytes": 28528495,
+     "sha256": "9961014bd73af0151262c8a4662567eecddba03e1a6f5a1c3688256d8c387cea",
+     "bbox": [
+      -8.2929,
+      39.5374,
+      -6.8638,
+      40.4161
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-05-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-05-routing",
+      "name": {
+       "tr": "Castelo Branco rota verisi",
+       "en": "Castelo Branco routing data"
+      },
+      "file": "pt-05-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-05-routing.tar.gz",
+      "bytes": 25912832,
+      "sha256": "1ff7859665c905f5cec3299bb22eac56f1fcdca4c3e45732dd6df211e3585a47",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-06",
+     "name": {
+      "tr": "Coimbra",
+      "en": "Coimbra"
+     },
+     "file": "pt-06-map.pmtiles",
+     "bytes": 26939505,
+     "sha256": "2645b3009a52a0aa08265c5fbda19b84217939abb517f6be4eaf287aae4061cd",
+     "bbox": [
+      -8.9092,
+      39.9238,
+      -7.7318,
+      40.5204
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-06-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-06-routing",
+      "name": {
+       "tr": "Coimbra rota verisi",
+       "en": "Coimbra routing data"
+      },
+      "file": "pt-06-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-06-routing.tar.gz",
+      "bytes": 32037647,
+      "sha256": "0c1bc7a066009299d721e747fb12c651ed5b11b2916111b89a0558aefe189255",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-08",
+     "name": {
+      "tr": "Faro",
+      "en": "Faro"
+     },
+     "file": "pt-08-map.pmtiles",
+     "bytes": 32579833,
+     "sha256": "b81f6e7790b2e289c9ffcdf269a942a2e66515a679e46b3719404317741086af",
+     "bbox": [
+      -8.997,
+      36.9618,
+      -7.3933,
+      37.5291
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-08-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-08-routing",
+      "name": {
+       "tr": "Faro rota verisi",
+       "en": "Faro routing data"
+      },
+      "file": "pt-08-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-08-routing.tar.gz",
+      "bytes": 16287534,
+      "sha256": "d3f86e75398fa723e157b930221d43f809c08425c9232366ed5e38bb7a89c22e",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-09",
+     "name": {
+      "tr": "Guarda",
+      "en": "Guarda"
+     },
+     "file": "pt-09-map.pmtiles",
+     "bytes": 31903777,
+     "sha256": "25e3c2e035f474491f340d72a0b59e441fdc659e7130dad14b0389cbd8b9a78d",
+     "bbox": [
+      -7.8492,
+      40.2299,
+      -6.781,
+      41.1792
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-09-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-09-routing",
+      "name": {
+       "tr": "Guarda rota verisi",
+       "en": "Guarda routing data"
+      },
+      "file": "pt-09-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-09-routing.tar.gz",
+      "bytes": 23239027,
+      "sha256": "b857f559d28e48d76490889d31864b7484fa9063f5a0d603b4185cc15a5e7102",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-10",
+     "name": {
+      "tr": "Leiria",
+      "en": "Leiria"
+     },
+     "file": "pt-10-map.pmtiles",
+     "bytes": 28800783,
+     "sha256": "d8a2e94d109959efc7f819eace156aca571204c7f0eccde8c9b84d15790e7d62",
+     "bbox": [
+      -9.5166,
+      39.2116,
+      -8.108,
+      40.0897
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-10-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-10-routing",
+      "name": {
+       "tr": "Leiria rota verisi",
+       "en": "Leiria routing data"
+      },
+      "file": "pt-10-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-10-routing.tar.gz",
+      "bytes": 31015298,
+      "sha256": "923cd9680fe98e2197382dc0566556dcedfc35f19e6cf097f6e7187fad070aff",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-11",
+     "name": {
+      "tr": "Lisboa",
+      "en": "Lisboa"
+     },
+     "file": "pt-11-map.pmtiles",
+     "bytes": 44842558,
+     "sha256": "6661ff58be04838dcca68ece46e8cf98388b2f9db2eea5a8a974c3506467a4ba",
+     "bbox": [
+      -9.5005,
+      38.6731,
+      -8.7819,
+      39.3177
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-11-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-11-routing",
+      "name": {
+       "tr": "Lisboa rota verisi",
+       "en": "Lisboa routing data"
+      },
+      "file": "pt-11-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-11-routing.tar.gz",
+      "bytes": 32496909,
+      "sha256": "9999aa6108a13b7194f1eb208be61ebdfe1f3cd60902a1ddbc3f1620edee6ea1",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-30",
+     "name": {
+      "tr": "Madeira",
+      "en": "Madeira"
+     },
+     "file": "pt-30-map.pmtiles",
+     "bytes": 12645877,
+     "sha256": "b6e9483788488b10ad835909ce648b7dbe23a596d79d95b6719f6ca68d2db1b1",
+     "bbox": [
+      -17.2659,
+      30.0295,
+      -15.8551,
+      33.128
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-30-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-30-routing",
+      "name": {
+       "tr": "Madeira rota verisi",
+       "en": "Madeira routing data"
+      },
+      "file": "pt-30-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-30-routing.tar.gz",
+      "bytes": 4969971,
+      "sha256": "f3340fbb6808edf7e5558c20b58845a2412f74d1ad99180deb7ef15ca392c9c6",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-12",
+     "name": {
+      "tr": "Portalegre",
+      "en": "Portalegre"
+     },
+     "file": "pt-12-map.pmtiles",
+     "bytes": 19462109,
+     "sha256": "7908c603fe5473613996fc18de121b68ac532e16fb827a2f929fc5d85481f079",
+     "bbox": [
+      -8.3435,
+      38.7515,
+      -6.9511,
+      39.6637
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-12-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-12-routing",
+      "name": {
+       "tr": "Portalegre rota verisi",
+       "en": "Portalegre routing data"
+      },
+      "file": "pt-12-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-12-routing.tar.gz",
+      "bytes": 11369832,
+      "sha256": "fc5f42dfd399246632c83ada6f969a58b60a86aa697c45bb6e53ebc2ea9fc2d4",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-13",
+     "name": {
+      "tr": "Porto",
+      "en": "Porto"
+     },
+     "file": "pt-13-map.pmtiles",
+     "bytes": 43318230,
+     "sha256": "761affdc8ac41c04ccbba0c46565a3c2dcd58c56aa1d024f3bb246f636141a67",
+     "bbox": [
+      -8.7891,
+      41.0014,
+      -7.8756,
+      41.472
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-13-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-13-routing",
+      "name": {
+       "tr": "Porto rota verisi",
+       "en": "Porto routing data"
+      },
+      "file": "pt-13-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-13-routing.tar.gz",
+      "bytes": 25095690,
+      "sha256": "b5544b4cdaaa15a4899805ad1f7af1e7d1b8f8dee7769a1375faff7c689f283a",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-14",
+     "name": {
+      "tr": "Santarém",
+      "en": "Santarém"
+     },
+     "file": "pt-14-map.pmtiles",
+     "bytes": 31468150,
+     "sha256": "07aa2c4f0a4ec2fb01ac614aa87034fdd2001ed4398865e223ae9587b81c4f9f",
+     "bbox": [
+      -9.0016,
+      38.7321,
+      -7.809,
+      39.8387
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-14-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-14-routing",
+      "name": {
+       "tr": "Santarém rota verisi",
+       "en": "Santarém routing data"
+      },
+      "file": "pt-14-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-14-routing.tar.gz",
+      "bytes": 46914358,
+      "sha256": "02106911244627eda305b595b34df8c4b00a80f96d7b7be372c82249179bc2f2",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-15",
+     "name": {
+      "tr": "Setúbal",
+      "en": "Setúbal"
+     },
+     "file": "pt-15-map.pmtiles",
+     "bytes": 31562841,
+     "sha256": "e0560cb5f5d39cdfa92cd5d6f363f7129808926825297c7796660b7b716af5d2",
+     "bbox": [
+      -9.263,
+      37.7495,
+      -8.1297,
+      38.8454
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-15-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-15-routing",
+      "name": {
+       "tr": "Setúbal rota verisi",
+       "en": "Setúbal routing data"
+      },
+      "file": "pt-15-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-15-routing.tar.gz",
+      "bytes": 33300923,
+      "sha256": "090ade3342a894a95932fbc478e4e0149b83815d672d8a35a6b339710c0cc4ce",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-16",
+     "name": {
+      "tr": "Viana do Castelo",
+      "en": "Viana do Castelo"
+     },
+     "file": "pt-16-map.pmtiles",
+     "bytes": 31373865,
+     "sha256": "03d8f6bcf5097ef6fd41a3f917993a92974423e199e58fc2598bba746ae5c985",
+     "bbox": [
+      -8.8809,
+      41.6064,
+      -8.0828,
+      42.1539
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-16-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-16-routing",
+      "name": {
+       "tr": "Viana do Castelo rota verisi",
+       "en": "Viana do Castelo routing data"
+      },
+      "file": "pt-16-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-16-routing.tar.gz",
+      "bytes": 12815184,
+      "sha256": "ca4a3a22df233e5af2a96cdeca89ecd9504cd7c7eff748c51552261fd907feb9",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-17",
+     "name": {
+      "tr": "Vila Real",
+      "en": "Vila Real"
+     },
+     "file": "pt-17-map.pmtiles",
+     "bytes": 54749054,
+     "sha256": "9f293caac917f99304884acdf06ba2c2208dbea8e91eef2939467a1f15ec1442",
+     "bbox": [
+      -8.1195,
+      41.1187,
+      -7.1712,
+      41.9271
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-17-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-17-routing",
+      "name": {
+       "tr": "Vila Real rota verisi",
+       "en": "Vila Real routing data"
+      },
+      "file": "pt-17-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-17-routing.tar.gz",
+      "bytes": 23251571,
+      "sha256": "5fdf6c21802793ad952cdbaa344d7ddef7ec6143002318c1e75fa1a135d4fda7",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-18",
+     "name": {
+      "tr": "Viseu",
+      "en": "Viseu"
+     },
+     "file": "pt-18-map.pmtiles",
+     "bytes": 32125557,
+     "sha256": "f80e96e41074f104703ac9845a4218aa517ee7158948d39301130c652f6c3974",
+     "bbox": [
+      -8.3593,
+      40.3226,
+      -7.3046,
+      41.2144
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-18-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-18-routing",
+      "name": {
+       "tr": "Viseu rota verisi",
+       "en": "Viseu routing data"
+      },
+      "file": "pt-18-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-18-routing.tar.gz",
+      "bytes": 28447945,
+      "sha256": "2b83cf22e8987046eb96df33eaf063f9c96e25155a1f5d0e672f546b56030a04",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "PT-07",
+     "name": {
+      "tr": "Évora",
+      "en": "Évora"
+     },
+     "file": "pt-07-map.pmtiles",
+     "bytes": 24578404,
+     "sha256": "40972f02a54d4ff4f166dab2f3d354a48a5ed030dfaeeebc1c68be1f99f3813e",
+     "bbox": [
+      -8.6583,
+      38.1547,
+      -7.1071,
+      39.0269
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-07-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "PT-07-routing",
+      "name": {
+       "tr": "Évora rota verisi",
+       "en": "Évora routing data"
+      },
+      "file": "pt-07-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-07-routing.tar.gz",
+      "bytes": 11945376,
+      "sha256": "ca7d87941b6c971d9d699dc76830b39c647ba8bea0227215e3b8ebb67dacbdc0",
+      "built": "2026-12-23"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "PT-routing-base",
+    "name": {
+     "tr": "Portekiz ana yollar rota verisi",
+     "en": "Portugal main roads routing data"
+    },
+    "file": "pt-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-routing-base.tar.gz",
+    "bytes": 43240576,
+    "sha256": "eed4609609d10c05718a2cce481688c29067400876bf890a978eab5fb849d0c7",
+    "built": "2026-12-23"
+   },
+   "search": {
+    "id": "PT-search",
+    "name": {
+     "tr": "Portekiz arama verisi",
+     "en": "Portugal search data"
+    },
+    "file": "pt-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-search.sqlite.gz",
+    "bytes": 43804772,
+    "sha256": "1925c543605120cea61b393e6ae1a0af480cdb0a733bb4a0ed3fca8f8dbebc73",
+    "built": "2026-12-23"
+   }
   },
   {
    "id": "SI",
