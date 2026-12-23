@@ -97,7 +97,8 @@ rm -rf "$W/valhalla/tiles"
 # Eski düzen (0.6.x uygulamalar, yalnızca TR): ülkenin tamamı tek paket.
 if [ "$LEGACY_ROUTING" = "True" ]; then gzip -9 -c "$W/valhalla/valhalla_tiles.tar" > "$W/$cc-routing.tar.gz"; fi
 # Yeni düzen: ana yollar + bölge paketleri (docs/routing-split.md); bölge kutuları harita parçalarından.
-python3 "$HERE/split-routing.py" "$W/valhalla/valhalla_tiles.tar" "$W/provinces/parts.json" "$W/routing-split" "$CC"
+python3 "$HERE/split-routing.py" "$W/valhalla/valhalla_tiles.tar" "$W/provinces/parts.json" "$W/routing-split" "$CC" \
+  "$HERE/../regions.json" "$HERE/../regions-next.json"
 rm -f "$W/valhalla/valhalla_tiles.tar"
 end
 fi

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Valhalla döşeme arşivini (valhalla_tiles.tar) ana yollar + il paketlerine böler (docs/routing-split.md).
 
-- <ÜLKE>-routing-base.tar.gz: L0 (otoyol) ve L1 (ana yol) döşemeleri, ülke geneli. Her kullanıcıya iner.
+- <ÜLKE>-routing-base.tar.gz: L0 (otoyol) ve L1 (ana yol) döşemeleri, ülke geneli + büyük sınır geçişlerinin L2 döşemeleri. Her kullanıcıya iner.
 - <il>-routing.tar.gz: ilin sınır kutusuna değen L2 (yerel yol, 0,25°) döşemeleri. Sınırdaki döşeme birden çok
   ilin paketinde olabilir; telefonda aynı klasöre açıldığı için çakışma sorun değildir (aynı dosya).
 - routing-parts.json: paket kimliği -> dosya, bayt, sha256 (katalog güncellemesi için).
 
-Kullanım: split-routing.py <valhalla_tiles.tar> <parts.json (il kimliği + bbox)> <çıktı klasörü> [ülke=TR]
+Kullanım: split-routing.py <valhalla_tiles.tar> <parts.json (il kimliği + bbox)> <çıktı klasörü> [ülke=TR] [katalog.json...]
 """
 import gzip
 import hashlib
@@ -51,7 +51,21 @@ def write_pack(path, members):
     return {"file": os.path.basename(path), "bytes": os.path.getsize(path), "sha256": digest, "tiles": len(members)}
 
 
-def main(tar_path, parts_path, out, country="TR"):
+def crossing_tiles(catalogs, country):
+    """Büyük sınır geçişlerinin (otoyol-primary) L2 döşemeleri: motor noktayı yalnızca yerel döşeme varsa yola oturtur.
+    Ana yollar paketine eklenir ki geçilen ülkenin sınır bölgesi inmeden de ülkeler arası rota kurulsun
+    (docs/cross-border-plan.md). Katalogda geçiş yoksa boş."""
+    ids = set()
+    for path in catalogs:
+        for pair, rows in (json.load(open(path)).get("crossings", {}) if os.path.exists(path) else {}).items():
+            if country in pair.split("-"):
+                for lat, lon, road, _ in (row.split(",") for row in rows.split(";")):
+                    if int(road) <= 2:
+                        ids.add(int((float(lat) + 90) // L2_SIZE) * L2_COLUMNS + int((float(lon) + 180) // L2_SIZE))
+    return ids
+
+
+def main(tar_path, parts_path, out, country="TR", *catalogs):
     os.makedirs(out, exist_ok=True)
     parts = [p for p in json.load(open(parts_path)) if p.get("bbox")]
     base, local = [], []
@@ -61,7 +75,10 @@ def main(tar_path, parts_path, out, country="TR"):
                 continue  # index.bin: tile_dir ile gerekmez
             data = tar.extractfile(m).read()
             (local if m.name.startswith("2/") else base).append((m.name, data))
-    result = {f"{country}-routing-base": write_pack(os.path.join(out, f"{country}-routing-base.tar.gz"), base)}
+    border = crossing_tiles(catalogs, country)
+    extra = [(n, d) for n, d in local if tile_id(n) in border]
+    print(f"sınır geçişi döşemesi {len(extra)}/{len(border)}, {sum(len(d) for _, d in extra) // 10**6} MB (açılmış)")
+    result = {f"{country}-routing-base": write_pack(os.path.join(out, f"{country}-routing-base.tar.gz"), base + extra)}
     covered = set()
     for p in parts:
         members = [(n, d) for n, d in local if touches(l2_bounds(n), p["bbox"])]
@@ -76,4 +93,4 @@ def main(tar_path, parts_path, out, country="TR"):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:])
