@@ -4343,6 +4343,18 @@
     "bytes": 97551766,
     "sha256": "2d717dfb68204056cd3d481b4a6dda8f5717da74e1ab85bec2914203669ecff5",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "CZ-elevation",
+    "name": {
+     "tr": "Çekya yükseklik verisi",
+     "en": "Czechia elevation data"
+    },
+    "file": "cz-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/cz-2026-12-23/cz-elevation.bin.gz",
+    "bytes": 20985698,
+    "sha256": "17943247511fcdbeaf41f21659b79075d53527c16f8222ef2be9b71d87c4f690",
+    "built": "2026-12-23"
    }
   },
   {
