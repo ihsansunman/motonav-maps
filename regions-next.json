@@ -4832,8 +4832,8 @@
       },
       "file": "nl-dr-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-dr-routing.tar.gz",
-      "bytes": 33699353,
-      "sha256": "3f15a7fd6a76c8512274ce0cacb91384c3c30ca667f528ab6d6f5e132e71dc19",
+      "bytes": 33699452,
+      "sha256": "37c0edf560277de5f900dc19034f1c1ff3684ea60812735a482b51eacd934b6e",
       "built": "2026-12-23"
      }
     },
@@ -4862,8 +4862,8 @@
       },
       "file": "nl-fl-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-fl-routing.tar.gz",
-      "bytes": 67917200,
-      "sha256": "fdbcfe20ce5887a310656d42cb1ae5aeae2a5da9076b55d3a33cf15cd4eb0581",
+      "bytes": 67916120,
+      "sha256": "a5086d6656fc1a63bb78d0c76145b76c6465ffa0c58049b19c0b3fbde445aca9",
       "built": "2026-12-23"
      }
     },
@@ -4892,8 +4892,8 @@
       },
       "file": "nl-fr-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-fr-routing.tar.gz",
-      "bytes": 26593116,
-      "sha256": "e2e6e631f465adb17da65307b9bc8a4c5ae46f82a7d8320e3e4ece3a60fdf33f",
+      "bytes": 26593064,
+      "sha256": "eb8b7b1e87dbb439755fe86a3f3d6ead7d90ae3ce1bd1f807ec0ad20cbab7e7e",
       "built": "2026-12-23"
      }
     },
@@ -4922,8 +4922,8 @@
       },
       "file": "nl-ge-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ge-routing.tar.gz",
-      "bytes": 158214255,
-      "sha256": "d4581cd4008be35999035e288162396055482d7997b321d2a4e6d70d37f601e4",
+      "bytes": 158216015,
+      "sha256": "cb84188a43212a9f2cbdfd52bae80a3067ee2460bb186a4dee2ff62b5e8300eb",
       "built": "2026-12-23"
      }
     },
@@ -4952,8 +4952,8 @@
       },
       "file": "nl-gr-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-gr-routing.tar.gz",
-      "bytes": 28003407,
-      "sha256": "6ea4e6f3b614325afbeac8e8db14a7fa1ccd0d7cd262fff5d49e38a8d3c7a2f4",
+      "bytes": 28003163,
+      "sha256": "cdd23ceaa8d4b506e60f973ed317cb78cf1b2b182d704f79e977e63fdb58f9c4",
       "built": "2026-12-23"
      }
     },
@@ -4982,8 +4982,8 @@
       },
       "file": "nl-li-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-li-routing.tar.gz",
-      "bytes": 46007601,
-      "sha256": "f149778a345b0711c74f8388fe2732fb1b77b3e4c063da277e4fc662f4ac64cd",
+      "bytes": 46007537,
+      "sha256": "8c9054578086be0153ea1f69924bc8e83ac1879215cf53586cbc0ca6009b5b51",
       "built": "2026-12-23"
      }
     },
@@ -5012,8 +5012,8 @@
       },
       "file": "nl-nb-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-nb-routing.tar.gz",
-      "bytes": 102634412,
-      "sha256": "dafe9dc5fb872e55e24015e867a3c91685aede5d48e82e78cfde6a3694e766e3",
+      "bytes": 102635087,
+      "sha256": "db36afd409a65c03ffdb1a6f5421e23c385f88e76419eedf1255b920be9849d3",
       "built": "2026-12-23"
      }
     },
@@ -5042,8 +5042,8 @@
       },
       "file": "nl-nh-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-nh-routing.tar.gz",
-      "bytes": 91947684,
-      "sha256": "e44c54408d564723ef42ecfd861e80301424eb12b4dedfe7264618fb3d2bdee1",
+      "bytes": 91948923,
+      "sha256": "eeee09667d6347ae516b7f2778628a529e0da387e8841bc62dbf6f553edf51f8",
       "built": "2026-12-23"
      }
     },
@@ -5072,8 +5072,8 @@
       },
       "file": "nl-ov-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ov-routing.tar.gz",
-      "bytes": 57247898,
-      "sha256": "4096a55470b3311da501a8b612b26f32023a4956c1b79ca7dd7fbb0e80a8d174",
+      "bytes": 57247877,
+      "sha256": "f913c421010c1ea9a19143d30acfed325ab94e6866a8db4686d237e94c79cabf",
       "built": "2026-12-23"
      }
     },
@@ -5102,8 +5102,8 @@
       },
       "file": "nl-ut-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ut-routing.tar.gz",
-      "bytes": 66206070,
-      "sha256": "b110b13e1b01dc38a169b3f3bf23bbbf0eddf629c4a3382f5423abc6e9dbf1cf",
+      "bytes": 66206800,
+      "sha256": "2178ce0149d1032df9bfd383f0d297cafc46ec32b97e2fb679168d3724b54a15",
       "built": "2026-12-23"
      }
     },
@@ -5132,8 +5132,8 @@
       },
       "file": "nl-ze-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ze-routing.tar.gz",
-      "bytes": 27648509,
-      "sha256": "4dfb3c930b931aafc9f0e07c12d0361f80fd00473e6fd4677d387e7f7e8008fa",
+      "bytes": 27648299,
+      "sha256": "df2dc52c37093b0a62399ffffcb27ef9c2519d2a1476c8507bb7676a5e5e4d7d",
       "built": "2026-12-23"
      }
     },
@@ -5162,8 +5162,8 @@
       },
       "file": "nl-zh-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-zh-routing.tar.gz",
-      "bytes": 115251236,
-      "sha256": "eac82f67465b41d20ef3226fb01c202eda046887a20d93efed73f6e74ae895ad",
+      "bytes": 115251803,
+      "sha256": "a4cc06c74b92302e49497180597b7efcea7a5df8cae5349314b3e69e2828318f",
       "built": "2026-12-23"
      }
     }
@@ -5176,8 +5176,8 @@
     },
     "file": "nl-routing-base.tar.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-routing-base.tar.gz",
-    "bytes": 40792021,
-    "sha256": "179fe94ed2d5776508d79aa2538bf18401d6b94105549e298f24bc059045f174",
+    "bytes": 40791841,
+    "sha256": "6658c6bdb2f5e7cd2548d85b6b73f56a407f8d77ba488c4256ba47e07cc9229e",
     "built": "2026-12-23"
    },
    "search": {
@@ -5188,8 +5188,8 @@
     },
     "file": "nl-search.sqlite.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-search.sqlite.gz",
-    "bytes": 334344020,
-    "sha256": "91b955d535be908ce2f018d938292b0d88d22d3c3778d2166b574a375b508e7b",
+    "bytes": 368074926,
+    "sha256": "5b6749f1bbd2605d4693a3210f21ed0f4e1203e082c759b209de1b7c7d237632",
     "built": "2026-12-23"
    }
   },
