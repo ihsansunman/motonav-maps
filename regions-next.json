@@ -5334,8 +5334,8 @@
       },
       "file": "be-bru-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-bru-routing.tar.gz",
-      "bytes": 15063801,
-      "sha256": "70787408328f957d5de99fbb3f670fbeddf916774b20dd725551d977c6ed5fab",
+      "bytes": 15063786,
+      "sha256": "7b745dbc0028a5c686b656b492a3d51dd47ce0a56d9471ccd4b313ec3a7dcaf9",
       "built": "2026-12-23"
      }
     },
@@ -5364,8 +5364,8 @@
       },
       "file": "be-vlg-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-vlg-routing.tar.gz",
-      "bytes": 122017206,
-      "sha256": "142d4f31502f0b7cd15ae6b0d1c237d343e7f50b1a9c9aa873ec62387357d737",
+      "bytes": 122017212,
+      "sha256": "fe4c3ed59613f74871697a03cc0b37ee168f3588180eba314c1aa9cd76e72a8d",
       "built": "2026-12-23"
      }
     },
@@ -5394,8 +5394,8 @@
       },
       "file": "be-wal-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-wal-routing.tar.gz",
-      "bytes": 104528710,
-      "sha256": "e79458302a817007c1f310c949c2652642626f74400306f03f8562203ae6fb65",
+      "bytes": 104528751,
+      "sha256": "6a66823fe1e6f6bf10577f1816035d6c06b301e8328c17b7f583b574121a7780",
       "built": "2026-12-23"
      }
     }
@@ -5408,8 +5408,8 @@
     },
     "file": "be-routing-base.tar.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-routing-base.tar.gz",
-    "bytes": 27358085,
-    "sha256": "14c8cc343f291ff32e602960d06bb4dba0cf8c4d786ca0f5a52cc71c16de73a1",
+    "bytes": 65119702,
+    "sha256": "518809dfc417c4f59586d3a52f37b08779a5246223ca0a801d48983ddc03d79e",
     "built": "2026-12-23"
    },
    "search": {
@@ -5421,7 +5421,7 @@
     "file": "be-search.sqlite.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-search.sqlite.gz",
     "bytes": 158872348,
-    "sha256": "e9c6c16af1e0307fe6f2fa8578a2bc270c4006156a736a808ef19b2b5d828f18",
+    "sha256": "615fd133edce9bea265246ddc406ad1691387603c61fd85479d91fcf194c0d97",
     "built": "2026-12-23"
    },
    "elevation": {
