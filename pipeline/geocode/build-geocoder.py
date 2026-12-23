@@ -111,7 +111,8 @@ class Records:
 
 # Sonuç satırındaki "ilçe, il": OSM admin_level ülkeye göre değişir. Varsayılan il 4, ilçe 6 (TR, DE, IT, ES, FR, AT, ...).
 PROVINCE_LEVEL = {"PT": 6}  # distrito
-DISTRICT_LEVEL = {"NL": 8, "RO": 8, "SI": 8, "HR": 7, "PT": 7}  # belediye (gemeente, comună, občina, općina, município)
+# Belediye (gemeente, comună, občina, općina, município); CH ve CZ'de 6 resmî birim adı verir ("Korporation Ursern", "SO ORP ...").
+DISTRICT_LEVEL = {"CH": 8, "CZ": 8, "NL": 8, "RO": 8, "SI": 8, "HR": 7, "PT": 7}
 
 
 def admin_index(admins, lat, lon):
