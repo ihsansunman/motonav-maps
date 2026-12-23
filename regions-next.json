@@ -4881,6 +4881,18 @@
     "bytes": 291471179,
     "sha256": "7769600b3fafab89f1fde65e07e3bf74608fe5466ff81f41935cf652cb854f7f",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "PL-elevation",
+    "name": {
+     "tr": "Polonya yükseklik verisi",
+     "en": "Poland elevation data"
+    },
+    "file": "pl-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-elevation.bin.gz",
+    "bytes": 36410498,
+    "sha256": "6c5c8cb0218f69fbe3db60835477281a33be6d0c418e7a89c3ff4b97381c7cd2",
+    "built": "2026-12-23"
    }
   },
   {
