@@ -2461,6 +2461,18 @@
     "bytes": 52447651,
     "sha256": "ac454bb8441c8b26e2b0564b4facc396c38341cc48a315a08f78d2c31a463c41",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "RO-elevation",
+    "name": {
+     "tr": "Romanya yükseklik verisi",
+     "en": "Romania elevation data"
+    },
+    "file": "ro-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-elevation.bin.gz",
+    "bytes": 42118454,
+    "sha256": "0729873077e0667ae1b79c0006480476e8dc2ac545f02426c0b132afcd5a0c3e",
+    "built": "2026-12-23"
    }
   },
   {
