@@ -4402,8 +4402,8 @@
       },
       "file": "pl-wp-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-wp-routing.tar.gz",
-      "bytes": 151958086,
-      "sha256": "8c552c0734aa18adca66261f136ace1df7194b2b14bbda91544d5bdc7fd9cfab",
+      "bytes": 151957976,
+      "sha256": "e5427d5d10a60781b5b71e1facb1a31519752910c36a5dacf6bb9a2fb96211aa",
       "built": "2026-12-23"
      }
     },
@@ -4432,8 +4432,8 @@
       },
       "file": "pl-kp-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-kp-routing.tar.gz",
-      "bytes": 69492947,
-      "sha256": "47c85dcbdf8b8025696cd26c08c01aee9c9751d3574631a6f6e62ed1b794039b",
+      "bytes": 69492924,
+      "sha256": "520f836d4f7a76fbf5abe6183e3b89eff86f5a4ee54cb785e9f555e8469d55eb",
       "built": "2026-12-23"
      }
     },
@@ -4462,8 +4462,8 @@
       },
       "file": "pl-ma-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-ma-routing.tar.gz",
-      "bytes": 117364814,
-      "sha256": "89dafea6883749d3d40a7ee5df0e996f30dafa8532dc2f093e0bc2c1ed9d3d9b",
+      "bytes": 117364756,
+      "sha256": "3c5439bd90ddc75a43f5c291db993092c51493846d4c11a54a110feee70d9478",
       "built": "2026-12-23"
      }
     },
@@ -4492,8 +4492,8 @@
       },
       "file": "pl-ds-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-ds-routing.tar.gz",
-      "bytes": 101532133,
-      "sha256": "1df9ae2185c0f15555964bc27fec3c3864c8d3c27cf27357c275303042d86dd2",
+      "bytes": 101532109,
+      "sha256": "1f620d735ab95688103659c149ffc53d4d2f4dac6b48ca9ad7962a7c25abfaeb",
       "built": "2026-12-23"
      }
     },
@@ -4522,8 +4522,8 @@
       },
       "file": "pl-lu-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-lu-routing.tar.gz",
-      "bytes": 67569328,
-      "sha256": "1e92a4b689f28b839016b97dd9c6518ae7eb0ca807187b50ef1d8c21582f4d62",
+      "bytes": 67569345,
+      "sha256": "2de52f883b5f7fd98b393f4bbc88a4aa63bb66df83e8bc5baeeeb27a09ae5a18",
       "built": "2026-12-23"
      }
     },
@@ -4552,8 +4552,8 @@
       },
       "file": "pl-lb-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-lb-routing.tar.gz",
-      "bytes": 46254188,
-      "sha256": "6da5875f104d8bbd83d1611da027749de8104da706120c668cdb9553bcc2f5e2",
+      "bytes": 46254184,
+      "sha256": "54f953f87746d8f8ad414b295c21113ea1c7c08990df81e658ebc9db01fb3305",
       "built": "2026-12-23"
      }
     },
@@ -4582,8 +4582,8 @@
       },
       "file": "pl-mz-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-mz-routing.tar.gz",
-      "bytes": 191948595,
-      "sha256": "81ba6424fcbc55204e44342c07ffb325f54a706fad0a3506f1f5957fc7852a5e",
+      "bytes": 191948598,
+      "sha256": "94086f16127214bba01316c678d9780f28fe4edc66131b9e07d24e914e260216",
       "built": "2026-12-23"
      }
     },
@@ -4612,8 +4612,8 @@
       },
       "file": "pl-op-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-op-routing.tar.gz",
-      "bytes": 63640271,
-      "sha256": "90eed429353b3b70ba37429aef7c0d85af7d7a2ad5092eca540a8aa2a660c976",
+      "bytes": 63640214,
+      "sha256": "4e08f57d517fea87cb0a73794c386810f8485dde2efc68c175e7abc2085c6725",
       "built": "2026-12-23"
      }
     },
@@ -4642,8 +4642,8 @@
       },
       "file": "pl-pd-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-pd-routing.tar.gz",
-      "bytes": 38708111,
-      "sha256": "366d036f82c9e35c15f1a31b71f0c610c88f448b48aac546230517c37c87ebcb",
+      "bytes": 38708099,
+      "sha256": "0b0efe79e402ec4d2f09f61ffddb03c9ffcbb6782e701199fd67be7f01f89bb3",
       "built": "2026-12-23"
      }
     },
@@ -4672,8 +4672,8 @@
       },
       "file": "pl-pm-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-pm-routing.tar.gz",
-      "bytes": 69481512,
-      "sha256": "3c4780c05e45f84ed95c126c5ab50c41ec4e676de8f6525a0ed25fa1f450638c",
+      "bytes": 69481482,
+      "sha256": "a4954b839687417914a4ebafd972fd943f3b2d23eb7ffa23ff46df543e9a4fdd",
       "built": "2026-12-23"
      }
     },
@@ -4702,8 +4702,8 @@
       },
       "file": "pl-sl-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-sl-routing.tar.gz",
-      "bytes": 117412455,
-      "sha256": "23e19a646e9d24f3e277ababc45e650a05eeaae4e5af4a29d2ef240e2a35a243",
+      "bytes": 117412574,
+      "sha256": "aff776e0b7d335e2fecd9755846b92f8b92e45dd1bedeac466633ae8a2c2688e",
       "built": "2026-12-23"
      }
     },
@@ -4732,8 +4732,8 @@
       },
       "file": "pl-pk-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-pk-routing.tar.gz",
-      "bytes": 82587565,
-      "sha256": "11cc2f2c5f1ed5c2a2421dc96cdf8fb221935ef4e4c722cb15223f46d81a1c44",
+      "bytes": 82587563,
+      "sha256": "ae7b0047817959c7293d23c15707b5ac4fc444d4623625d9c964174f44e9b730",
       "built": "2026-12-23"
      }
     },
@@ -4762,8 +4762,8 @@
       },
       "file": "pl-wn-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-wn-routing.tar.gz",
-      "bytes": 47343324,
-      "sha256": "a763623b54c9bf4de6407c6e745ea08cd911690a2d6b7614ae195ed2292a3ee1",
+      "bytes": 47343338,
+      "sha256": "3a5606668f4bfee965a5520ee80b457781d878d0230a7e3a996b2a7c33e92f3b",
       "built": "2026-12-23"
      }
     },
@@ -4792,8 +4792,8 @@
       },
       "file": "pl-zp-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-zp-routing.tar.gz",
-      "bytes": 56309058,
-      "sha256": "3664eeb2c9f57555619858d1e8cea8d4cb7db2b7e37b1f91cc2c9d4577949cdc",
+      "bytes": 56308985,
+      "sha256": "f281e18694b533d1d956edc88c87e6a6173498ac51a30ba0ac373a19071e5332",
       "built": "2026-12-23"
      }
     },
@@ -4822,8 +4822,8 @@
       },
       "file": "pl-ld-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-ld-routing.tar.gz",
-      "bytes": 81511692,
-      "sha256": "ae256a0105ebfa2449007c19554ea417ccaa6f2ec465badad33202b622c4bbc3",
+      "bytes": 81511705,
+      "sha256": "fcc82dc15c08bc9260f471a4f90574b881f20137e2540d0caaa8211aa237b9e0",
       "built": "2026-12-23"
      }
     },
@@ -4852,8 +4852,8 @@
       },
       "file": "pl-sk-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-sk-routing.tar.gz",
-      "bytes": 93237274,
-      "sha256": "0e107f1fac5a45d8819d3609471df23ec8cdcc73bd2648ac534d2c232dd966e1",
+      "bytes": 93237251,
+      "sha256": "c096a4de4741285cf2380623558abfc5da3250de7d1892100417c0abb363374d",
       "built": "2026-12-23"
      }
     }
@@ -4866,8 +4866,8 @@
     },
     "file": "pl-routing-base.tar.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-routing-base.tar.gz",
-    "bytes": 97809855,
-    "sha256": "c1e4095e55fabf92f83bcefaa0094615d1649b6735320edd4bcf9cbabb279176",
+    "bytes": 114896150,
+    "sha256": "fe2278d7ae9b15a2cde09b1df0846f0c8fb8e98f0daabb30a266a666cadea33e",
     "built": "2026-12-23"
    },
    "search": {
@@ -4879,7 +4879,7 @@
     "file": "pl-search.sqlite.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pl-2026-12-23/pl-search.sqlite.gz",
     "bytes": 291471179,
-    "sha256": "7769600b3fafab89f1fde65e07e3bf74608fe5466ff81f41935cf652cb854f7f",
+    "sha256": "195d25425bb5b7cdb4152a608cd1e76ab7cabbf8088ae046a696c9bdf1ae19cd",
     "built": "2026-12-23"
    },
    "elevation": {
