@@ -3829,6 +3829,18 @@
     "bytes": 19600809,
     "sha256": "10b51eecb9231db61596fd2c1c79db99abffac764c90377ec12908b941207066",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "SI-elevation",
+    "name": {
+     "tr": "Slovenya yükseklik verisi",
+     "en": "Slovenia elevation data"
+    },
+    "file": "si-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-elevation.bin.gz",
+    "bytes": 8793452,
+    "sha256": "7625d1b74095ccb111e1c2cad034101e1a6c777449e54cfe6e13364c075bf027",
+    "built": "2026-12-23"
    }
   },
   {
