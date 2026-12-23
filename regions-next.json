@@ -49,7 +49,1293 @@
     "tr": "Romanya",
     "en": "Romania"
    },
-   "available": true
+   "available": true,
+   "parts": [
+    {
+     "id": "RO-AB",
+     "name": {
+      "tr": "Alba",
+      "en": "Alba"
+     },
+     "file": "ro-ab-map.pmtiles",
+     "bytes": 28285435,
+     "sha256": "4ae146e302b5d6150571dd59ea3233551496a0403c430aaac50ebfe1db32d1b9",
+     "bbox": [
+      22.6724,
+      45.4555,
+      24.2517,
+      46.569
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ab-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-AB-routing",
+      "name": {
+       "tr": "Alba rota verisi",
+       "en": "Alba routing data"
+      },
+      "file": "ro-ab-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ab-routing.tar.gz",
+      "bytes": 14335658,
+      "sha256": "5f66885f7a926fe308033e0e342d92e792677774f1dc3864fb535f30724a7191",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-AR",
+     "name": {
+      "tr": "Arad",
+      "en": "Arad"
+     },
+     "file": "ro-ar-map.pmtiles",
+     "bytes": 23079930,
+     "sha256": "aee64fd2b2de0fa73c8e3bf202da0fb04b4e0b5493f52fa1c000700c6478eb44",
+     "bbox": [
+      20.7053,
+      45.9018,
+      22.7487,
+      46.6808
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ar-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-AR-routing",
+      "name": {
+       "tr": "Arad rota verisi",
+       "en": "Arad routing data"
+      },
+      "file": "ro-ar-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ar-routing.tar.gz",
+      "bytes": 7857559,
+      "sha256": "3f21d7aa623c5eca277fe0c4f2361960cc68ee740cc9d46a8cc5fe3eccfde82b",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-AG",
+     "name": {
+      "tr": "Argeș",
+      "en": "Argeș"
+     },
+     "file": "ro-ag-map.pmtiles",
+     "bytes": 27570386,
+     "sha256": "0e5e0e2825e9a5f8ac5c4bd0424095ed50dd835d6f4aa9fe1ea807ca2d3276f8",
+     "bbox": [
+      24.4215,
+      44.3769,
+      25.3254,
+      45.6112
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ag-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-AG-routing",
+      "name": {
+       "tr": "Argeș rota verisi",
+       "en": "Argeș routing data"
+      },
+      "file": "ro-ag-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ag-routing.tar.gz",
+      "bytes": 9644407,
+      "sha256": "b6b22cabdbfb5ecf0554ac35441d23bb0bc16c6e46804ad627ded52fea83ba81",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-BC",
+     "name": {
+      "tr": "Bacău",
+      "en": "Bacău"
+     },
+     "file": "ro-bc-map.pmtiles",
+     "bytes": 27818228,
+     "sha256": "babddbe711551ffbfc34e35ad3983cc535011324abdb61c979fd6cdb60e28322",
+     "bbox": [
+      25.9727,
+      46.0168,
+      27.5101,
+      46.8286
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bc-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-BC-routing",
+      "name": {
+       "tr": "Bacău rota verisi",
+       "en": "Bacău routing data"
+      },
+      "file": "ro-bc-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bc-routing.tar.gz",
+      "bytes": 9313091,
+      "sha256": "39ddbb6b12e9c0705d6cc1cb8982372a6cf47cd8b475c419bf9257cc0b79fd7c",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-BH",
+     "name": {
+      "tr": "Bihor",
+      "en": "Bihor"
+     },
+     "file": "ro-bh-map.pmtiles",
+     "bytes": 35317882,
+     "sha256": "b7d98d6397fbc1ae5b06a2b9b4d6943922c31d9f7bfbd9871a934a5e39d90639",
+     "bbox": [
+      21.4277,
+      46.385,
+      22.8191,
+      47.6001
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bh-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-BH-routing",
+      "name": {
+       "tr": "Bihor rota verisi",
+       "en": "Bihor routing data"
+      },
+      "file": "ro-bh-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bh-routing.tar.gz",
+      "bytes": 9192779,
+      "sha256": "6073396bc815a756ce754c1b9355172dbf712453428d09bdb49d32b3e0a53be6",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-BN",
+     "name": {
+      "tr": "Bistrița-Năsăud",
+      "en": "Bistrița-Năsăud"
+     },
+     "file": "ro-bn-map.pmtiles",
+     "bytes": 24319335,
+     "sha256": "6068343323d6f846f59cf3fc4ec061d7047aef5d6ab2f002d9bbdc109cf47b7f",
+     "bbox": [
+      23.9186,
+      46.7465,
+      25.0935,
+      47.6083
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bn-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-BN-routing",
+      "name": {
+       "tr": "Bistrița-Năsăud rota verisi",
+       "en": "Bistrița-Năsăud routing data"
+      },
+      "file": "ro-bn-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bn-routing.tar.gz",
+      "bytes": 8488149,
+      "sha256": "8094171f6d62201c60dc61f847c9c5e8229ee37a0fd04ea34e0da3827ecc86a8",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-BT",
+     "name": {
+      "tr": "Botoșani",
+      "en": "Botoșani"
+     },
+     "file": "ro-bt-map.pmtiles",
+     "bytes": 15748654,
+     "sha256": "6febbf3f37ab19312c090449b205b4f86f18c819665432e748b57ecf3e3584bf",
+     "bbox": [
+      26.0988,
+      47.4382,
+      27.3911,
+      48.2654
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bt-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-BT-routing",
+      "name": {
+       "tr": "Botoșani rota verisi",
+       "en": "Botoșani routing data"
+      },
+      "file": "ro-bt-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bt-routing.tar.gz",
+      "bytes": 4323955,
+      "sha256": "01741ebc8c85db9951ce9d4999d50147c424037b217559a78939b6273e585687",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-BV",
+     "name": {
+      "tr": "Brașov",
+      "en": "Brașov"
+     },
+     "file": "ro-bv-map.pmtiles",
+     "bytes": 27230488,
+     "sha256": "80ce469a6c4c10badccfd36473067588242a967f2c6e75fd6bee0c5c30c35b2e",
+     "bbox": [
+      24.6393,
+      45.3814,
+      26.1045,
+      46.1904
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bv-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-BV-routing",
+      "name": {
+       "tr": "Brașov rota verisi",
+       "en": "Brașov routing data"
+      },
+      "file": "ro-bv-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bv-routing.tar.gz",
+      "bytes": 9077229,
+      "sha256": "847df3c63cb05f633c9e628dd69cedd2e0e2db1532b8d02ad071749afc261b03",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-BR",
+     "name": {
+      "tr": "Brăila",
+      "en": "Brăila"
+     },
+     "file": "ro-br-map.pmtiles",
+     "bytes": 12624041,
+     "sha256": "7d89cd820566b53cebe24ca87609d054e13eb3c1877ea7f9caf14468963e18a1",
+     "bbox": [
+      27.0664,
+      44.7497,
+      28.1977,
+      45.4923
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-br-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-BR-routing",
+      "name": {
+       "tr": "Brăila rota verisi",
+       "en": "Brăila routing data"
+      },
+      "file": "ro-br-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-br-routing.tar.gz",
+      "bytes": 4353797,
+      "sha256": "1d9fc8fd7da39ee5b27d8ecc1d604773000f14fdf311748852534381593c7d51",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-B",
+     "name": {
+      "tr": "București",
+      "en": "București"
+     },
+     "file": "ro-b-map.pmtiles",
+     "bytes": 14706887,
+     "sha256": "0e0d5b2baa70ce1cda579c0bcee3c499b40785fa7c6eb1113deaf7982b390051",
+     "bbox": [
+      25.9642,
+      44.3494,
+      26.2259,
+      44.5417
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-b-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-B-routing",
+      "name": {
+       "tr": "București rota verisi",
+       "en": "București routing data"
+      },
+      "file": "ro-b-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-b-routing.tar.gz",
+      "bytes": 9386966,
+      "sha256": "a9de3e7dd6c7a6f0c19270504fb347e964adf261191e0d217f526f31c9199f08",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-BZ",
+     "name": {
+      "tr": "Buzău",
+      "en": "Buzău"
+     },
+     "file": "ro-bz-map.pmtiles",
+     "bytes": 18740324,
+     "sha256": "fbdd26bd0fef55caa92848eb0d1f5ab0f4ff0d53850ed627500e505acdd40ce5",
+     "bbox": [
+      26.0722,
+      44.7343,
+      27.4417,
+      45.8024
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bz-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-BZ-routing",
+      "name": {
+       "tr": "Buzău rota verisi",
+       "en": "Buzău routing data"
+      },
+      "file": "ro-bz-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bz-routing.tar.gz",
+      "bytes": 10226722,
+      "sha256": "97645ad5249ad78f3adc75af68a7437d246220b14f98e7c204e8a58629494821",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-CS",
+     "name": {
+      "tr": "Caraș-Severin",
+      "en": "Caraș-Severin"
+     },
+     "file": "ro-cs-map.pmtiles",
+     "bytes": 25511799,
+     "sha256": "a3dc308dd9799aec685a889a70171ed629086a37c72ab38d3be63000d0e5e4dd",
+     "bbox": [
+      21.3531,
+      44.5854,
+      22.7129,
+      45.6689
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cs-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-CS-routing",
+      "name": {
+       "tr": "Caraș-Severin rota verisi",
+       "en": "Caraș-Severin routing data"
+      },
+      "file": "ro-cs-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cs-routing.tar.gz",
+      "bytes": 5175225,
+      "sha256": "825f91e145e4fc412412c7df9f295cc53e957134af6268a9b8208c8769186a40",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-CJ",
+     "name": {
+      "tr": "Cluj",
+      "en": "Cluj"
+     },
+     "file": "ro-cj-map.pmtiles",
+     "bytes": 38051674,
+     "sha256": "0ca1e756533c17e92e7d3e5393329e4a33fa695ceded4b4d96f3c47a3b2384df",
+     "bbox": [
+      22.6373,
+      46.3967,
+      24.2262,
+      47.3802
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cj-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-CJ-routing",
+      "name": {
+       "tr": "Cluj rota verisi",
+       "en": "Cluj routing data"
+      },
+      "file": "ro-cj-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cj-routing.tar.gz",
+      "bytes": 11275812,
+      "sha256": "df0bc299c7ccd5e376f79377274eed527de517e3f0771f158460bc5ed53e8748",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-CT",
+     "name": {
+      "tr": "Constanța",
+      "en": "Constanța"
+     },
+     "file": "ro-ct-map.pmtiles",
+     "bytes": 19111071,
+     "sha256": "bebbd3a4ca22ac7703e7f6470d94c0d72a327b4f99237cbf7a835ec663dfdd37",
+     "bbox": [
+      27.2713,
+      43.7337,
+      28.995,
+      44.8041
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ct-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-CT-routing",
+      "name": {
+       "tr": "Constanța rota verisi",
+       "en": "Constanța routing data"
+      },
+      "file": "ro-ct-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ct-routing.tar.gz",
+      "bytes": 7130803,
+      "sha256": "34b9be61d1cc62d08429d491c0278f24f93acb0aea4cc4976b06088b203979fb",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-CV",
+     "name": {
+      "tr": "Covasna",
+      "en": "Covasna"
+     },
+     "file": "ro-cv-map.pmtiles",
+     "bytes": 15338968,
+     "sha256": "eac31251668c8ac37c4a948533e8ce2d1e25d4395b97348cd48a716810500c99",
+     "bbox": [
+      25.4506,
+      45.5165,
+      26.4456,
+      46.277
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cv-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-CV-routing",
+      "name": {
+       "tr": "Covasna rota verisi",
+       "en": "Covasna routing data"
+      },
+      "file": "ro-cv-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cv-routing.tar.gz",
+      "bytes": 7794252,
+      "sha256": "6944ae5e6fb32757aff3a6100cb368351974640ea25b9f7d9723e9bd912117d9",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-CL",
+     "name": {
+      "tr": "Călărași",
+      "en": "Călărași"
+     },
+     "file": "ro-cl-map.pmtiles",
+     "bytes": 10202203,
+     "sha256": "dd48bdb1799f6175a4341bf0648bed12ed62107bcc76c5e78f3740f5b42382fe",
+     "bbox": [
+      26.2525,
+      44.0331,
+      28.0186,
+      44.5955
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cl-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-CL-routing",
+      "name": {
+       "tr": "Călărași rota verisi",
+       "en": "Călărași routing data"
+      },
+      "file": "ro-cl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cl-routing.tar.gz",
+      "bytes": 4226780,
+      "sha256": "c3ab7ed4249e00a24ff62b226f99ca3e7bd8e7e25b478b66812914ac4c159414",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-DJ",
+     "name": {
+      "tr": "Dolj",
+      "en": "Dolj"
+     },
+     "file": "ro-dj-map.pmtiles",
+     "bytes": 20295659,
+     "sha256": "a12328c222ed84d2e637ce36221e2c3046c6509eac800d4f64abe3947222620e",
+     "bbox": [
+      22.8383,
+      43.6996,
+      24.2647,
+      44.7282
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-dj-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-DJ-routing",
+      "name": {
+       "tr": "Dolj rota verisi",
+       "en": "Dolj routing data"
+      },
+      "file": "ro-dj-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-dj-routing.tar.gz",
+      "bytes": 7061912,
+      "sha256": "a41d92795cae4d982ed649d9f6b627f67218540523e813eee07246ba56fbdc37",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-DB",
+     "name": {
+      "tr": "Dâmbovița",
+      "en": "Dâmbovița"
+     },
+     "file": "ro-db-map.pmtiles",
+     "bytes": 17049665,
+     "sha256": "083b25a1c8e03c838861555318c0fe7e3946761afefee83bce997de75d94b47b",
+     "bbox": [
+      25.1246,
+      44.4034,
+      25.9919,
+      45.4408
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-db-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-DB-routing",
+      "name": {
+       "tr": "Dâmbovița rota verisi",
+       "en": "Dâmbovița routing data"
+      },
+      "file": "ro-db-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-db-routing.tar.gz",
+      "bytes": 7318217,
+      "sha256": "a17c04a31f56fac4e8e381c3b385c5f15b28bf9803dfa38258afd263649be46f",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-GL",
+     "name": {
+      "tr": "Galați",
+      "en": "Galați"
+     },
+     "file": "ro-gl-map.pmtiles",
+     "bytes": 12702203,
+     "sha256": "baf2d95a6c4179d595bdd5eefebdb34de15c85e98f53976868a4bb901b89c52b",
+     "bbox": [
+      27.2261,
+      45.3902,
+      28.2329,
+      46.1634
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-gl-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-GL-routing",
+      "name": {
+       "tr": "Galați rota verisi",
+       "en": "Galați routing data"
+      },
+      "file": "ro-gl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-gl-routing.tar.gz",
+      "bytes": 5795160,
+      "sha256": "c0f0c6278e999790fd734e06c9e6fd940e2d56c3c0fc0bd4ef16ab6a62d6c1b0",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-GR",
+     "name": {
+      "tr": "Giurgiu",
+      "en": "Giurgiu"
+     },
+     "file": "ro-gr-map.pmtiles",
+     "bytes": 10590589,
+     "sha256": "a42ee5e02d98319a33545f050298b608341c78ed8c07d23f9ca4660f9b9858e6",
+     "bbox": [
+      25.4255,
+      43.69,
+      26.4287,
+      44.5539
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-gr-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-GR-routing",
+      "name": {
+       "tr": "Giurgiu rota verisi",
+       "en": "Giurgiu routing data"
+      },
+      "file": "ro-gr-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-gr-routing.tar.gz",
+      "bytes": 13176962,
+      "sha256": "b3cebc7b3cdbb5f20eb455f95a0d8f8faab935a0da45ec149d2e5dc5f6e62ce4",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-GJ",
+     "name": {
+      "tr": "Gorj",
+      "en": "Gorj"
+     },
+     "file": "ro-gj-map.pmtiles",
+     "bytes": 19387249,
+     "sha256": "f9c9310d303881647e5f6a42f63a9ed8cefd851de268e91737347e77cf43128e",
+     "bbox": [
+      22.5601,
+      44.5689,
+      23.8556,
+      45.3531
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-gj-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-GJ-routing",
+      "name": {
+       "tr": "Gorj rota verisi",
+       "en": "Gorj routing data"
+      },
+      "file": "ro-gj-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-gj-routing.tar.gz",
+      "bytes": 4971952,
+      "sha256": "52e0e4dd9f7593a273fc3366492d50a2201d7c64d5de85199176a5efd5cf219d",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-HR",
+     "name": {
+      "tr": "Harghita",
+      "en": "Harghita"
+     },
+     "file": "ro-hr-map.pmtiles",
+     "bytes": 32865290,
+     "sha256": "fd8577c173843c9596a0789771d2d2f490333fc15c7d29c44553f0a8bc678d1e",
+     "bbox": [
+      24.8537,
+      46.1022,
+      26.2928,
+      47.184
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-hr-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-HR-routing",
+      "name": {
+       "tr": "Harghita rota verisi",
+       "en": "Harghita routing data"
+      },
+      "file": "ro-hr-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-hr-routing.tar.gz",
+      "bytes": 8875112,
+      "sha256": "03600928afa1ceaefd52a5ad9ea4f879f8fe9dd44734e8da8d2cdd1758d3db70",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-HD",
+     "name": {
+      "tr": "Hunedoara",
+      "en": "Hunedoara"
+     },
+     "file": "ro-hd-map.pmtiles",
+     "bytes": 30458111,
+     "sha256": "543f22779baab2ea26b2f5020593dd473365724fb657b29931a519854b374948",
+     "bbox": [
+      22.336,
+      45.2539,
+      23.6016,
+      46.3528
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-hd-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-HD-routing",
+      "name": {
+       "tr": "Hunedoara rota verisi",
+       "en": "Hunedoara routing data"
+      },
+      "file": "ro-hd-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-hd-routing.tar.gz",
+      "bytes": 7419740,
+      "sha256": "daea7452652cd531c933a50c968c64757a428512fb367ec07a036eb7ec110d45",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-IL",
+     "name": {
+      "tr": "Ialomița",
+      "en": "Ialomița"
+     },
+     "file": "ro-il-map.pmtiles",
+     "bytes": 8949631,
+     "sha256": "4a2683054bfa4f3f5fd0ddcacc0eabb3379eb22629d421e26668be72b46bc428",
+     "bbox": [
+      26.3019,
+      44.3341,
+      28.1087,
+      44.857
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-il-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-IL-routing",
+      "name": {
+       "tr": "Ialomița rota verisi",
+       "en": "Ialomița routing data"
+      },
+      "file": "ro-il-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-il-routing.tar.gz",
+      "bytes": 4065823,
+      "sha256": "e2983ec19088ba2786446db4733ffe9bea2cc9003864ca367bc81e0569421458",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-IS",
+     "name": {
+      "tr": "Iași",
+      "en": "Iași"
+     },
+     "file": "ro-is-map.pmtiles",
+     "bytes": 23642217,
+     "sha256": "a58af6a4fdc65778ce1afc737545f5eb2b974d0dee5879d914ba1154cf75065a",
+     "bbox": [
+      26.4934,
+      46.8194,
+      28.1266,
+      47.5895
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-is-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-IS-routing",
+      "name": {
+       "tr": "Iași rota verisi",
+       "en": "Iași routing data"
+      },
+      "file": "ro-is-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-is-routing.tar.gz",
+      "bytes": 8420624,
+      "sha256": "0547b7e4bc92d58aa1095f4d413400029b81151aa6f2aa3e0023db2cdb6adb26",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-IF",
+     "name": {
+      "tr": "Ilfov",
+      "en": "Ilfov"
+     },
+     "file": "ro-if-map.pmtiles",
+     "bytes": 15300558,
+     "sha256": "cae501fe4f8f2953075e50cd5c8584d848edb0e0365ca00f3911d11aa5e48769",
+     "bbox": [
+      25.8237,
+      44.2155,
+      26.4635,
+      44.7689
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-if-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-IF-routing",
+      "name": {
+       "tr": "Ilfov rota verisi",
+       "en": "Ilfov routing data"
+      },
+      "file": "ro-if-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-if-routing.tar.gz",
+      "bytes": 12466833,
+      "sha256": "963cbf9857cd52783c213fc52f1cfbb7e9f4fc7a21f884e8fd23dc4c4e7aa3d3",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-MM",
+     "name": {
+      "tr": "Maramureș",
+      "en": "Maramureș"
+     },
+     "file": "ro-mm-map.pmtiles",
+     "bytes": 29147461,
+     "sha256": "239c61931a574d7c4c09dd97e3105b18cfd71336e5687fb417115ffacb2d24d5",
+     "bbox": [
+      22.9614,
+      47.3206,
+      25.0564,
+      48.0198
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-mm-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-MM-routing",
+      "name": {
+       "tr": "Maramureș rota verisi",
+       "en": "Maramureș routing data"
+      },
+      "file": "ro-mm-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-mm-routing.tar.gz",
+      "bytes": 8247395,
+      "sha256": "346ad0c3973aded791484d92f20d388e170e6f61d217e168866fac05ba054a8d",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-MH",
+     "name": {
+      "tr": "Mehedinți",
+      "en": "Mehedinți"
+     },
+     "file": "ro-mh-map.pmtiles",
+     "bytes": 19522358,
+     "sha256": "923fdafaac52338f83734004a739e70d77c5ab66c341581ea01042ea79408d07",
+     "bbox": [
+      22.0161,
+      44.0985,
+      23.455,
+      45.1077
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-mh-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-MH-routing",
+      "name": {
+       "tr": "Mehedinți rota verisi",
+       "en": "Mehedinți routing data"
+      },
+      "file": "ro-mh-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-mh-routing.tar.gz",
+      "bytes": 4606712,
+      "sha256": "74691a001586c6ada6c474144bf5091bd61c513aaea8cd81632c14ee39b6373f",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-MS",
+     "name": {
+      "tr": "Mureș",
+      "en": "Mureș"
+     },
+     "file": "ro-ms-map.pmtiles",
+     "bytes": 29786306,
+     "sha256": "9d068443548aa31682afee222e6993adc872c2a3de85e6b229850a3ccbfbfeb3",
+     "bbox": [
+      23.9591,
+      46.0763,
+      25.3185,
+      47.1365
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ms-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-MS-routing",
+      "name": {
+       "tr": "Mureș rota verisi",
+       "en": "Mureș routing data"
+      },
+      "file": "ro-ms-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ms-routing.tar.gz",
+      "bytes": 9885473,
+      "sha256": "bc7c854c373f0c8790ef4be11505ecee56e8c1ea0dfcd6b011fb558064386948",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-NT",
+     "name": {
+      "tr": "Neamț",
+      "en": "Neamț"
+     },
+     "file": "ro-nt-map.pmtiles",
+     "bytes": 23630290,
+     "sha256": "14d0c4e4b9fc18513aa6402da324ac5102a6b16b677ace36105819e417d5f383",
+     "bbox": [
+      25.6595,
+      46.6417,
+      27.2437,
+      47.3403
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-nt-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-NT-routing",
+      "name": {
+       "tr": "Neamț rota verisi",
+       "en": "Neamț routing data"
+      },
+      "file": "ro-nt-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-nt-routing.tar.gz",
+      "bytes": 7245494,
+      "sha256": "6507f634c5074fab311d6dc585db3c64220f25282b1c2a50e99c68b986edf585",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-OT",
+     "name": {
+      "tr": "Olt",
+      "en": "Olt"
+     },
+     "file": "ro-ot-map.pmtiles",
+     "bytes": 19850850,
+     "sha256": "db9235b36ec3b3242ccb1fb10c2fbab86d71ae678701989dffd3b6c42d5e11e1",
+     "bbox": [
+      23.8819,
+      43.6823,
+      24.8865,
+      44.9015
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ot-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-OT-routing",
+      "name": {
+       "tr": "Olt rota verisi",
+       "en": "Olt routing data"
+      },
+      "file": "ro-ot-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ot-routing.tar.gz",
+      "bytes": 7851545,
+      "sha256": "df50fe4bd682a643f22a1af8ff63b1548b90461f9cda0b5773ef2ed10b5f2608",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-PH",
+     "name": {
+      "tr": "Prahova",
+      "en": "Prahova"
+     },
+     "file": "ro-ph-map.pmtiles",
+     "bytes": 22482292,
+     "sha256": "5f2f8e913ac89bc44ee53bc7becccbd1a64ce2c2164750b27c775104923ed044",
+     "bbox": [
+      25.4514,
+      44.734,
+      26.61,
+      45.5221
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ph-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-PH-routing",
+      "name": {
+       "tr": "Prahova rota verisi",
+       "en": "Prahova routing data"
+      },
+      "file": "ro-ph-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ph-routing.tar.gz",
+      "bytes": 13271715,
+      "sha256": "01ff3c0a6c5287b75c847f2ca39be83bb46b4bd85ac0e18aba174beeaec72f70",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-SM",
+     "name": {
+      "tr": "Satu Mare",
+      "en": "Satu Mare"
+     },
+     "file": "ro-sm-map.pmtiles",
+     "bytes": 16327583,
+     "sha256": "13570b830fd789f310a5bfbc89bf9cbc942c072e74658510d70c72a6c901fb78",
+     "bbox": [
+      22.1808,
+      47.3331,
+      23.6387,
+      48.1201
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sm-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-SM-routing",
+      "name": {
+       "tr": "Satu Mare rota verisi",
+       "en": "Satu Mare routing data"
+      },
+      "file": "ro-sm-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sm-routing.tar.gz",
+      "bytes": 5393614,
+      "sha256": "91bd27a7f6583c88fe22a6b0e9cf041e1b935c2e028f9f526b3b16db9557046c",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-SB",
+     "name": {
+      "tr": "Sibiu",
+      "en": "Sibiu"
+     },
+     "file": "ro-sb-map.pmtiles",
+     "bytes": 23782639,
+     "sha256": "1d06fb64e953956bb9ad606707d8f086def92a5b3ca7ca1f8fb6263f8efb16a7",
+     "bbox": [
+      23.5888,
+      45.4934,
+      24.9651,
+      46.2841
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sb-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-SB-routing",
+      "name": {
+       "tr": "Sibiu rota verisi",
+       "en": "Sibiu routing data"
+      },
+      "file": "ro-sb-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sb-routing.tar.gz",
+      "bytes": 8243297,
+      "sha256": "36fd3e1a6957b95dfe1b07cd6e228ba2ad6c70d069a8e26f5d56e07fedd5f925",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-SV",
+     "name": {
+      "tr": "Suceava",
+      "en": "Suceava"
+     },
+     "file": "ro-sv-map.pmtiles",
+     "bytes": 29280949,
+     "sha256": "3c2466fa6da34abd05d2418f16518412b931770cdc73eef7da895fb1af8ace9e",
+     "bbox": [
+      24.9471,
+      47.0773,
+      26.7042,
+      47.988
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sv-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-SV-routing",
+      "name": {
+       "tr": "Suceava rota verisi",
+       "en": "Suceava routing data"
+      },
+      "file": "ro-sv-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sv-routing.tar.gz",
+      "bytes": 6113120,
+      "sha256": "dd73bfd4a1219f035d0b0a786d34307bdf6219d4ac8b83beb0986ff64be22e28",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-SJ",
+     "name": {
+      "tr": "Sălaj",
+      "en": "Sălaj"
+     },
+     "file": "ro-sj-map.pmtiles",
+     "bytes": 18223879,
+     "sha256": "a43d255ae4719ea0363a0167d38e6df655a35807876167abbcceefbcb2e91c69",
+     "bbox": [
+      22.4929,
+      46.8534,
+      23.8421,
+      47.4591
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sj-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-SJ-routing",
+      "name": {
+       "tr": "Sălaj rota verisi",
+       "en": "Sălaj routing data"
+      },
+      "file": "ro-sj-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sj-routing.tar.gz",
+      "bytes": 6910344,
+      "sha256": "68a843fb0d4008b8f172408d2c7ec1aafeb4d97f36cec5b6da8e5e7256f0d016",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-TR",
+     "name": {
+      "tr": "Teleorman",
+      "en": "Teleorman"
+     },
+     "file": "ro-tr-map.pmtiles",
+     "bytes": 13659494,
+     "sha256": "44ef8eede73e6c21f27383dd84eeddc8072ebf6c067ab03c3632f813e01d8d2f",
+     "bbox": [
+      24.5912,
+      43.619,
+      25.7137,
+      44.5181
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-tr-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-TR-routing",
+      "name": {
+       "tr": "Teleorman rota verisi",
+       "en": "Teleorman routing data"
+      },
+      "file": "ro-tr-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-tr-routing.tar.gz",
+      "bytes": 4450719,
+      "sha256": "5ccf305a7fdf9ea4a38efd48ea7dcff8bf46ba1cb839a8b219a2d19541feae25",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-TM",
+     "name": {
+      "tr": "Timiș",
+      "en": "Timiș"
+     },
+     "file": "ro-tm-map.pmtiles",
+     "bytes": 28564110,
+     "sha256": "155af76a114eaa183d5d37636a8844ec223df2d6fa6478241d0657c9dc6ad775",
+     "bbox": [
+      20.262,
+      45.1936,
+      22.5517,
+      46.1899
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-tm-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-TM-routing",
+      "name": {
+       "tr": "Timiș rota verisi",
+       "en": "Timiș routing data"
+      },
+      "file": "ro-tm-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-tm-routing.tar.gz",
+      "bytes": 10155645,
+      "sha256": "c0070c9beccd2276da0efbc21db873d951ed28e5abaabd2150633fbc1c9a3caf",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-TL",
+     "name": {
+      "tr": "Tulcea",
+      "en": "Tulcea"
+     },
+     "file": "ro-tl-map.pmtiles",
+     "bytes": 19972224,
+     "sha256": "5ee8be33633adf006d39cd11d956a0b71a145f7c177bfea3fc87e43b571c7994",
+     "bbox": [
+      27.9948,
+      44.6128,
+      29.7153,
+      45.4633
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-tl-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-TL-routing",
+      "name": {
+       "tr": "Tulcea rota verisi",
+       "en": "Tulcea routing data"
+      },
+      "file": "ro-tl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-tl-routing.tar.gz",
+      "bytes": 5005002,
+      "sha256": "0a50bdd7c0492b0c6dc54461ae907771e1b6155d3c833627b5a07a3c4f56b7e8",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-VS",
+     "name": {
+      "tr": "Vaslui",
+      "en": "Vaslui"
+     },
+     "file": "ro-vs-map.pmtiles",
+     "bytes": 16342562,
+     "sha256": "d3389bbed852800f38ae48a68cb78f93bac01cb83184c44c2baae5955646b510",
+     "bbox": [
+      27.1883,
+      46.0033,
+      28.2608,
+      46.9917
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-vs-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-VS-routing",
+      "name": {
+       "tr": "Vaslui rota verisi",
+       "en": "Vaslui routing data"
+      },
+      "file": "ro-vs-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-vs-routing.tar.gz",
+      "bytes": 3683180,
+      "sha256": "ae9ea79eff7069ae252f6575a50b2ca9becbe465aa230f65925ed55090f3f50d",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-VN",
+     "name": {
+      "tr": "Vrancea",
+      "en": "Vrancea"
+     },
+     "file": "ro-vn-map.pmtiles",
+     "bytes": 15499509,
+     "sha256": "b4d2b50ea1b3042f4f977d6f62118f15653dbb41785254c92b71e91269b9ecf4",
+     "bbox": [
+      26.371,
+      45.3712,
+      27.5585,
+      46.206
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-vn-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-VN-routing",
+      "name": {
+       "tr": "Vrancea rota verisi",
+       "en": "Vrancea routing data"
+      },
+      "file": "ro-vn-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-vn-routing.tar.gz",
+      "bytes": 5568021,
+      "sha256": "ef5cf3d240afad6f368cddcbb2c57589b7db4e4bba1197a709916946d382322a",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "RO-VL",
+     "name": {
+      "tr": "Vâlcea",
+      "en": "Vâlcea"
+     },
+     "file": "ro-vl-map.pmtiles",
+     "bytes": 34514579,
+     "sha256": "eabb8537f2e6230ce6971333b39a8f58d8e7ecbab7e36f07842f54ffd5651438",
+     "bbox": [
+      23.5761,
+      44.4902,
+      24.5405,
+      45.5909
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-vl-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "RO-VL-routing",
+      "name": {
+       "tr": "Vâlcea rota verisi",
+       "en": "Vâlcea routing data"
+      },
+      "file": "ro-vl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-vl-routing.tar.gz",
+      "bytes": 8899549,
+      "sha256": "9c7aba4d14b7967d4526a0162e087d77c9717a1888185f8f808a3ee4a352c149",
+      "built": "2026-12-23"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "RO-routing-base",
+    "name": {
+     "tr": "Romanya ana yollar rota verisi",
+     "en": "Romania main roads routing data"
+    },
+    "file": "ro-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-routing-base.tar.gz",
+    "bytes": 33588216,
+    "sha256": "196b609ccddeafa21405dfd0fd13d7acb0402fb903b5b5df67b2440b8797b3d4",
+    "built": "2026-12-23"
+   },
+   "search": {
+    "id": "RO-search",
+    "name": {
+     "tr": "Romanya arama verisi",
+     "en": "Romania search data"
+    },
+    "file": "ro-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-search.sqlite.gz",
+    "bytes": 46623815,
+    "sha256": "f132fe1f4e561b4abfc65736af7ab5e5cb644faf4c0f2724f67c447a08f1493f",
+    "built": "2026-12-23"
+   }
   },
   {
    "id": "HR",
