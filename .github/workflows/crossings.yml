@@ -1,0 +1,68 @@
+# Ülke sınırı geçişleri (elle, bir kerelik; MotoNav docs/cross-border-plan.md): her ülkenin OSM verisinden ana yolların
+# sınırı kestiği noktalar; iki komşuda da olanlar iki kataloğun "crossings" alanına yazılır. Yeni ülke eklenince tüm
+# ülkelerle yeniden çalıştırılır.
+name: Sınır geçişleri
+on:
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: Ülke kodları, boşlukla
+        required: true
+        default: DE IT ES FR AT CH PT HR SI RO CZ PL NL BE
+permissions:
+  contents: write
+jobs:
+  countries:
+    runs-on: ubuntu-24.04
+    outputs:
+      list: ${{ steps.list.outputs.list }}
+    steps:
+      - id: list
+        env:
+          COUNTRIES: ${{ inputs.countries }}
+        run: echo "list=$(python3 -c 'import json,os; print(json.dumps(os.environ["COUNTRIES"].upper().split()))')" >> "$GITHUB_OUTPUT"
+  extract:
+    needs: countries
+    strategy:
+      fail-fast: false
+      matrix:
+        country: ${{ fromJSON(needs.countries.outputs.list) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      CC: ${{ matrix.country }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -yq osmium-tool && pip install --break-system-packages -q osmium shapely
+      - run: COUNTRY="$CC" STAGES=osm pipeline/monthly.sh "$RUNNER_TEMP/work"
+      - run: |
+          cd "$RUNNER_TEMP/work"
+          osmium tags-filter -o small.osm.pbf "$(echo "$CC" | tr '[:upper:]' '[:lower:]').osm.pbf" \
+            r/admin_level=2 w/highway=motorway,trunk,primary,secondary,tertiary
+          python3 "$GITHUB_WORKSPACE/pipeline/crossings.py" extract small.osm.pbf "$CC" "$CC.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: crossings-${{ matrix.country }}
+          path: ${{ runner.temp }}/work/${{ matrix.country }}.json
+          retention-days: 7
+  merge:
+    needs: extract
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: crossings-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/crossings
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3 4 5 6; do
+            python3 pipeline/crossings.py merge regions.json regions-next.json -- "$RUNNER_TEMP"/crossings/*.json
+            git add regions.json regions-next.json
+            git commit -q -m "Katalog: sınır geçişleri" || break
+            git push -q && break
+            [ "$try" = 6 ] && { echo "Katalog itilemedi" >&2; exit 1; }
+            sleep $((try * 10)); git fetch -q origin && git reset -q --hard origin/main
+          done
