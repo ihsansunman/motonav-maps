@@ -2445,7 +2445,663 @@
     "tr": "Hırvatistan",
     "en": "Croatia"
    },
-   "available": true
+   "available": true,
+   "parts": [
+    {
+     "id": "HR-07",
+     "name": {
+      "tr": "Bjelovar-Bilogora",
+      "en": "Bjelovar-Bilogora"
+     },
+     "file": "hr-07-map.pmtiles",
+     "bytes": 16425028,
+     "sha256": "6280128952c7808caebae99dd79af69f4488ec2c9d75b4c874111e73e767ae13",
+     "bbox": [
+      16.489,
+      45.4706,
+      17.499,
+      46.0905
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-07-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-07-routing",
+      "name": {
+       "tr": "Bjelovar-Bilogora rota verisi",
+       "en": "Bjelovar-Bilogora routing data"
+      },
+      "file": "hr-07-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-07-routing.tar.gz",
+      "bytes": 7147499,
+      "sha256": "4f3d36082ed08fcd41413abcb390b3e1aa9da18bc1a43c2d2ed602a725b29fe8",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-12",
+     "name": {
+      "tr": "Brod-Posavina",
+      "en": "Brod-Posavina"
+     },
+     "file": "hr-12-map.pmtiles",
+     "bytes": 15354116,
+     "sha256": "88805441897e66264568e7b019ab2684c7e33a02e1eaf1ce42b3565efb7ed395",
+     "bbox": [
+      17.0765,
+      45.0436,
+      18.5724,
+      45.3928
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-12-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-12-routing",
+      "name": {
+       "tr": "Brod-Posavina rota verisi",
+       "en": "Brod-Posavina routing data"
+      },
+      "file": "hr-12-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-12-routing.tar.gz",
+      "bytes": 3092749,
+      "sha256": "a4513ef80b7bdd02342cb7f4c55406069289611974685a3c81c31f9df4612f3d",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-21",
+     "name": {
+      "tr": "City of Zagreb",
+      "en": "City of Zagreb"
+     },
+     "file": "hr-21-map.pmtiles",
+     "bytes": 19890015,
+     "sha256": "2e754e19c9cd8e658d4fe3cdc6c0a6d08f097b3176d325cdc14c6bd90622c353",
+     "bbox": [
+      15.7736,
+      45.6142,
+      16.2269,
+      45.9691
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-21-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-21-routing",
+      "name": {
+       "tr": "City of Zagreb rota verisi",
+       "en": "City of Zagreb routing data"
+      },
+      "file": "hr-21-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-21-routing.tar.gz",
+      "bytes": 12074881,
+      "sha256": "1ef0ea50940a39f21b810474d12171d60246c8dd2652d93dd0a69ef85a0f12e2",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-19",
+     "name": {
+      "tr": "Dubrovnik-Neretva",
+      "en": "Dubrovnik-Neretva"
+     },
+     "file": "hr-19-map.pmtiles",
+     "bytes": 15795211,
+     "sha256": "56e37c9be7692b3c9869f1518d81306fedda01d93b01fea2f384b01ec1dd6495",
+     "bbox": [
+      16.4872,
+      42.3924,
+      18.5339,
+      43.1775
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-19-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-19-routing",
+      "name": {
+       "tr": "Dubrovnik-Neretva rota verisi",
+       "en": "Dubrovnik-Neretva routing data"
+      },
+      "file": "hr-19-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-19-routing.tar.gz",
+      "bytes": 3754932,
+      "sha256": "2226f507be9ce889a64e3dc4b8601c2dbcbf00fdd384221d6fc4872b41aa622a",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-18",
+     "name": {
+      "tr": "Istria",
+      "en": "Istria"
+     },
+     "file": "hr-18-map.pmtiles",
+     "bytes": 40023398,
+     "sha256": "db2086a601404230b73b413213385c1067201e2547b6be8fc185e67a7725dc4e",
+     "bbox": [
+      13.4897,
+      44.7661,
+      14.2285,
+      45.52
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-18-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-18-routing",
+      "name": {
+       "tr": "Istria rota verisi",
+       "en": "Istria routing data"
+      },
+      "file": "hr-18-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-18-routing.tar.gz",
+      "bytes": 8757668,
+      "sha256": "cfe43071ca8033474c7141e511488e89500cf83c3d6e76767cadcd9c01ebc12d",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-04",
+     "name": {
+      "tr": "Karlovac",
+      "en": "Karlovac"
+     },
+     "file": "hr-04-map.pmtiles",
+     "bytes": 30547426,
+     "sha256": "093e529c67e8c7b4cd1434b1f57f6b7d3c2b34c1c95e2a13132e516efce22deb",
+     "bbox": [
+      14.9635,
+      44.8867,
+      15.925,
+      45.7625
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-04-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-04-routing",
+      "name": {
+       "tr": "Karlovac rota verisi",
+       "en": "Karlovac routing data"
+      },
+      "file": "hr-04-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-04-routing.tar.gz",
+      "bytes": 14132333,
+      "sha256": "1e1b0eac3b228c6a1fdfea10f6d386aff91e176f4fb89b1ec5ae262ab9672ab8",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-06",
+     "name": {
+      "tr": "Koprivnica-Križevci",
+      "en": "Koprivnica-Križevci"
+     },
+     "file": "hr-06-map.pmtiles",
+     "bytes": 13780395,
+     "sha256": "193aef4c35a89ec11e477569d12a2a99be34a6f5bb38dd9aa6ad4f5140662605",
+     "bbox": [
+      16.3417,
+      45.8842,
+      17.3062,
+      46.3552
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-06-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-06-routing",
+      "name": {
+       "tr": "Koprivnica-Križevci rota verisi",
+       "en": "Koprivnica-Križevci routing data"
+      },
+      "file": "hr-06-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-06-routing.tar.gz",
+      "bytes": 5996128,
+      "sha256": "b6a71d338ef2e4e54918d8d06ac74f882645655bea2231eacf8bec027d969320",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-02",
+     "name": {
+      "tr": "Krapina-Zagorje",
+      "en": "Krapina-Zagorje"
+     },
+     "file": "hr-02-map.pmtiles",
+     "bytes": 16255272,
+     "sha256": "3c10d418f088ccb1941eb82d231cb702898c797d409d8b59a107d2486e1550e2",
+     "bbox": [
+      15.5961,
+      45.9038,
+      16.2528,
+      46.2782
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-02-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-02-routing",
+      "name": {
+       "tr": "Krapina-Zagorje rota verisi",
+       "en": "Krapina-Zagorje routing data"
+      },
+      "file": "hr-02-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-02-routing.tar.gz",
+      "bytes": 16244914,
+      "sha256": "16a5af9840fb50c14c01bc79476269e9191279eda3eae3bbfd8d99ab4e4a9a85",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-09",
+     "name": {
+      "tr": "Lika-Senj",
+      "en": "Lika-Senj"
+     },
+     "file": "hr-09-map.pmtiles",
+     "bytes": 24923307,
+     "sha256": "e7f304e345ec2eae632911d5a1989beec19baf6b9df5df6db5192efa63f6f592",
+     "bbox": [
+      14.7322,
+      44.2705,
+      16.1411,
+      45.1236
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-09-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-09-routing",
+      "name": {
+       "tr": "Lika-Senj rota verisi",
+       "en": "Lika-Senj routing data"
+      },
+      "file": "hr-09-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-09-routing.tar.gz",
+      "bytes": 7217652,
+      "sha256": "87be133e81efc3eb41508a0ea3b6b6e239c8cc3f844b64d5963bb0112ea79675",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-20",
+     "name": {
+      "tr": "Međimurje",
+      "en": "Međimurje"
+     },
+     "file": "hr-20-map.pmtiles",
+     "bytes": 9761406,
+     "sha256": "60ef80d37060f66d24c427e36d5287aa7e618be8b4c969b46b2b9158ceb909f4",
+     "bbox": [
+      16.2408,
+      46.2907,
+      16.8532,
+      46.555
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-20-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-20-routing",
+      "name": {
+       "tr": "Međimurje rota verisi",
+       "en": "Međimurje routing data"
+      },
+      "file": "hr-20-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-20-routing.tar.gz",
+      "bytes": 2337695,
+      "sha256": "22cf6910a7aecbd9045ea7c95f0707391c60bf5bbc4f863534eb988befe84529",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-14",
+     "name": {
+      "tr": "Osijek-Baranja",
+      "en": "Osijek-Baranja"
+     },
+     "file": "hr-14-map.pmtiles",
+     "bytes": 14990470,
+     "sha256": "1e0e68201adc59669e5377203e29c4270ad3d81fbf1d76b7630d4159d78d04ad",
+     "bbox": [
+      17.8845,
+      45.2099,
+      19.1023,
+      45.918
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-14-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-14-routing",
+      "name": {
+       "tr": "Osijek-Baranja rota verisi",
+       "en": "Osijek-Baranja routing data"
+      },
+      "file": "hr-14-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-14-routing.tar.gz",
+      "bytes": 5478057,
+      "sha256": "05002842bb732cfbfaba7fe13304a1e923f5acaa49b170c78007f5f90225d1a5",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-11",
+     "name": {
+      "tr": "Požega-Slavonia",
+      "en": "Požega-Slavonia"
+     },
+     "file": "hr-11-map.pmtiles",
+     "bytes": 10627400,
+     "sha256": "658920c4224640cebc100ec0bf716b1e12f90817039c82c105774b9fbe2116c1",
+     "bbox": [
+      16.9289,
+      45.1824,
+      18.1116,
+      45.5814
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-11-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-11-routing",
+      "name": {
+       "tr": "Požega-Slavonia rota verisi",
+       "en": "Požega-Slavonia routing data"
+      },
+      "file": "hr-11-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-11-routing.tar.gz",
+      "bytes": 3734283,
+      "sha256": "0eec9bb9cd75298a06f3aefdfa17af6fbf860ff6d4b82a5547813630025061bd",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-08",
+     "name": {
+      "tr": "Primorje-Gorski Kotar",
+      "en": "Primorje-Gorski Kotar"
+     },
+     "file": "hr-08-map.pmtiles",
+     "bytes": 30047310,
+     "sha256": "4dd273a4a8fe0b2289a654bfc65fbdbfd46803dd20ada161e98d97ab3afebfe9",
+     "bbox": [
+      14.1072,
+      44.4408,
+      15.2274,
+      45.6729
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-08-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-08-routing",
+      "name": {
+       "tr": "Primorje-Gorski Kotar rota verisi",
+       "en": "Primorje-Gorski Kotar routing data"
+      },
+      "file": "hr-08-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-08-routing.tar.gz",
+      "bytes": 12153330,
+      "sha256": "940c7485d6e99b92f35583d7c6dd1de5b052ab4e890d82365a9fa5206500570c",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-03",
+     "name": {
+      "tr": "Sisak-Moslavina",
+      "en": "Sisak-Moslavina"
+     },
+     "file": "hr-03-map.pmtiles",
+     "bytes": 35193066,
+     "sha256": "eb037a6caa09697bb133a24b0b4bcaa711337e7321646d8793b32d0e39d5c271",
+     "bbox": [
+      15.7676,
+      44.9957,
+      17.1929,
+      45.6704
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-03-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-03-routing",
+      "name": {
+       "tr": "Sisak-Moslavina rota verisi",
+       "en": "Sisak-Moslavina routing data"
+      },
+      "file": "hr-03-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-03-routing.tar.gz",
+      "bytes": 5382381,
+      "sha256": "925b6cf3b1091a7d2a26b90498245c47108a0c7251c446c38b7ead7d883ee57a",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-17",
+     "name": {
+      "tr": "Split-Dalmatia",
+      "en": "Split-Dalmatia"
+     },
+     "file": "hr-17-map.pmtiles",
+     "bytes": 34179369,
+     "sha256": "7db9756d906394f0be6d976e7a7525f4e43e38519de33699df48f662ddcdfc35",
+     "bbox": [
+      15.7252,
+      42.9534,
+      17.4491,
+      43.9741
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-17-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-17-routing",
+      "name": {
+       "tr": "Split-Dalmatia rota verisi",
+       "en": "Split-Dalmatia routing data"
+      },
+      "file": "hr-17-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-17-routing.tar.gz",
+      "bytes": 11875464,
+      "sha256": "bee0e0f663e0712984d578b021be4f616b91c7ef54219f7b207d1824a1ffd154",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-05",
+     "name": {
+      "tr": "Varaždin",
+      "en": "Varaždin"
+     },
+     "file": "hr-05-map.pmtiles",
+     "bytes": 13004261,
+     "sha256": "fc8b85b066ffcd7daf298fcd9c7c51f0b5ba38f5e114480a6535a39fe0456955",
+     "bbox": [
+      15.8719,
+      46.0097,
+      16.7619,
+      46.4051
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-05-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-05-routing",
+      "name": {
+       "tr": "Varaždin rota verisi",
+       "en": "Varaždin routing data"
+      },
+      "file": "hr-05-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-05-routing.tar.gz",
+      "bytes": 6139774,
+      "sha256": "6a6bb8822e2eca4464923b66783fde177407204502cc347f9dd37d812193614c",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-10",
+     "name": {
+      "tr": "Virovitica-Podravina",
+      "en": "Virovitica-Podravina"
+     },
+     "file": "hr-10-map.pmtiles",
+     "bytes": 7982050,
+     "sha256": "c735b3db11bed88cca856e7c59a3ae66b8fc96ee3af314575b6e57884d192f9c",
+     "bbox": [
+      17.1139,
+      45.4726,
+      18.0733,
+      45.9961
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-10-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-10-routing",
+      "name": {
+       "tr": "Virovitica-Podravina rota verisi",
+       "en": "Virovitica-Podravina routing data"
+      },
+      "file": "hr-10-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-10-routing.tar.gz",
+      "bytes": 2987775,
+      "sha256": "0aff5f3cc5197204ab5c6be054a739f500ced20c97ddedc8423ee8cbc8d1ffc6",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-16",
+     "name": {
+      "tr": "Vukovar-Syrmia",
+      "en": "Vukovar-Syrmia"
+     },
+     "file": "hr-16-map.pmtiles",
+     "bytes": 13669330,
+     "sha256": "b32f19d8dea14b42d5c1a6e1764d35befc2f6f3fbe1f0c76d472d21bde0ea8b8",
+     "bbox": [
+      18.4955,
+      44.8498,
+      19.4471,
+      45.4892
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-16-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-16-routing",
+      "name": {
+       "tr": "Vukovar-Syrmia rota verisi",
+       "en": "Vukovar-Syrmia routing data"
+      },
+      "file": "hr-16-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-16-routing.tar.gz",
+      "bytes": 2253926,
+      "sha256": "935e81ae7f4b4c4c9b280a528ac39da51e6d362a89142e1d01ea5a8cd85a45fd",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-13",
+     "name": {
+      "tr": "Zadar County",
+      "en": "Zadar County"
+     },
+     "file": "hr-13-map.pmtiles",
+     "bytes": 24291083,
+     "sha256": "1766f663694ea29b360b7827efda054e7f67738b550ab86c903013113a4de110",
+     "bbox": [
+      14.5824,
+      43.8457,
+      16.2192,
+      44.5384
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-13-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-13-routing",
+      "name": {
+       "tr": "Zadar County rota verisi",
+       "en": "Zadar County routing data"
+      },
+      "file": "hr-13-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-13-routing.tar.gz",
+      "bytes": 8142559,
+      "sha256": "4b730c4b0c8f96274f849885d3bdb71fb5cbdbfcde5230ecdfd2ded347bb2040",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-01",
+     "name": {
+      "tr": "Zagreb County",
+      "en": "Zagreb County"
+     },
+     "file": "hr-01-map.pmtiles",
+     "bytes": 41297116,
+     "sha256": "d9efdbfcb14061f7faabcfa06ab91776dd0575b4bda78caf8e85819278bdc377",
+     "bbox": [
+      15.3228,
+      45.4654,
+      16.7109,
+      46.0695
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-01-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-01-routing",
+      "name": {
+       "tr": "Zagreb County rota verisi",
+       "en": "Zagreb County routing data"
+      },
+      "file": "hr-01-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-01-routing.tar.gz",
+      "bytes": 21552764,
+      "sha256": "02c13efaf0198f2c13741c7f70d22762786e009da500ac600eef234ee8444ab2",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "HR-15",
+     "name": {
+      "tr": "Šibenik-Knin",
+      "en": "Šibenik-Knin"
+     },
+     "file": "hr-15-map.pmtiles",
+     "bytes": 18252178,
+     "sha256": "82dc15f92da1384e79532e9b5c29fcbf70171d22029673bbda159782803c672a",
+     "bbox": [
+      15.221,
+      43.4868,
+      16.5447,
+      44.2198
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-15-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "HR-15-routing",
+      "name": {
+       "tr": "Šibenik-Knin rota verisi",
+       "en": "Šibenik-Knin routing data"
+      },
+      "file": "hr-15-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-15-routing.tar.gz",
+      "bytes": 11407897,
+      "sha256": "b277095c0246879abf2113d81f554051d7c33f84a94d9ed8cd140ca5bbe3cf79",
+      "built": "2026-12-23"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "HR-routing-base",
+    "name": {
+     "tr": "Hırvatistan ana yollar rota verisi",
+     "en": "Croatia main roads routing data"
+    },
+    "file": "hr-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-routing-base.tar.gz",
+    "bytes": 15446913,
+    "sha256": "9dc9fff91b00841668b2bceae57f29b96483c5e1cb38848864c6d34e3667e012",
+    "built": "2026-12-23"
+   },
+   "search": {
+    "id": "HR-search",
+    "name": {
+     "tr": "Hırvatistan arama verisi",
+     "en": "Croatia search data"
+    },
+    "file": "hr-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-search.sqlite.gz",
+    "bytes": 19730136,
+    "sha256": "7ab9e7a3ccb5061ca27afec45ff307cc2735de0340d99741d4ef37926137ba33",
+    "built": "2026-12-23"
+   }
   },
   {
    "id": "PT",
