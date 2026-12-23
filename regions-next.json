@@ -33,7 +33,303 @@
     "tr": "Avusturya",
     "en": "Austria"
    },
-   "available": true
+   "available": true,
+   "parts": [
+    {
+     "id": "AT-1",
+     "name": {
+      "tr": "Burgenland",
+      "en": "Burgenland"
+     },
+     "file": "at-1-map.pmtiles",
+     "bytes": 51180228,
+     "sha256": "6ad6804a8cae16f7af07a83d9a55cc3e4f20d21980378247f7b306a1fdd0992b",
+     "bbox": [
+      15.9973,
+      46.831,
+      17.1621,
+      48.1191
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-1-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "AT-1-routing",
+      "name": {
+       "tr": "Burgenland rota verisi",
+       "en": "Burgenland routing data"
+      },
+      "file": "at-1-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-1-routing.tar.gz",
+      "bytes": 57097140,
+      "sha256": "4444ba95f31159cbb6732d7f0396eb098f1de0b48a1c3180ad3d9f09348a5bc1",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "AT-2",
+     "name": {
+      "tr": "Kärnten",
+      "en": "Kärnten"
+     },
+     "file": "at-2-map.pmtiles",
+     "bytes": 100016476,
+     "sha256": "95958af9986353568710e1cb24f675e77fc5f313328c1a94d8a9620a222d1007",
+     "bbox": [
+      12.6575,
+      46.3727,
+      15.0661,
+      47.1318
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-2-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "AT-2-routing",
+      "name": {
+       "tr": "Kärnten rota verisi",
+       "en": "Kärnten routing data"
+      },
+      "file": "at-2-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-2-routing.tar.gz",
+      "bytes": 37789475,
+      "sha256": "65306703b37b80459ddfb9568cab118bb0697925561956bed8102a6ca73c41f9",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "AT-3",
+     "name": {
+      "tr": "Niederösterreich",
+      "en": "Niederösterreich"
+     },
+     "file": "at-3-map.pmtiles",
+     "bytes": 273434838,
+     "sha256": "a2348742d8edac5a722a35d3a2033307fbb340192440d60d6f63b1ba1c4cd36a",
+     "bbox": [
+      14.4536,
+      47.4228,
+      17.07,
+      49.0212
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-3-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "AT-3-routing",
+      "name": {
+       "tr": "Niederösterreich rota verisi",
+       "en": "Niederösterreich routing data"
+      },
+      "file": "at-3-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-3-routing.tar.gz",
+      "bytes": 129952288,
+      "sha256": "2bfe103c768868726bb5323dc351382b0b9c070540e3cc223dfa0019ec06df59",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "AT-4",
+     "name": {
+      "tr": "Oberösterreich",
+      "en": "Oberösterreich"
+     },
+     "file": "at-4-map.pmtiles",
+     "bytes": 181153784,
+     "sha256": "ae66c338a37f22ce82c1e4a111f1bd651a9c87bbf82996f708be5bce813a8edb",
+     "bbox": [
+      12.7499,
+      47.4617,
+      14.9932,
+      48.7732
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-4-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "AT-4-routing",
+      "name": {
+       "tr": "Oberösterreich rota verisi",
+       "en": "Oberösterreich routing data"
+      },
+      "file": "at-4-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-4-routing.tar.gz",
+      "bytes": 92129741,
+      "sha256": "7ec51ab98613320f1b9ec275fe65795ac11ea1dd21b92e36851b9b65b733897b",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "AT-5",
+     "name": {
+      "tr": "Salzburg",
+      "en": "Salzburg"
+     },
+     "file": "at-5-map.pmtiles",
+     "bytes": 85005751,
+     "sha256": "49de948fb44578dd4478170fb751de748734f7111f97eedbf6f3e64eb79fef79",
+     "bbox": [
+      12.0767,
+      46.9443,
+      13.9969,
+      48.0421
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-5-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "AT-5-routing",
+      "name": {
+       "tr": "Salzburg rota verisi",
+       "en": "Salzburg routing data"
+      },
+      "file": "at-5-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-5-routing.tar.gz",
+      "bytes": 56666618,
+      "sha256": "f2bb2da3e0f261e0975f7a1b28898d35b356c083de953ac846b684c025867a33",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "AT-6",
+     "name": {
+      "tr": "Steiermark",
+      "en": "Steiermark"
+     },
+     "file": "at-6-map.pmtiles",
+     "bytes": 213042156,
+     "sha256": "d97c1a57f2e95b60038029c07fb98c7d993eab1abb92509f9a43a80e165adcce",
+     "bbox": [
+      13.5641,
+      46.6124,
+      16.1729,
+      47.8284
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-6-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "AT-6-routing",
+      "name": {
+       "tr": "Steiermark rota verisi",
+       "en": "Steiermark routing data"
+      },
+      "file": "at-6-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-6-routing.tar.gz",
+      "bytes": 104423783,
+      "sha256": "b5f6e24a1a3fde8d2b6c5c4b48c83fbd3e13ff6abed61ce4e8dc61513adb8236",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "AT-7",
+     "name": {
+      "tr": "Tirol",
+      "en": "Tirol"
+     },
+     "file": "at-7-map.pmtiles",
+     "bytes": 130379298,
+     "sha256": "120ded399491f8ceb6a63920a26aa6505eeba45efeee30b49db4b955e50a8465",
+     "bbox": [
+      10.0981,
+      46.6519,
+      12.9666,
+      47.7436
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-7-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "AT-7-routing",
+      "name": {
+       "tr": "Tirol rota verisi",
+       "en": "Tirol routing data"
+      },
+      "file": "at-7-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-7-routing.tar.gz",
+      "bytes": 39724018,
+      "sha256": "ffc9502182f43bdaa975aa7a102ba1e99f04f03e449a2c7e264373527a9a45a2",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "AT-8",
+     "name": {
+      "tr": "Vorarlberg",
+      "en": "Vorarlberg"
+     },
+     "file": "at-8-map.pmtiles",
+     "bytes": 48985672,
+     "sha256": "094ab2775edfc6c4b608a39641bfe55c5deac84840d1dad6c346a998a6414236",
+     "bbox": [
+      9.531,
+      46.8414,
+      10.2375,
+      47.5966
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-8-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "AT-8-routing",
+      "name": {
+       "tr": "Vorarlberg rota verisi",
+       "en": "Vorarlberg routing data"
+      },
+      "file": "at-8-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-8-routing.tar.gz",
+      "bytes": 15829794,
+      "sha256": "a23ab6ad263f1c8be58ee8d1f32af662fc3ccbde82b5af9b4bb5dc68584c1430",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "AT-9",
+     "name": {
+      "tr": "Wien",
+      "en": "Wien"
+     },
+     "file": "at-9-map.pmtiles",
+     "bytes": 30881459,
+     "sha256": "20c79bd212dfdb5bef2479ed2042c07cc68a3ddee8ecc141d2a829cc0f97d41a",
+     "bbox": [
+      16.183,
+      48.1184,
+      16.5787,
+      48.3231
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-9-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "AT-9-routing",
+      "name": {
+       "tr": "Wien rota verisi",
+       "en": "Wien routing data"
+      },
+      "file": "at-9-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-9-routing.tar.gz",
+      "bytes": 29693515,
+      "sha256": "fa93e8cb04d64799bb40a1b161800272ab1914fb2540a9a6abf92b2933eb9aea",
+      "built": "2026-12-23"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "AT-routing-base",
+    "name": {
+     "tr": "Avusturya ana yollar rota verisi",
+     "en": "Austria main roads routing data"
+    },
+    "file": "at-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-routing-base.tar.gz",
+    "bytes": 35460740,
+    "sha256": "9ee4cb8ab3eb6b31c6b0300eb86811d22cbb811614e957045f904b03afe0265b",
+    "built": "2026-12-23"
+   },
+   "search": {
+    "id": "AT-search",
+    "name": {
+     "tr": "Avusturya arama verisi",
+     "en": "Austria search data"
+    },
+    "file": "at-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/at-2026-12-23/at-search.sqlite.gz",
+    "bytes": 99141154,
+    "sha256": "293a3aafceed4dc79344db541ac6dcf43897ee76177a856ccfadb5412f7753b3",
+    "built": "2026-12-23"
+   }
   },
   {
    "id": "CH",
