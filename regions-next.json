@@ -1178,8 +1178,8 @@
       },
       "file": "ro-ab-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ab-routing.tar.gz",
-      "bytes": 14335658,
-      "sha256": "5f66885f7a926fe308033e0e342d92e792677774f1dc3864fb535f30724a7191",
+      "bytes": 14335670,
+      "sha256": "e87489ef4b2b6ecba2c26ff6b90496f8366ac23a4da211fe91302c444e31ab89",
       "built": "2026-12-23"
      }
     },
@@ -1208,8 +1208,8 @@
       },
       "file": "ro-ar-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ar-routing.tar.gz",
-      "bytes": 7857559,
-      "sha256": "3f21d7aa623c5eca277fe0c4f2361960cc68ee740cc9d46a8cc5fe3eccfde82b",
+      "bytes": 7857576,
+      "sha256": "93696c149a8c58b02d996899af8dfee0f41a3147e01675a13d4ffd4b2d48768b",
       "built": "2026-12-23"
      }
     },
@@ -1238,8 +1238,8 @@
       },
       "file": "ro-ag-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ag-routing.tar.gz",
-      "bytes": 9644407,
-      "sha256": "b6b22cabdbfb5ecf0554ac35441d23bb0bc16c6e46804ad627ded52fea83ba81",
+      "bytes": 9644418,
+      "sha256": "c4a05a11d29be699dfbbee7d237ac9238298358cea7910914efbd3b6906a0222",
       "built": "2026-12-23"
      }
     },
@@ -1268,8 +1268,8 @@
       },
       "file": "ro-bc-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bc-routing.tar.gz",
-      "bytes": 9313091,
-      "sha256": "39ddbb6b12e9c0705d6cc1cb8982372a6cf47cd8b475c419bf9257cc0b79fd7c",
+      "bytes": 9313095,
+      "sha256": "cc96cf87934753f8108c0b6b605d0bf48996d0c2dde1040744f61c8e7790e1f5",
       "built": "2026-12-23"
      }
     },
@@ -1298,8 +1298,8 @@
       },
       "file": "ro-bh-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bh-routing.tar.gz",
-      "bytes": 9192779,
-      "sha256": "6073396bc815a756ce754c1b9355172dbf712453428d09bdb49d32b3e0a53be6",
+      "bytes": 9192795,
+      "sha256": "0657fbcc452d53d0e8a9934753265e3b78650dade92085dfefa651f30120f9b8",
       "built": "2026-12-23"
      }
     },
@@ -1328,8 +1328,8 @@
       },
       "file": "ro-bn-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bn-routing.tar.gz",
-      "bytes": 8488149,
-      "sha256": "8094171f6d62201c60dc61f847c9c5e8229ee37a0fd04ea34e0da3827ecc86a8",
+      "bytes": 8488155,
+      "sha256": "f59b5aa503978aa363e758e56ba5bc11e299d456ddd0b36312fb3084c7b4dd41",
       "built": "2026-12-23"
      }
     },
@@ -1358,8 +1358,8 @@
       },
       "file": "ro-bt-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bt-routing.tar.gz",
-      "bytes": 4323955,
-      "sha256": "01741ebc8c85db9951ce9d4999d50147c424037b217559a78939b6273e585687",
+      "bytes": 4323959,
+      "sha256": "bf507d8c895d375a5c4fa4e8e496987a9ecbcf2b805d4f014a625ea67030f5cb",
       "built": "2026-12-23"
      }
     },
@@ -1388,8 +1388,8 @@
       },
       "file": "ro-bv-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bv-routing.tar.gz",
-      "bytes": 9077229,
-      "sha256": "847df3c63cb05f633c9e628dd69cedd2e0e2db1532b8d02ad071749afc261b03",
+      "bytes": 9077242,
+      "sha256": "d0394d4ce4342cb44273f01d45eac95fd305f2b04862e0310f5021802f850eb7",
       "built": "2026-12-23"
      }
     },
@@ -1418,8 +1418,8 @@
       },
       "file": "ro-br-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-br-routing.tar.gz",
-      "bytes": 4353797,
-      "sha256": "1d9fc8fd7da39ee5b27d8ecc1d604773000f14fdf311748852534381593c7d51",
+      "bytes": 4353802,
+      "sha256": "c94b60240f2a026091c3c6c717b393f6c89667138068586199897820b67e9b1b",
       "built": "2026-12-23"
      }
     },
@@ -1448,8 +1448,8 @@
       },
       "file": "ro-b-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-b-routing.tar.gz",
-      "bytes": 9386966,
-      "sha256": "a9de3e7dd6c7a6f0c19270504fb347e964adf261191e0d217f526f31c9199f08",
+      "bytes": 9386975,
+      "sha256": "ff8b6ece2557b9df37539331f25053d0322c1df05b6499aa95dbfbb86eb4756d",
       "built": "2026-12-23"
      }
     },
@@ -1478,8 +1478,8 @@
       },
       "file": "ro-bz-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-bz-routing.tar.gz",
-      "bytes": 10226722,
-      "sha256": "97645ad5249ad78f3adc75af68a7437d246220b14f98e7c204e8a58629494821",
+      "bytes": 10226731,
+      "sha256": "5dfa975e205b9254301ee20be2dc3d3dfd47212ebd9d25a264a31cb172020ebb",
       "built": "2026-12-23"
      }
     },
@@ -1508,8 +1508,8 @@
       },
       "file": "ro-cs-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cs-routing.tar.gz",
-      "bytes": 5175225,
-      "sha256": "825f91e145e4fc412412c7df9f295cc53e957134af6268a9b8208c8769186a40",
+      "bytes": 5175233,
+      "sha256": "5cad7edf3cee14d3028f20e8fe41045fe09ff613ad64619159bbe8d72cee42bc",
       "built": "2026-12-23"
      }
     },
@@ -1538,8 +1538,8 @@
       },
       "file": "ro-cj-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cj-routing.tar.gz",
-      "bytes": 11275812,
-      "sha256": "df0bc299c7ccd5e376f79377274eed527de517e3f0771f158460bc5ed53e8748",
+      "bytes": 11275827,
+      "sha256": "8520a1c296e8bbd1c5551a172d8fbf81cffeb7277ecb011fefc906a6d9357953",
       "built": "2026-12-23"
      }
     },
@@ -1568,8 +1568,8 @@
       },
       "file": "ro-ct-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ct-routing.tar.gz",
-      "bytes": 7130803,
-      "sha256": "34b9be61d1cc62d08429d491c0278f24f93acb0aea4cc4976b06088b203979fb",
+      "bytes": 7130827,
+      "sha256": "3a7cc9f66d00022d5965ed587bc5009409ff9f075c571342eb9fdeb635a9f665",
       "built": "2026-12-23"
      }
     },
@@ -1598,8 +1598,8 @@
       },
       "file": "ro-cv-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cv-routing.tar.gz",
-      "bytes": 7794252,
-      "sha256": "6944ae5e6fb32757aff3a6100cb368351974640ea25b9f7d9723e9bd912117d9",
+      "bytes": 7794254,
+      "sha256": "cce4edde9b974429e4380abec1a2b48686a400667f599718261e2fd18ab5400e",
       "built": "2026-12-23"
      }
     },
@@ -1628,8 +1628,8 @@
       },
       "file": "ro-cl-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-cl-routing.tar.gz",
-      "bytes": 4226780,
-      "sha256": "c3ab7ed4249e00a24ff62b226f99ca3e7bd8e7e25b478b66812914ac4c159414",
+      "bytes": 4226781,
+      "sha256": "bd9e9060121af0c4255644b5df5faa6ec582e09ac28db59e43936ed2f3519710",
       "built": "2026-12-23"
      }
     },
@@ -1658,8 +1658,8 @@
       },
       "file": "ro-dj-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-dj-routing.tar.gz",
-      "bytes": 7061912,
-      "sha256": "a41d92795cae4d982ed649d9f6b627f67218540523e813eee07246ba56fbdc37",
+      "bytes": 7061918,
+      "sha256": "b7c8c24cdf575eeb674fbc4579ca138301c5299470952473effa49e1300bfe3d",
       "built": "2026-12-23"
      }
     },
@@ -1688,8 +1688,8 @@
       },
       "file": "ro-db-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-db-routing.tar.gz",
-      "bytes": 7318217,
-      "sha256": "a17c04a31f56fac4e8e381c3b385c5f15b28bf9803dfa38258afd263649be46f",
+      "bytes": 7318226,
+      "sha256": "13eedeae7d09888de5a182414f007b5a3c9b30bfb7728513302437b1379d839e",
       "built": "2026-12-23"
      }
     },
@@ -1718,8 +1718,8 @@
       },
       "file": "ro-gl-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-gl-routing.tar.gz",
-      "bytes": 5795160,
-      "sha256": "c0f0c6278e999790fd734e06c9e6fd940e2d56c3c0fc0bd4ef16ab6a62d6c1b0",
+      "bytes": 5795164,
+      "sha256": "509702962109aba8ddb596c9bcb167fa5f174b13329f630a24f7970d08825b78",
       "built": "2026-12-23"
      }
     },
@@ -1748,8 +1748,8 @@
       },
       "file": "ro-gr-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-gr-routing.tar.gz",
-      "bytes": 13176962,
-      "sha256": "b3cebc7b3cdbb5f20eb455f95a0d8f8faab935a0da45ec149d2e5dc5f6e62ce4",
+      "bytes": 13176971,
+      "sha256": "ea4395a6ceaac27830b22c533593312c78fb97cff0b6e23be7d454d3fae3a24c",
       "built": "2026-12-23"
      }
     },
@@ -1778,8 +1778,8 @@
       },
       "file": "ro-gj-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-gj-routing.tar.gz",
-      "bytes": 4971952,
-      "sha256": "52e0e4dd9f7593a273fc3366492d50a2201d7c64d5de85199176a5efd5cf219d",
+      "bytes": 4971954,
+      "sha256": "7170d8a2c1e01b876ebd65bd659eaa407ace5f58e9ff8ed5a8a7c52cdf5dfc62",
       "built": "2026-12-23"
      }
     },
@@ -1808,8 +1808,8 @@
       },
       "file": "ro-hr-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-hr-routing.tar.gz",
-      "bytes": 8875112,
-      "sha256": "03600928afa1ceaefd52a5ad9ea4f879f8fe9dd44734e8da8d2cdd1758d3db70",
+      "bytes": 8875123,
+      "sha256": "f6ee3f967e53895b45a32ce1353b49ff68a4a2b235a3e3e1087e001267a34c8f",
       "built": "2026-12-23"
      }
     },
@@ -1838,8 +1838,8 @@
       },
       "file": "ro-hd-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-hd-routing.tar.gz",
-      "bytes": 7419740,
-      "sha256": "daea7452652cd531c933a50c968c64757a428512fb367ec07a036eb7ec110d45",
+      "bytes": 7419745,
+      "sha256": "cec04448f8781877601cb2ddffb51230e6a997edbf5b9a0e9876e5163395fd91",
       "built": "2026-12-23"
      }
     },
@@ -1868,8 +1868,8 @@
       },
       "file": "ro-il-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-il-routing.tar.gz",
-      "bytes": 4065823,
-      "sha256": "e2983ec19088ba2786446db4733ffe9bea2cc9003864ca367bc81e0569421458",
+      "bytes": 4065827,
+      "sha256": "4dd54e538c8f5a635643f99cf489087415af6fbbae8f9022d55520cfc3fcfe47",
       "built": "2026-12-23"
      }
     },
@@ -1898,8 +1898,8 @@
       },
       "file": "ro-is-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-is-routing.tar.gz",
-      "bytes": 8420624,
-      "sha256": "0547b7e4bc92d58aa1095f4d413400029b81151aa6f2aa3e0023db2cdb6adb26",
+      "bytes": 8420633,
+      "sha256": "b9b4a12d752eb5f66803987ea5de7fd10046708dd2da90cefd3f15e84d38c788",
       "built": "2026-12-23"
      }
     },
@@ -1929,7 +1929,7 @@
       "file": "ro-if-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-if-routing.tar.gz",
       "bytes": 12466833,
-      "sha256": "963cbf9857cd52783c213fc52f1cfbb7e9f4fc7a21f884e8fd23dc4c4e7aa3d3",
+      "sha256": "3e41b4bd426c565bca4eb695005f0d64a0e22f40e3a2ab32755ea55b5f7b0571",
       "built": "2026-12-23"
      }
     },
@@ -1958,8 +1958,8 @@
       },
       "file": "ro-mm-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-mm-routing.tar.gz",
-      "bytes": 8247395,
-      "sha256": "346ad0c3973aded791484d92f20d388e170e6f61d217e168866fac05ba054a8d",
+      "bytes": 8247400,
+      "sha256": "724bb34f3469ce36695d6eef6be95ae02975e4efea0ea44e446c3dbef8b330af",
       "built": "2026-12-23"
      }
     },
@@ -1988,8 +1988,8 @@
       },
       "file": "ro-mh-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-mh-routing.tar.gz",
-      "bytes": 4606712,
-      "sha256": "74691a001586c6ada6c474144bf5091bd61c513aaea8cd81632c14ee39b6373f",
+      "bytes": 4606716,
+      "sha256": "1273bdcffa08e1e97060133a8e7dd6f4f7880797307df9948f42cb210afedbe7",
       "built": "2026-12-23"
      }
     },
@@ -2018,8 +2018,8 @@
       },
       "file": "ro-ms-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ms-routing.tar.gz",
-      "bytes": 9885473,
-      "sha256": "bc7c854c373f0c8790ef4be11505ecee56e8c1ea0dfcd6b011fb558064386948",
+      "bytes": 9885481,
+      "sha256": "f93991e6d23b520c532d1e67fc9297a365fd56ae4637bf188b4544ba523acafe",
       "built": "2026-12-23"
      }
     },
@@ -2048,8 +2048,8 @@
       },
       "file": "ro-nt-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-nt-routing.tar.gz",
-      "bytes": 7245494,
-      "sha256": "6507f634c5074fab311d6dc585db3c64220f25282b1c2a50e99c68b986edf585",
+      "bytes": 7245499,
+      "sha256": "eeb0c3e3968f5b9d6cd89b49a83be9a3edbecc097329bc305e1ab4bbccccd336",
       "built": "2026-12-23"
      }
     },
@@ -2078,8 +2078,8 @@
       },
       "file": "ro-ot-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ot-routing.tar.gz",
-      "bytes": 7851545,
-      "sha256": "df50fe4bd682a643f22a1af8ff63b1548b90461f9cda0b5773ef2ed10b5f2608",
+      "bytes": 7851552,
+      "sha256": "74711ff7f29f2f5117f5c2244af71fc846f44bcb0434b41371f910cef55895ab",
       "built": "2026-12-23"
      }
     },
@@ -2108,8 +2108,8 @@
       },
       "file": "ro-ph-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-ph-routing.tar.gz",
-      "bytes": 13271715,
-      "sha256": "01ff3c0a6c5287b75c847f2ca39be83bb46b4bd85ac0e18aba174beeaec72f70",
+      "bytes": 13271722,
+      "sha256": "33d11d595cd5806ac911655dda86f514f67a10408e51f8136ae1d8e84f966054",
       "built": "2026-12-23"
      }
     },
@@ -2138,8 +2138,8 @@
       },
       "file": "ro-sm-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sm-routing.tar.gz",
-      "bytes": 5393614,
-      "sha256": "91bd27a7f6583c88fe22a6b0e9cf041e1b935c2e028f9f526b3b16db9557046c",
+      "bytes": 5393617,
+      "sha256": "2c69ded1fb2162f2c9e3e841667064c86bd9577ae7a1ac37c4805adf6df49cc8",
       "built": "2026-12-23"
      }
     },
@@ -2168,8 +2168,8 @@
       },
       "file": "ro-sb-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sb-routing.tar.gz",
-      "bytes": 8243297,
-      "sha256": "36fd3e1a6957b95dfe1b07cd6e228ba2ad6c70d069a8e26f5d56e07fedd5f925",
+      "bytes": 8243305,
+      "sha256": "5a608ee6f0c71e98949882de09bffe2afe5f70983f7dc8c4772ece246c01293d",
       "built": "2026-12-23"
      }
     },
@@ -2198,8 +2198,8 @@
       },
       "file": "ro-sv-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sv-routing.tar.gz",
-      "bytes": 6113120,
-      "sha256": "dd73bfd4a1219f035d0b0a786d34307bdf6219d4ac8b83beb0986ff64be22e28",
+      "bytes": 6113125,
+      "sha256": "580fc5142b783791c4f45372cceef0b5188192f7fe28a34eb7af841d1f11ef2d",
       "built": "2026-12-23"
      }
     },
@@ -2228,8 +2228,8 @@
       },
       "file": "ro-sj-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-sj-routing.tar.gz",
-      "bytes": 6910344,
-      "sha256": "68a843fb0d4008b8f172408d2c7ec1aafeb4d97f36cec5b6da8e5e7256f0d016",
+      "bytes": 6910348,
+      "sha256": "8d0043c7a2c236abb5ed74e08bdf0017346b6b0dede8399e407985d134637289",
       "built": "2026-12-23"
      }
     },
@@ -2258,8 +2258,8 @@
       },
       "file": "ro-tr-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-tr-routing.tar.gz",
-      "bytes": 4450719,
-      "sha256": "5ccf305a7fdf9ea4a38efd48ea7dcff8bf46ba1cb839a8b219a2d19541feae25",
+      "bytes": 4450725,
+      "sha256": "565bdd8dc8b768ac607a4d65a86dcaf0bb6c696b146373d8eed36857ebead91e",
       "built": "2026-12-23"
      }
     },
@@ -2288,8 +2288,8 @@
       },
       "file": "ro-tm-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-tm-routing.tar.gz",
-      "bytes": 10155645,
-      "sha256": "c0070c9beccd2276da0efbc21db873d951ed28e5abaabd2150633fbc1c9a3caf",
+      "bytes": 10155658,
+      "sha256": "d750030347babc12946d25abb207ec6b991439e83b8886d5b966d26d54dd3fca",
       "built": "2026-12-23"
      }
     },
@@ -2318,8 +2318,8 @@
       },
       "file": "ro-tl-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-tl-routing.tar.gz",
-      "bytes": 5005002,
-      "sha256": "0a50bdd7c0492b0c6dc54461ae907771e1b6155d3c833627b5a07a3c4f56b7e8",
+      "bytes": 5005010,
+      "sha256": "08767f111870bfb7f11f2e8f43d01bd68ec90289ca2ec9061537fab4178fb2d7",
       "built": "2026-12-23"
      }
     },
@@ -2348,8 +2348,8 @@
       },
       "file": "ro-vs-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-vs-routing.tar.gz",
-      "bytes": 3683180,
-      "sha256": "ae9ea79eff7069ae252f6575a50b2ca9becbe465aa230f65925ed55090f3f50d",
+      "bytes": 3683186,
+      "sha256": "8117bdef2f7ef847972afedb594319f2fd82214fafba5257df4a13fd47d6f0a9",
       "built": "2026-12-23"
      }
     },
@@ -2378,8 +2378,8 @@
       },
       "file": "ro-vn-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-vn-routing.tar.gz",
-      "bytes": 5568021,
-      "sha256": "ef5cf3d240afad6f368cddcbb2c57589b7db4e4bba1197a709916946d382322a",
+      "bytes": 5568026,
+      "sha256": "71341602d0c1e637f88be5ad7200cb2e38f5433a2346a206c862f0d2d1cd7b6d",
       "built": "2026-12-23"
      }
     },
@@ -2408,8 +2408,8 @@
       },
       "file": "ro-vl-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-vl-routing.tar.gz",
-      "bytes": 8899549,
-      "sha256": "9c7aba4d14b7967d4526a0162e087d77c9717a1888185f8f808a3ee4a352c149",
+      "bytes": 8899556,
+      "sha256": "61801286897f258cbd1deb80c152932cbc14e38485c77be6f0fed9929446e86c",
       "built": "2026-12-23"
      }
     }
@@ -2422,8 +2422,8 @@
     },
     "file": "ro-routing-base.tar.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-routing-base.tar.gz",
-    "bytes": 33588216,
-    "sha256": "196b609ccddeafa21405dfd0fd13d7acb0402fb903b5b5df67b2440b8797b3d4",
+    "bytes": 33588282,
+    "sha256": "f1e8e5dc6a14f453ac4f24a0bdbfb01aad8f53ba98882e27fc00f85c4da54742",
     "built": "2026-12-23"
    },
    "search": {
@@ -2434,8 +2434,8 @@
     },
     "file": "ro-search.sqlite.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ro-2026-12-23/ro-search.sqlite.gz",
-    "bytes": 46623815,
-    "sha256": "f132fe1f4e561b4abfc65736af7ab5e5cb644faf4c0f2724f67c447a08f1493f",
+    "bytes": 52447651,
+    "sha256": "ac454bb8441c8b26e2b0564b4facc396c38341cc48a315a08f78d2c31a463c41",
     "built": "2026-12-23"
    }
   },
