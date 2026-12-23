@@ -5351,6 +5351,18 @@
     "bytes": 158872348,
     "sha256": "e9c6c16af1e0307fe6f2fa8578a2bc270c4006156a736a808ef19b2b5d828f18",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "BE-elevation",
+    "name": {
+     "tr": "Belçika yükseklik verisi",
+     "en": "Belgium elevation data"
+    },
+    "file": "be-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-elevation.bin.gz",
+    "bytes": 8653070,
+    "sha256": "c382eb9da1e0f34c15c1dd07bf030c416bd8315081bfa9180e724e93747ce8d4",
+    "built": "2026-12-23"
    }
   }
  ],
