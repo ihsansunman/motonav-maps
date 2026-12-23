@@ -3114,8 +3114,8 @@
       },
       "file": "si-03-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-03-routing.tar.gz",
-      "bytes": 55811039,
-      "sha256": "b4c89a15022b8d4ffbb773f0619fe23e337281c30d2ba6e5642e649c8019f6e3",
+      "bytes": 55811071,
+      "sha256": "3227efaec3bf8f3b81eeb34f6328fa917a619ee5050b65b318d668a3236ba181",
       "built": "2026-12-23"
      }
     },
@@ -3144,8 +3144,8 @@
       },
       "file": "si-04-routing.tar.gz",
       "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-04-routing.tar.gz",
-      "bytes": 37510184,
-      "sha256": "9c4b76c4556db8c98e21605c6bb79c48c702d670b7bc5b333faaaaee29f023fe",
+      "bytes": 37510309,
+      "sha256": "29c3e3554b734a8d80770da9f8799032110db4917a02b3c210cef97c5359e8cb",
       "built": "2026-12-23"
      }
     }
@@ -3158,8 +3158,8 @@
     },
     "file": "si-routing-base.tar.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-routing-base.tar.gz",
-    "bytes": 7494737,
-    "sha256": "f3bea31f1cabb5a8cb6aedea8179406182f3dd23aa08693474b02f0eb852a5f0",
+    "bytes": 7496302,
+    "sha256": "1638813ce15b30699a539ec8f7b9fadc77e07b7f629a5e95eaa736269c8f81c3",
     "built": "2026-12-23"
    },
    "search": {
@@ -3170,8 +3170,8 @@
     },
     "file": "si-search.sqlite.gz",
     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-search.sqlite.gz",
-    "bytes": 17687526,
-    "sha256": "fc8f15353b665533f451876617bde346cbdde344997396b74d43d7b344383bf1",
+    "bytes": 19600809,
+    "sha256": "10b51eecb9231db61596fd2c1c79db99abffac764c90377ec12908b941207066",
     "built": "2026-12-23"
    }
   },
