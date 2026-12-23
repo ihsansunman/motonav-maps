@@ -1143,6 +1143,18 @@
     "bytes": 107984417,
     "sha256": "39151d7a940cd1eb57cb48e99ae186171696c43952f17457a9857c903662ba13",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "CH-elevation",
+    "name": {
+     "tr": "İsviçre yükseklik verisi",
+     "en": "Switzerland elevation data"
+    },
+    "file": "ch-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-elevation.bin.gz",
+    "bytes": 18298894,
+    "sha256": "3747fa56a14c7b6ad3bfe83f2d674c801284a81bc40b5d33ab6386669ec13c7f",
+    "built": "2026-12-23"
    }
   },
   {
