@@ -3643,7 +3643,393 @@
     "tr": "Hollanda",
     "en": "Netherlands"
    },
-   "available": true
+   "available": true,
+   "parts": [
+    {
+     "id": "NL-DR",
+     "name": {
+      "tr": "Drenthe",
+      "en": "Drenthe"
+     },
+     "file": "nl-dr-map.pmtiles",
+     "bytes": 67735231,
+     "sha256": "a16babe5713f8bda3d329d09fcbe47c8798850026856bd162a60a701efbbd46b",
+     "bbox": [
+      6.1198,
+      52.6122,
+      7.0927,
+      53.2037
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-dr-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-DR-routing",
+      "name": {
+       "tr": "Drenthe rota verisi",
+       "en": "Drenthe routing data"
+      },
+      "file": "nl-dr-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-dr-routing.tar.gz",
+      "bytes": 33699353,
+      "sha256": "3f15a7fd6a76c8512274ce0cacb91384c3c30ca667f528ab6d6f5e132e71dc19",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-FL",
+     "name": {
+      "tr": "Flevoland",
+      "en": "Flevoland"
+     },
+     "file": "nl-fl-map.pmtiles",
+     "bytes": 39009845,
+     "sha256": "e3f724742c9910c0f14c4be2a34526d4a049fada567570e825bc5c27c0b4cc63",
+     "bbox": [
+      5.0604,
+      52.2496,
+      6.0173,
+      52.844
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-fl-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-FL-routing",
+      "name": {
+       "tr": "Flevoland rota verisi",
+       "en": "Flevoland routing data"
+      },
+      "file": "nl-fl-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-fl-routing.tar.gz",
+      "bytes": 67917200,
+      "sha256": "fdbcfe20ce5887a310656d42cb1ae5aeae2a5da9076b55d3a33cf15cd4eb0581",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-FR",
+     "name": {
+      "tr": "Fryslân",
+      "en": "Fryslân"
+     },
+     "file": "nl-fr-map.pmtiles",
+     "bytes": 96211688,
+     "sha256": "53981777a8acc5fed75862cccb62e6226e153904609255ca49c8364b672eef19",
+     "bbox": [
+      4.8184,
+      52.7648,
+      6.4276,
+      53.5397
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-fr-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-FR-routing",
+      "name": {
+       "tr": "Fryslân rota verisi",
+       "en": "Fryslân routing data"
+      },
+      "file": "nl-fr-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-fr-routing.tar.gz",
+      "bytes": 26593116,
+      "sha256": "e2e6e631f465adb17da65307b9bc8a4c5ae46f82a7d8320e3e4ece3a60fdf33f",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-GE",
+     "name": {
+      "tr": "Gelderland",
+      "en": "Gelderland"
+     },
+     "file": "nl-ge-map.pmtiles",
+     "bytes": 171513704,
+     "sha256": "e35df019e6a965e1e89a687b1bd125fa9fc89412917042be20f7dacceeffa1a7",
+     "bbox": [
+      4.994,
+      51.7336,
+      6.8328,
+      52.522
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ge-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-GE-routing",
+      "name": {
+       "tr": "Gelderland rota verisi",
+       "en": "Gelderland routing data"
+      },
+      "file": "nl-ge-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ge-routing.tar.gz",
+      "bytes": 158214255,
+      "sha256": "d4581cd4008be35999035e288162396055482d7997b321d2a4e6d70d37f601e4",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-GR",
+     "name": {
+      "tr": "Groningen",
+      "en": "Groningen"
+     },
+     "file": "nl-gr-map.pmtiles",
+     "bytes": 58183249,
+     "sha256": "fde5e0420566a9dbd5c4cda7a47192d150810bce36f490deaf468fbe1e6f8170",
+     "bbox": [
+      6.1674,
+      52.8382,
+      7.2275,
+      53.5764
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-gr-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-GR-routing",
+      "name": {
+       "tr": "Groningen rota verisi",
+       "en": "Groningen routing data"
+      },
+      "file": "nl-gr-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-gr-routing.tar.gz",
+      "bytes": 28003407,
+      "sha256": "6ea4e6f3b614325afbeac8e8db14a7fa1ccd0d7cd262fff5d49e38a8d3c7a2f4",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-LI",
+     "name": {
+      "tr": "Limburg",
+      "en": "Limburg"
+     },
+     "file": "nl-li-map.pmtiles",
+     "bytes": 89354438,
+     "sha256": "1d3441bf8e243de850ad5e3a0e06192fbb428367f7c0245044a46c3a11d7df70",
+     "bbox": [
+      5.566,
+      50.7504,
+      6.2267,
+      51.7785
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-li-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-LI-routing",
+      "name": {
+       "tr": "Limburg rota verisi",
+       "en": "Limburg routing data"
+      },
+      "file": "nl-li-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-li-routing.tar.gz",
+      "bytes": 46007601,
+      "sha256": "f149778a345b0711c74f8388fe2732fb1b77b3e4c063da277e4fc662f4ac64cd",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-NB",
+     "name": {
+      "tr": "Noord-Brabant",
+      "en": "Noord-Brabant"
+     },
+     "file": "nl-nb-map.pmtiles",
+     "bytes": 176398247,
+     "sha256": "c10c26cb619c9abd3aade32242cf1d5a69013d46cf754fc78f92bb9308484957",
+     "bbox": [
+      4.1904,
+      51.2209,
+      6.0481,
+      51.8308
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-nb-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-NB-routing",
+      "name": {
+       "tr": "Noord-Brabant rota verisi",
+       "en": "Noord-Brabant routing data"
+      },
+      "file": "nl-nb-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-nb-routing.tar.gz",
+      "bytes": 102634412,
+      "sha256": "dafe9dc5fb872e55e24015e867a3c91685aede5d48e82e78cfde6a3694e766e3",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-NH",
+     "name": {
+      "tr": "Noord-Holland",
+      "en": "Noord-Holland"
+     },
+     "file": "nl-nh-map.pmtiles",
+     "bytes": 148276153,
+     "sha256": "099bb27ccac174e440c86563974a44fe6dbd19f31304405c312ddb6a0b8f6f49",
+     "bbox": [
+      4.4776,
+      52.166,
+      5.3773,
+      53.2143
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-nh-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-NH-routing",
+      "name": {
+       "tr": "Noord-Holland rota verisi",
+       "en": "Noord-Holland routing data"
+      },
+      "file": "nl-nh-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-nh-routing.tar.gz",
+      "bytes": 91947684,
+      "sha256": "e44c54408d564723ef42ecfd861e80301424eb12b4dedfe7264618fb3d2bdee1",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-OV",
+     "name": {
+      "tr": "Overijssel",
+      "en": "Overijssel"
+     },
+     "file": "nl-ov-map.pmtiles",
+     "bytes": 109957292,
+     "sha256": "99541523f94169e957483e8947b9c0d133d884930419f7e275b13d8c3a15241f",
+     "bbox": [
+      5.7779,
+      52.1183,
+      7.0723,
+      52.8542
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ov-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-OV-routing",
+      "name": {
+       "tr": "Overijssel rota verisi",
+       "en": "Overijssel routing data"
+      },
+      "file": "nl-ov-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ov-routing.tar.gz",
+      "bytes": 57247898,
+      "sha256": "4096a55470b3311da501a8b612b26f32023a4956c1b79ca7dd7fbb0e80a8d174",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-UT",
+     "name": {
+      "tr": "Utrecht",
+      "en": "Utrecht"
+     },
+     "file": "nl-ut-map.pmtiles",
+     "bytes": 84218873,
+     "sha256": "7b13933960eb21174b420591276655a3fc847cd215603a22f33999d80a27e07e",
+     "bbox": [
+      4.7923,
+      51.8574,
+      5.6273,
+      52.3037
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ut-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-UT-routing",
+      "name": {
+       "tr": "Utrecht rota verisi",
+       "en": "Utrecht routing data"
+      },
+      "file": "nl-ut-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ut-routing.tar.gz",
+      "bytes": 66206070,
+      "sha256": "b110b13e1b01dc38a169b3f3bf23bbbf0eddf629c4a3382f5423abc6e9dbf1cf",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-ZE",
+     "name": {
+      "tr": "Zeeland",
+      "en": "Zeeland"
+     },
+     "file": "nl-ze-map.pmtiles",
+     "bytes": 47446653,
+     "sha256": "38bc2939ab5964ae44d5e1be268c15c22eb12754a92bcafc1ded3311680c5c2d",
+     "bbox": [
+      3.3079,
+      51.2002,
+      4.2774,
+      51.7815
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ze-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-ZE-routing",
+      "name": {
+       "tr": "Zeeland rota verisi",
+       "en": "Zeeland routing data"
+      },
+      "file": "nl-ze-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-ze-routing.tar.gz",
+      "bytes": 27648509,
+      "sha256": "4dfb3c930b931aafc9f0e07c12d0361f80fd00473e6fd4677d387e7f7e8008fa",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "NL-ZH",
+     "name": {
+      "tr": "Zuid-Holland",
+      "en": "Zuid-Holland"
+     },
+     "file": "nl-zh-map.pmtiles",
+     "bytes": 164004952,
+     "sha256": "153564d407de0d73c6359e43768c7b38c4285e6ac957980f1f4664a712b080e4",
+     "bbox": [
+      3.7737,
+      51.6438,
+      5.0314,
+      52.3325
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-zh-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "NL-ZH-routing",
+      "name": {
+       "tr": "Zuid-Holland rota verisi",
+       "en": "Zuid-Holland routing data"
+      },
+      "file": "nl-zh-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-zh-routing.tar.gz",
+      "bytes": 115251236,
+      "sha256": "eac82f67465b41d20ef3226fb01c202eda046887a20d93efed73f6e74ae895ad",
+      "built": "2026-12-23"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "NL-routing-base",
+    "name": {
+     "tr": "Hollanda ana yollar rota verisi",
+     "en": "Netherlands main roads routing data"
+    },
+    "file": "nl-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-routing-base.tar.gz",
+    "bytes": 40792021,
+    "sha256": "179fe94ed2d5776508d79aa2538bf18401d6b94105549e298f24bc059045f174",
+    "built": "2026-12-23"
+   },
+   "search": {
+    "id": "NL-search",
+    "name": {
+     "tr": "Hollanda arama verisi",
+     "en": "Netherlands search data"
+    },
+    "file": "nl-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/nl-2026-12-23/nl-search.sqlite.gz",
+    "bytes": 334344020,
+    "sha256": "91b955d535be908ce2f018d938292b0d88d22d3c3778d2166b574a375b508e7b",
+    "built": "2026-12-23"
+   }
   },
   {
    "id": "BE",
