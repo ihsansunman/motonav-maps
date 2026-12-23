@@ -15,6 +15,7 @@ cc=$(echo "$CC" | tr '[:upper:]' '[:lower:]')
 cfg() { python3 -c "import json,sys; c=json.load(open('$HERE/countries.json'))['$CC']; print(c.get('$1', ''))"; }
 GEOFABRIK=$(cfg geofabrik)
 [ -n "$GEOFABRIK" ] || { echo "countries.json'da $CC yok" >&2; exit 1; }
+MIRROR=$(cfg mirror) # yalnızca yedekteki dosya adı farklıysa
 WHOLE=$(cfg whole)
 LEGACY_ROUTING=$(cfg legacy_routing)
 BBOX=$(cfg bbox)
@@ -34,9 +35,10 @@ pbf() {
   step "OSM ($CC)"
   # Geofabrik bazı GitHub makinelerinin IP'sini engelliyor (bağlantı anında reddedilir): ~5 dk denenir, olmazsa aynı
   # yoldaki OpenStreetMap France kopyası (download.openstreetmap.fr/extracts, günlük). Workflow'da yalnızca osm işi indirir.
+  # RO, HR, SI yedekte yok: osm işi düşerse "Re-run failed jobs" başka makinede yeniden dener.
   if ! curl -fsSL --retry 5 --retry-all-errors --retry-delay 60 -o "$PBF" "$GEOFABRIK"; then
     echo "::warning::Geofabrik'e ulaşılamadı, OpenStreetMap France kopyası kullanılıyor ($CC)"
-    curl -fsSL --retry 10 --retry-all-errors --retry-delay 60 -o "$PBF" "${GEOFABRIK/download.geofabrik.de/download.openstreetmap.fr/extracts}"
+    curl -fsSL --retry 10 --retry-all-errors --retry-delay 60 -o "$PBF" "${MIRROR:-${GEOFABRIK/download.geofabrik.de/download.openstreetmap.fr/extracts}}"
   fi
   ls -l "$PBF"
   end

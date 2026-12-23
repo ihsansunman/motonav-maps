@@ -78,6 +78,7 @@
  "CZ": {
   "name": {"tr": "Çekya", "en": "Czechia"},
   "geofabrik": "https://download.geofabrik.de/europe/czech-republic-latest.osm.pbf",
+  "mirror": "https://download.openstreetmap.fr/extracts/europe/czech_republic-latest.osm.pbf",
   "bounds": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CZE/ADM1/geoBoundaries-CZE-ADM1_simplified.geojson"
  },
  "PL": {
