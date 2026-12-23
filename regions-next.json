@@ -3759,6 +3759,18 @@
     "bytes": 49972497,
     "sha256": "848fe733ad7178136dac7fe9576c12938428c6f222a6033739ffe487c9feab31",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "PT-elevation",
+    "name": {
+     "tr": "Portekiz yükseklik verisi",
+     "en": "Portugal elevation data"
+    },
+    "file": "pt-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/pt-2026-12-23/pt-elevation.bin.gz",
+    "bytes": 17279093,
+    "sha256": "d105c1e1814fedb2938f95a038c291dbb0b961269e47af141f3171ae09d31fa5",
+    "built": "2026-12-23"
    }
   },
   {
