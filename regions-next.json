@@ -191,7 +191,123 @@
     "tr": "Belçika",
     "en": "Belgium"
    },
-   "available": true
+   "available": true,
+   "parts": [
+    {
+     "id": "BE-BRU",
+     "name": {
+      "tr": "Bruxelles / Brussel",
+      "en": "Bruxelles / Brussel"
+     },
+     "file": "be-bru-map.pmtiles",
+     "bytes": 21987009,
+     "sha256": "e6258582ddfd9d09570fb2e076352598927de69c3570cd821ac5b745f8ae4ee4",
+     "bbox": [
+      4.2831,
+      50.7597,
+      4.4851,
+      50.899
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-bru-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "BE-BRU-routing",
+      "name": {
+       "tr": "Bruxelles / Brussel rota verisi",
+       "en": "Bruxelles / Brussel routing data"
+      },
+      "file": "be-bru-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-bru-routing.tar.gz",
+      "bytes": 15063801,
+      "sha256": "70787408328f957d5de99fbb3f670fbeddf916774b20dd725551d977c6ed5fab",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "BE-VLG",
+     "name": {
+      "tr": "Vlaanderen",
+      "en": "Vlaanderen"
+     },
+     "file": "be-vlg-map.pmtiles",
+     "bytes": 451439167,
+     "sha256": "43b7a15df7cb49d4b638b89b6abda1a033f3ddefe38115433054fb669836730d",
+     "bbox": [
+      2.546,
+      50.6916,
+      5.8921,
+      51.5025
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-vlg-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "BE-VLG-routing",
+      "name": {
+       "tr": "Vlaanderen rota verisi",
+       "en": "Vlaanderen routing data"
+      },
+      "file": "be-vlg-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-vlg-routing.tar.gz",
+      "bytes": 122017206,
+      "sha256": "142d4f31502f0b7cd15ae6b0d1c237d343e7f50b1a9c9aa873ec62387357d737",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "BE-WAL",
+     "name": {
+      "tr": "Wallonie",
+      "en": "Wallonie"
+     },
+     "file": "be-wal-map.pmtiles",
+     "bytes": 312069238,
+     "sha256": "9b7669b8351d3dfe0053863504a8d2c4b1707e95ed078e9317ae8a98d753e50c",
+     "bbox": [
+      2.8563,
+      49.4972,
+      6.405,
+      50.8119
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-wal-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "BE-WAL-routing",
+      "name": {
+       "tr": "Wallonie rota verisi",
+       "en": "Wallonie routing data"
+      },
+      "file": "be-wal-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-wal-routing.tar.gz",
+      "bytes": 104528710,
+      "sha256": "e79458302a817007c1f310c949c2652642626f74400306f03f8562203ae6fb65",
+      "built": "2026-12-23"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "BE-routing-base",
+    "name": {
+     "tr": "Belçika ana yollar rota verisi",
+     "en": "Belgium main roads routing data"
+    },
+    "file": "be-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-routing-base.tar.gz",
+    "bytes": 27358085,
+    "sha256": "14c8cc343f291ff32e602960d06bb4dba0cf8c4d786ca0f5a52cc71c16de73a1",
+    "built": "2026-12-23"
+   },
+   "search": {
+    "id": "BE-search",
+    "name": {
+     "tr": "Belçika arama verisi",
+     "en": "Belgium search data"
+    },
+    "file": "be-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-search.sqlite.gz",
+    "bytes": 158872348,
+    "sha256": "e9c6c16af1e0307fe6f2fa8578a2bc270c4006156a736a808ef19b2b5d828f18",
+    "built": "2026-12-23"
+   }
   }
  ]
 }
