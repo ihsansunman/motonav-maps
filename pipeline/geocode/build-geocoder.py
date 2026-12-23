@@ -2,7 +2,7 @@
 """Ülke arama dizini (docs/offline-all-plan.md, O2): OSM PBF -> tek SQLite (FTS4).
 
 Yerleşimler, önemli yerler (POI), sokaklar ve adresler; her kayda ilçe, il ayrıntısı (OSM idari sınırları,
-admin_level 4 ve 6). Arama metni normalize edilir (Türkçe harfler katlanır, küçük harf); uygulama sorguyu aynı
+admin_level 4 ve 6; ülkeye göre PROVINCE_LEVEL, DISTRICT_LEVEL). Arama metni normalize edilir (Türkçe harfler katlanır, küçük harf); uygulama sorguyu aynı
 kuralla normalize eder (android .../data/OfflineGeocodingProvider.kt, normalizeForSearch). Önemli kayıtlar küçük
 docid alır: FTS sonuçları docid sırasıyla döner, LIMIT önce önemlileri getirir.
 
@@ -109,6 +109,11 @@ class Records:
         return len(self.name)
 
 
+# Sonuç satırındaki "ilçe, il": OSM admin_level ülkeye göre değişir. Varsayılan il 4, ilçe 6 (TR, DE, IT, ES, FR, AT, ...).
+PROVINCE_LEVEL = {"PT": 6}  # distrito
+DISTRICT_LEVEL = {"NL": 8, "RO": 8, "SI": 8, "HR": 7, "PT": 7}  # belediye (gemeente, comună, občina, općina, município)
+
+
 def admin_index(admins, lat, lon):
     """Her kayıt için içinde kaldığı idari bölgenin sırası (-1: yok; çakışmada sonraki bölge).
 
@@ -129,7 +134,8 @@ def admin_index(admins, lat, lon):
 def main(pbf, out, country, built):
     records = Records()
     streets = {}  # norm name -> [(name, lat, lon)]
-    admins = {4: [], 6: []}  # admin_level -> [(name, geometry)]
+    province_level, district_level = PROVINCE_LEVEL.get(country, 4), DISTRICT_LEVEL.get(country, 6)
+    admins = {province_level: [], district_level: []}  # admin_level -> [(name, geometry)]
     factory = osmium.geom.WKBFactory()
     fp = (
         osmium.FileProcessor(pbf)
@@ -141,7 +147,7 @@ def main(pbf, out, country, built):
         tags = obj.tags
         name = record_name(tags)
         if obj.is_area():
-            if tags.get("boundary") == "administrative" and name and tags.get("admin_level") in ("4", "6"):
+            if tags.get("boundary") == "administrative" and name and tags.get("admin_level") in (str(province_level), str(district_level)):
                 try:
                     admins[int(tags["admin_level"])].append((name, wkb.loads(factory.create_multipolygon(obj), hex=True)))
                 except RuntimeError:
@@ -185,12 +191,12 @@ def main(pbf, out, country, built):
         for n, la, lo in reps.values():
             records.add(STREET, n, None, la, lo)
     streets = None
-    print(f"records {len(records)}, provinces {len(admins[4])}, districts {len(admins[6])}", flush=True)
+    print(f"records {len(records)}, provinces {len(admins[province_level])}, districts {len(admins[district_level])}", flush=True)
 
     lat = np.frombuffer(records.lat, dtype=np.float64)
     lon = np.frombuffer(records.lon, dtype=np.float64)
-    district = admin_index(admins[6], lat, lon)
-    province = admin_index(admins[4], lat, lon)
+    district = admin_index(admins[district_level], lat, lon)
+    province = admin_index(admins[province_level], lat, lon)
 
     # Sıra: önem, sonra nüfus (büyük önce), sonra ada göre (ad sırası numpy dışında, önem+nüfus grupları içinde).
     importance = np.array([IMPORTANCE[k] for k in range(max(IMPORTANCE) + 1)], dtype=np.int8)[np.frombuffer(records.kind, dtype=np.int8)]
@@ -220,7 +226,7 @@ def main(pbf, out, country, built):
         rows, texts = [], []
         for docid, i in enumerate(order[start : start + CHUNK].tolist(), start=start + 1):
             name, name_en, la, lo = records.name[i], records.name_en.get(i), records.lat[i], records.lon[i]
-            detail = [n for n in (admin_name(6, district, i), admin_name(4, province, i)) if n and n != name]
+            detail = [n for n in (admin_name(district_level, district, i), admin_name(province_level, province, i)) if n and n != name]
             detail = ", ".join(dict.fromkeys(detail)) or None
             rows.append((docid, name, records.kind[i], detail, round(la, 6), round(lo, 6), cell(la, lo)))
             text = " ".join(t for t in (name, name_en if name_en and name_en != name else None, detail) if t) if name else ""
