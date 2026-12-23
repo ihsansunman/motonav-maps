@@ -49,7 +49,8 @@ STREET_GRID_DEG = 0.015
 CHUNK = 500_000
 # Ters arama için ızgara: 0,01° (~1 km) hücre.
 CELL = 100
-FOLD = str.maketrans({"ı": "i", "İ": "i", "I": "i", "ç": "c", "ğ": "g", "ö": "o", "ş": "s", "ü": "u"})
+FOLD = str.maketrans({"ı": "i", "İ": "i", "I": "i", "ç": "c", "ğ": "g", "ö": "o", "ş": "s", "ü": "u",
+                      "ł": "l", "đ": "d"})  # ł ve đ ayrışmaz (NFKD), elle katlanır
 
 
 def normalize(text):
