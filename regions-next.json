@@ -73,7 +73,93 @@
     "tr": "Slovenya",
     "en": "Slovenia"
    },
-   "available": true
+   "available": true,
+   "parts": [
+    {
+     "id": "SI-03",
+     "name": {
+      "tr": "Vzhodna Slovenija",
+      "en": "Vzhodna Slovenija"
+     },
+     "file": "si-03-map.pmtiles",
+     "bytes": 252877605,
+     "sha256": "481d49026614a4e4ebdb3ad3347211af1c1172182dfc9c36f6b85d670f13b4f9",
+     "bbox": [
+      14.0424,
+      45.4271,
+      16.5968,
+      46.8691
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-03-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "SI-03-routing",
+      "name": {
+       "tr": "Vzhodna Slovenija rota verisi",
+       "en": "Vzhodna Slovenija routing data"
+      },
+      "file": "si-03-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-03-routing.tar.gz",
+      "bytes": 55811039,
+      "sha256": "b4c89a15022b8d4ffbb773f0619fe23e337281c30d2ba6e5642e649c8019f6e3",
+      "built": "2026-12-23"
+     }
+    },
+    {
+     "id": "SI-04",
+     "name": {
+      "tr": "Zahodna Slovenija",
+      "en": "Zahodna Slovenija"
+     },
+     "file": "si-04-map.pmtiles",
+     "bytes": 187154884,
+     "sha256": "052fb74079d3fdf3ac5b2a60732e310930638c9baa6508974e099235a99bb68b",
+     "bbox": [
+      13.4009,
+      45.454,
+      14.9486,
+      46.5227
+     ],
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-04-map.pmtiles",
+     "built": "2026-12-23",
+     "routing": {
+      "id": "SI-04-routing",
+      "name": {
+       "tr": "Zahodna Slovenija rota verisi",
+       "en": "Zahodna Slovenija routing data"
+      },
+      "file": "si-04-routing.tar.gz",
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-04-routing.tar.gz",
+      "bytes": 37510184,
+      "sha256": "9c4b76c4556db8c98e21605c6bb79c48c702d670b7bc5b333faaaaee29f023fe",
+      "built": "2026-12-23"
+     }
+    }
+   ],
+   "routing_base": {
+    "id": "SI-routing-base",
+    "name": {
+     "tr": "Slovenya ana yollar rota verisi",
+     "en": "Slovenia main roads routing data"
+    },
+    "file": "si-routing-base.tar.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-routing-base.tar.gz",
+    "bytes": 7494737,
+    "sha256": "f3bea31f1cabb5a8cb6aedea8179406182f3dd23aa08693474b02f0eb852a5f0",
+    "built": "2026-12-23"
+   },
+   "search": {
+    "id": "SI-search",
+    "name": {
+     "tr": "Slovenya arama verisi",
+     "en": "Slovenia search data"
+    },
+    "file": "si-search.sqlite.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/si-2026-12-23/si-search.sqlite.gz",
+    "bytes": 17687526,
+    "sha256": "fc8f15353b665533f451876617bde346cbdde344997396b74d43d7b344383bf1",
+    "built": "2026-12-23"
+   }
   },
   {
    "id": "CZ",
