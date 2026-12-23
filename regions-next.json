@@ -3113,6 +3113,18 @@
     "bytes": 19730136,
     "sha256": "7ab9e7a3ccb5061ca27afec45ff307cc2735de0340d99741d4ef37926137ba33",
     "built": "2026-12-23"
+   },
+   "elevation": {
+    "id": "HR-elevation",
+    "name": {
+     "tr": "Hırvatistan yükseklik verisi",
+     "en": "Croatia elevation data"
+    },
+    "file": "hr-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/hr-2026-12-23/hr-elevation.bin.gz",
+    "bytes": 19651439,
+    "sha256": "1068a4379b37f98cd8efeda80ba16831ab8f4263cc2bd960eb95a14154710484",
+    "built": "2026-12-23"
    }
   },
   {
