@@ -11,7 +11,7 @@ CC=$(cat "$W/country" 2>/dev/null || echo TR)
 cc=$(echo "$CC" | tr '[:upper:]' '[:lower:]')
 BUILT="${DATE:0:4}-${DATE:4:2}-${DATE:6:2}"
 TAG="$cc-$BUILT"
-CATALOG="$HERE/../regions.json"
+CATALOG=$(python3 "$HERE/catalog-for.py" "$CC") # hazırlanan ülke: regions-next.json (uygulamalar okumaz)
 NAME=$(python3 -c 'import json,sys; print(next(c for c in json.load(open(sys.argv[1]))["countries"] if c["id"]==sys.argv[2])["name"]["tr"])' "$CATALOG" "$CC")
 HAS_ELEV=$(python3 -c 'import json,sys; print("elevation" in next(c for c in json.load(open(sys.argv[1]))["countries"] if c["id"]==sys.argv[2]))' "$CATALOG" "$CC")
 ELEV_NOTE=""
@@ -49,7 +49,7 @@ cd "$HERE/.."
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 for try in 1 2 3 4 5 6; do
-  git add regions.json
+  git add "$CATALOG"
   git commit -q -m "Katalog: $NAME $BUILT" || break
   git push -q && break
   [ "$try" = 6 ] && { echo "Katalog itilemedi" >&2; exit 1; }

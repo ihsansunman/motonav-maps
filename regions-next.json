@@ -1,0 +1,111 @@
+{
+ "version": 2,
+ "regions": [
+  {
+   "id": "TR",
+   "name": {
+    "tr": "Türkiye",
+    "en": "Turkey"
+   },
+   "file": "tr-map.pmtiles",
+   "url": "https://github.com/ihsansunman/motonav-maps/releases/download/tr-2026-12-05/tr-map.pmtiles",
+   "bytes": 1661645716,
+   "sha256": "b7d07ebcc3076e44117a3587d825ae93ca2db7efdc1b1288093f29948d60c48d",
+   "bbox": [
+    25.5,
+    35.7,
+    45.0,
+    42.2
+   ],
+   "maxZoom": 15,
+   "built": "2026-12-05"
+  }
+ ],
+ "online": {
+  "base": "https://tiles.motonav.net",
+  "overview": "world-20261218.pmtiles",
+  "overview_max_zoom": 10
+ },
+ "countries": [
+  {
+   "id": "AT",
+   "name": {
+    "tr": "Avusturya",
+    "en": "Austria"
+   },
+   "available": true
+  },
+  {
+   "id": "CH",
+   "name": {
+    "tr": "İsviçre",
+    "en": "Switzerland"
+   },
+   "available": true
+  },
+  {
+   "id": "RO",
+   "name": {
+    "tr": "Romanya",
+    "en": "Romania"
+   },
+   "available": true
+  },
+  {
+   "id": "HR",
+   "name": {
+    "tr": "Hırvatistan",
+    "en": "Croatia"
+   },
+   "available": true
+  },
+  {
+   "id": "PT",
+   "name": {
+    "tr": "Portekiz",
+    "en": "Portugal"
+   },
+   "available": true
+  },
+  {
+   "id": "SI",
+   "name": {
+    "tr": "Slovenya",
+    "en": "Slovenia"
+   },
+   "available": true
+  },
+  {
+   "id": "CZ",
+   "name": {
+    "tr": "Çekya",
+    "en": "Czechia"
+   },
+   "available": true
+  },
+  {
+   "id": "PL",
+   "name": {
+    "tr": "Polonya",
+    "en": "Poland"
+   },
+   "available": true
+  },
+  {
+   "id": "NL",
+   "name": {
+    "tr": "Hollanda",
+    "en": "Netherlands"
+   },
+   "available": true
+  },
+  {
+   "id": "BE",
+   "name": {
+    "tr": "Belçika",
+    "en": "Belgium"
+   },
+   "available": true
+  }
+ ]
+}

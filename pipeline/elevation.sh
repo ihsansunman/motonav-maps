@@ -7,7 +7,7 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 CC=${1:?ülke kodu}
 cc=$(echo "$CC" | tr '[:upper:]' '[:lower:]')
 W=$(mkdir -p "${2:?çalışma klasörü}" && cd "$2" && pwd)
-CATALOG="$HERE/../regions.json"
+CATALOG=$(python3 "$HERE/catalog-for.py" "$CC")
 
 # Ülkenin il/bölge kutularına değen 1° döşemeler ve toplam kutu.
 python3 "$HERE/tiles-for-country.py" "$CATALOG" "$CC" > "$W/tiles.txt"
@@ -28,7 +28,7 @@ git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 for try in 1 2 3 4 5 6; do
   python3 "$HERE/elevation-catalog.py" "$CATALOG" "$CC" "$TAG" "$W/$cc-elevation.bin.gz"
-  git add regions.json
+  git add "$CATALOG"
   git commit -q -m "Katalog: $CC yükseklik verisi" || break
   git push -q && break
   [ "$try" = 6 ] && { echo "Katalog itilemedi" >&2; exit 1; }
