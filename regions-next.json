@@ -5316,16 +5316,16 @@
       "en": "Bruxelles / Brussel"
      },
      "file": "be-bru-map.pmtiles",
-     "bytes": 21987009,
-     "sha256": "e6258582ddfd9d09570fb2e076352598927de69c3570cd821ac5b745f8ae4ee4",
+     "bytes": 21987306,
+     "sha256": "caa06cae7913df550844480c402632da76d9b2099c83506cd83459e412c9363e",
      "bbox": [
       4.2831,
       50.7597,
       4.4851,
       50.899
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-bru-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-25/be-bru-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "BE-BRU-routing",
       "name": {
@@ -5333,10 +5333,10 @@
        "en": "Bruxelles / Brussel routing data"
       },
       "file": "be-bru-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-bru-routing.tar.gz",
-      "bytes": 15063786,
-      "sha256": "7b745dbc0028a5c686b656b492a3d51dd47ce0a56d9471ccd4b313ec3a7dcaf9",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-25/be-bru-routing.tar.gz",
+      "bytes": 15064375,
+      "sha256": "ecbcf84355dee5dd923b3c3f7d54cdf1d969670666a50532d2efc0aaab742b6c",
+      "built": "2026-12-25"
      }
     },
     {
@@ -5346,16 +5346,16 @@
       "en": "Vlaanderen"
      },
      "file": "be-vlg-map.pmtiles",
-     "bytes": 451439167,
-     "sha256": "43b7a15df7cb49d4b638b89b6abda1a033f3ddefe38115433054fb669836730d",
+     "bytes": 451468599,
+     "sha256": "07b685edb632575d14193718e92be2e747e7ce5261a9dfc56b1c2ad09b283a05",
      "bbox": [
       2.546,
       50.6916,
       5.8921,
       51.5025
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-vlg-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-25/be-vlg-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "BE-VLG-routing",
       "name": {
@@ -5363,10 +5363,10 @@
        "en": "Vlaanderen routing data"
       },
       "file": "be-vlg-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-vlg-routing.tar.gz",
-      "bytes": 122017212,
-      "sha256": "fe4c3ed59613f74871697a03cc0b37ee168f3588180eba314c1aa9cd76e72a8d",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-25/be-vlg-routing.tar.gz",
+      "bytes": 122034234,
+      "sha256": "f9c0b39352b7558d2f379e34b4dbbccc684a9b41d57da554acec813ca34c83f0",
+      "built": "2026-12-25"
      }
     },
     {
@@ -5376,16 +5376,16 @@
       "en": "Wallonie"
      },
      "file": "be-wal-map.pmtiles",
-     "bytes": 312069238,
-     "sha256": "9b7669b8351d3dfe0053863504a8d2c4b1707e95ed078e9317ae8a98d753e50c",
+     "bytes": 312082769,
+     "sha256": "05da8029e0e48cad980d2be6d947a0971db59e5510083b15cec520d1a29a7e79",
      "bbox": [
       2.8563,
       49.4972,
       6.405,
       50.8119
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-wal-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-25/be-wal-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "BE-WAL-routing",
       "name": {
@@ -5393,10 +5393,10 @@
        "en": "Wallonie routing data"
       },
       "file": "be-wal-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-wal-routing.tar.gz",
-      "bytes": 104528751,
-      "sha256": "6a66823fe1e6f6bf10577f1816035d6c06b301e8328c17b7f583b574121a7780",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-25/be-wal-routing.tar.gz",
+      "bytes": 104556492,
+      "sha256": "e4792365a68ab58b751b169fd8f235903f734a11b862677525aa838083a1da8f",
+      "built": "2026-12-25"
      }
     }
    ],
@@ -5407,10 +5407,10 @@
      "en": "Belgium main roads routing data"
     },
     "file": "be-routing-base.tar.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-routing-base.tar.gz",
-    "bytes": 65119702,
-    "sha256": "518809dfc417c4f59586d3a52f37b08779a5246223ca0a801d48983ddc03d79e",
-    "built": "2026-12-23"
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-25/be-routing-base.tar.gz",
+    "bytes": 65135107,
+    "sha256": "eaeca84f9436ee8dbb8e01045a73ccb03594657f7a636ca1290c97a105eba7ad",
+    "built": "2026-12-25"
    },
    "search": {
     "id": "BE-search",
@@ -5419,10 +5419,10 @@
      "en": "Belgium search data"
     },
     "file": "be-search.sqlite.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-search.sqlite.gz",
-    "bytes": 158872348,
-    "sha256": "615fd133edce9bea265246ddc406ad1691387603c61fd85479d91fcf194c0d97",
-    "built": "2026-12-23"
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-25/be-search.sqlite.gz",
+    "bytes": 159052408,
+    "sha256": "1d486c408009c1266b024be29768ef23dcdfddb6c71ef56850fe20ad9d4d0b00",
+    "built": "2026-12-25"
    },
    "elevation": {
     "id": "BE-elevation",
@@ -5431,7 +5431,7 @@
      "en": "Belgium elevation data"
     },
     "file": "be-elevation.bin.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-23/be-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/be-2026-12-25/be-elevation.bin.gz",
     "bytes": 8653070,
     "sha256": "c382eb9da1e0f34c15c1dd07bf030c416bd8315081bfa9180e724e93747ce8d4",
     "built": "2026-12-23"
