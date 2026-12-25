@@ -358,16 +358,16 @@
       "en": "Aargau"
      },
      "file": "ch-ag-map.pmtiles",
-     "bytes": 43775558,
-     "sha256": "3f676eea39b90a4f309b6f130c14da18d806027a39ffe3fb6ec9945c9b205d6d",
+     "bytes": 43777448,
+     "sha256": "1db69b351ddbb7c38d952ee83cdbcb6209248d689eb0a030f8e179cbf53e5897",
      "bbox": [
       7.7135,
       47.1375,
       8.4551,
       47.6211
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ag-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ag-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-AG-routing",
       "name": {
@@ -375,10 +375,10 @@
        "en": "Aargau routing data"
       },
       "file": "ch-ag-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ag-routing.tar.gz",
-      "bytes": 52022811,
-      "sha256": "1a4eee5b60f45bf37377fd2a73f460c969343954f0af50f550886181b2ce9e6a",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ag-routing.tar.gz",
+      "bytes": 52025219,
+      "sha256": "08f372fdb899e52789f4369b715bcfeab2c85abeaada1014a913a19c62a81fe1",
+      "built": "2026-12-25"
      }
     },
     {
@@ -388,16 +388,16 @@
       "en": "Appenzell Ausserrhoden"
      },
      "file": "ch-ar-map.pmtiles",
-     "bytes": 9200252,
-     "sha256": "dec7eca64fba4e546e3c2fb409d8c09ce52dd8d81a4f8f988867ac21741afde1",
+     "bytes": 9203705,
+     "sha256": "6ffdf96a32324f284f6ed5efe7646cddca460cc011594d1a8ddae10783d8d69c",
      "bbox": [
       9.1911,
       47.247,
       9.6297,
       47.469
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ar-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ar-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-AR-routing",
       "name": {
@@ -405,10 +405,10 @@
        "en": "Appenzell Ausserrhoden routing data"
       },
       "file": "ch-ar-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ar-routing.tar.gz",
-      "bytes": 21420960,
-      "sha256": "4ec49e53b24166ec3b91382beeb78000637b5b68374d97f12f9d4bfa856d544b",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ar-routing.tar.gz",
+      "bytes": 21423434,
+      "sha256": "51095b2aa132a2bbf8110ca8654c2559c0d1e3ad868fd0e1d06a2b1a566ffb73",
+      "built": "2026-12-25"
      }
     },
     {
@@ -418,16 +418,16 @@
       "en": "Appenzell Innerrhoden"
      },
      "file": "ch-ai-map.pmtiles",
-     "bytes": 6107067,
-     "sha256": "7732e1379075548d341e55afe89faee89e00d6f4ed6deedc336f19739618099a",
+     "bytes": 6110897,
+     "sha256": "c57e6a96a1ab8a18004dcb0e66231f33469128904d1c992808eb9bb3f53d7969",
      "bbox": [
       9.3097,
       47.234,
       9.6184,
       47.4387
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ai-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ai-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-AI-routing",
       "name": {
@@ -435,10 +435,10 @@
        "en": "Appenzell Innerrhoden routing data"
       },
       "file": "ch-ai-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ai-routing.tar.gz",
-      "bytes": 13891869,
-      "sha256": "387210a12e5897afdfdd89601a0f33ed93eb0ece0d056ff21d317efd79217d58",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ai-routing.tar.gz",
+      "bytes": 13895524,
+      "sha256": "7901498fa243a0d65d920591cce7c25e251dcdc78bd35c1162feb2c4898e1195",
+      "built": "2026-12-25"
      }
     },
     {
@@ -448,16 +448,16 @@
       "en": "Basel-Landschaft"
      },
      "file": "ch-bl-map.pmtiles",
-     "bytes": 20084398,
-     "sha256": "6fc4d3d1e85993b2cdd7e7cd3ceae986a4ac9f95d17d861c0767c6e01529ddf1",
+     "bytes": 20086107,
+     "sha256": "261f3cf9f4328cc85ca603ea00f67b02f78acb30850ebf874c82fe39ee349172",
      "bbox": [
       7.3252,
       47.3379,
       7.9618,
       47.5644
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-bl-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-bl-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-BL-routing",
       "name": {
@@ -465,10 +465,10 @@
        "en": "Basel-Landschaft routing data"
       },
       "file": "ch-bl-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-bl-routing.tar.gz",
-      "bytes": 15170100,
-      "sha256": "c6e94f2db6671af91b8bed36a29f3913a775207fc6830956a4597ec9077bc86b",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-bl-routing.tar.gz",
+      "bytes": 15171652,
+      "sha256": "b3165b93fa341089677a1405e5295a5573e57b9a692792bea00412a85c23f8ed",
+      "built": "2026-12-25"
      }
     },
     {
@@ -478,16 +478,16 @@
       "en": "Basel-Stadt"
      },
      "file": "ch-bs-map.pmtiles",
-     "bytes": 6495546,
-     "sha256": "05d2ecfd3d4a2a2486d96b89f4c1780ed3e5d9638eb81e6c09a837469ab9045f",
+     "bytes": 6495607,
+     "sha256": "d7a7b440a03041d668d8fafe2e6ce52449bdbec036561d0dd71643b2929622ac",
      "bbox": [
       7.5547,
       47.5193,
       7.6938,
       47.6008
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-bs-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-bs-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-BS-routing",
       "name": {
@@ -495,10 +495,10 @@
        "en": "Basel-Stadt routing data"
       },
       "file": "ch-bs-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-bs-routing.tar.gz",
-      "bytes": 3696334,
-      "sha256": "e5db5db736931be1e0c945112514cfe7f98ce767b7ac4119f867c5e268bf4add",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-bs-routing.tar.gz",
+      "bytes": 3695488,
+      "sha256": "bc192a08aaa52f333ba23e6027132d7de0588a4093b40684faf62d72e28905f2",
+      "built": "2026-12-25"
      }
     },
     {
@@ -508,16 +508,16 @@
       "en": "Bern"
      },
      "file": "ch-be-map.pmtiles",
-     "bytes": 100036578,
-     "sha256": "7babb043ac72421d26ecdf457c006f7991e9f06043d9173d0f271069c1e870a2",
+     "bytes": 100072689,
+     "sha256": "16a08269b80c567a500a8f5c5def3ba0a0ed0b227b13949100cdd0fa6e3dcfb6",
      "bbox": [
       6.8615,
       46.3265,
       8.4551,
       47.3453
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-be-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-be-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-BE-routing",
       "name": {
@@ -525,10 +525,10 @@
        "en": "Bern routing data"
       },
       "file": "ch-be-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-be-routing.tar.gz",
-      "bytes": 101496833,
-      "sha256": "f574c9ac0533713122d0b52dee6270a8cb16cb9e941781da70dc036a7fb15348",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-be-routing.tar.gz",
+      "bytes": 101515960,
+      "sha256": "eeae6477fbf7cc4387f65c6e9aad06f2967eb8d2d424add27f8c908fea94487b",
+      "built": "2026-12-25"
      }
     },
     {
@@ -538,16 +538,16 @@
       "en": "Fribourg"
      },
      "file": "ch-fr-map.pmtiles",
-     "bytes": 30548538,
-     "sha256": "261f86df0d75d9b8ef62e609e79af2da5d685014d7cc1fcbb787e443d594bfe9",
+     "bytes": 30548837,
+     "sha256": "b3b39c3596cd88fd27f82cf5ab0db4e8643277b89266b31aea0a32c6ef146fcb",
      "bbox": [
       6.7419,
       46.4379,
       7.3802,
       47.0068
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-fr-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-fr-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-FR-routing",
       "name": {
@@ -555,10 +555,10 @@
        "en": "Fribourg routing data"
       },
       "file": "ch-fr-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-fr-routing.tar.gz",
-      "bytes": 45900298,
-      "sha256": "76135f35bd902c8c670e5d1e8e519b2ad2ae68184dfaf462a46b22fab2a4caea",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-fr-routing.tar.gz",
+      "bytes": 45906673,
+      "sha256": "3fa38773832be504dab6cc9d5da3a9fded62c3c09cb1f7ff386727c06fcf785b",
+      "built": "2026-12-25"
      }
     },
     {
@@ -568,16 +568,16 @@
       "en": "Genève"
      },
      "file": "ch-ge-map.pmtiles",
-     "bytes": 17837773,
-     "sha256": "82c3268db7b01755ba3b6b85cf2cfab2fa16985619dd76e918196b9e306e145e",
+     "bytes": 17838496,
+     "sha256": "e4232232b6266a133cd0bc9293012f2b7347e0241f4a4d60da5603e9ed91d27a",
      "bbox": [
       5.9559,
       46.1288,
       6.3103,
       46.3646
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ge-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ge-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-GE-routing",
       "name": {
@@ -585,10 +585,10 @@
        "en": "Genève routing data"
       },
       "file": "ch-ge-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ge-routing.tar.gz",
-      "bytes": 11088093,
-      "sha256": "ea9337b137ac4bdbedbcd0152ef46bbfc058b49b0f62fb86ef0fb9855f4300d0",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ge-routing.tar.gz",
+      "bytes": 11088504,
+      "sha256": "4ec240f9eb94ad8144f7e67b936e1e6e2d408260a090ac30c01cba956d3e2fbf",
+      "built": "2026-12-25"
      }
     },
     {
@@ -598,16 +598,16 @@
       "en": "Glarus"
      },
      "file": "ch-gl-map.pmtiles",
-     "bytes": 15759026,
-     "sha256": "56cbd60f220273f7fdfc4e1cd8fa1d772886720841c59bef33953611b3f84702",
+     "bytes": 15759588,
+     "sha256": "895c97f78e2be1892965b92a86a6cadcfef7a6ff87f6e32fed9a0785040e6197",
      "bbox": [
       8.8712,
       46.7965,
       9.2526,
       47.174
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-gl-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-gl-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-GL-routing",
       "name": {
@@ -615,10 +615,10 @@
        "en": "Glarus routing data"
       },
       "file": "ch-gl-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-gl-routing.tar.gz",
-      "bytes": 12351534,
-      "sha256": "2faaa441d3fd024bc6aee46f34eecfd0db32c2c36e5a02744c8ecc3f20a92939",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-gl-routing.tar.gz",
+      "bytes": 12352615,
+      "sha256": "fd322deaa140f97d641d14877eab3e498b9dac3adc5e4d01c85a1dfc89f94fb4",
+      "built": "2026-12-25"
      }
     },
     {
@@ -628,16 +628,16 @@
       "en": "Graubünden"
      },
      "file": "ch-gr-map.pmtiles",
-     "bytes": 54203169,
-     "sha256": "b57e80ca060ea975ff38009dbc8f059255f49bc6ffaeb351a2a73bec5bbf30b9",
+     "bytes": 54206147,
+     "sha256": "9e7df0c5f6a4fda6307967b1e345fe6b179c388966b393e5b597e38624ab9c0b",
      "bbox": [
       8.6511,
       46.1691,
       10.4921,
       47.0651
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-gr-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-gr-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-GR-routing",
       "name": {
@@ -645,10 +645,10 @@
        "en": "Graubünden routing data"
       },
       "file": "ch-gr-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-gr-routing.tar.gz",
-      "bytes": 36214247,
-      "sha256": "a526f77c7a6f26c3a5c0d363e54e09519c56f30fc91f26052ec198f4424c84e8",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-gr-routing.tar.gz",
+      "bytes": 36217979,
+      "sha256": "02c563846bbb3f29e61da16a3f38281a7d045ffcb7fb2ae2cea22700046de38e",
+      "built": "2026-12-25"
      }
     },
     {
@@ -658,16 +658,16 @@
       "en": "Jura"
      },
      "file": "ch-ju-map.pmtiles",
-     "bytes": 15497367,
-     "sha256": "090cd36ddf7ec321f73079e1ae78221ce00275daf2430e54b2f3c082d43f97a0",
+     "bytes": 15497584,
+     "sha256": "22cab6179335da066dc64d19520d548451ad3eaace2e003e3ec949788bfd7add",
      "bbox": [
       6.8409,
       47.1504,
       7.5583,
       47.5045
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ju-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ju-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-JU-routing",
       "name": {
@@ -675,10 +675,10 @@
        "en": "Jura routing data"
       },
       "file": "ch-ju-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ju-routing.tar.gz",
-      "bytes": 25926546,
-      "sha256": "b8ed98c23ddfec060ee66ab405c9604ad29dfbf8dd6f58dfbf88ba32c8d909e4",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ju-routing.tar.gz",
+      "bytes": 25935846,
+      "sha256": "e7bf7b8a341a571798a23748996e4a319b7348598fa96b12134540da08a48b1b",
+      "built": "2026-12-25"
      }
     },
     {
@@ -688,16 +688,16 @@
       "en": "Luzern"
      },
      "file": "ch-lu-map.pmtiles",
-     "bytes": 34091434,
-     "sha256": "fdea042a229560b3e0eeef2d456eb6d927b6663c2ce5fbabe80239ea3a3dc867",
+     "bytes": 34097446,
+     "sha256": "cba0c589b743d74df272a89580ea88466d63276e95c8e71fb2a8fcd3ccdc3c1d",
      "bbox": [
       7.8367,
       46.7752,
       8.5135,
       47.2872
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-lu-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-lu-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-LU-routing",
       "name": {
@@ -705,10 +705,10 @@
        "en": "Luzern routing data"
       },
       "file": "ch-lu-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-lu-routing.tar.gz",
-      "bytes": 62582658,
-      "sha256": "874bee17a50c25a304bbffa3c7742028259949ce19b9ba4c459aee953949bba5",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-lu-routing.tar.gz",
+      "bytes": 62597380,
+      "sha256": "ca4bda85f9b1e306125e9941b4862fd2810266132e00953a88010dab9af8ac54",
+      "built": "2026-12-25"
      }
     },
     {
@@ -718,16 +718,16 @@
       "en": "Neuchâtel"
      },
      "file": "ch-ne-map.pmtiles",
-     "bytes": 16463503,
-     "sha256": "4c5d2eb6c0af5dd7c80b47d07039aa32d078169a4e49fa103c7b9d8238eb1d72",
+     "bytes": 16465144,
+     "sha256": "258e78a9e3b601baf807eb3ce2b2990a5b4aede786f9831f3c2ff3e075bec9a2",
      "bbox": [
       6.4327,
       46.8466,
       7.0877,
       47.1656
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ne-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ne-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-NE-routing",
       "name": {
@@ -735,10 +735,10 @@
        "en": "Neuchâtel routing data"
       },
       "file": "ch-ne-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ne-routing.tar.gz",
-      "bytes": 15527278,
-      "sha256": "68ddce539648d623675ae2ee5b464b80cbf5627919552fc1894d7e46bbffa0d8",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ne-routing.tar.gz",
+      "bytes": 15531432,
+      "sha256": "e0afd4e669c42ef8719b4118ab614356f1370832be63aaca4dac754890a0c891",
+      "built": "2026-12-25"
      }
     },
     {
@@ -748,16 +748,16 @@
       "en": "Nidwalden"
      },
      "file": "ch-nw-map.pmtiles",
-     "bytes": 7212076,
-     "sha256": "aa8aa8b2269b039cfe8e14379618099b161134945b50562ebbe4cc8c0d500bf9",
+     "bytes": 7212619,
+     "sha256": "f33c3462ae37ff7efaf542adef06246cb8671f485c9926e113dd9b9dd6454ffe",
      "bbox": [
       8.2181,
       46.7715,
       8.5745,
       47.02
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-nw-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-nw-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-NW-routing",
       "name": {
@@ -765,10 +765,10 @@
        "en": "Nidwalden routing data"
       },
       "file": "ch-nw-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-nw-routing.tar.gz",
-      "bytes": 21146586,
-      "sha256": "8a8061e01521e1328225f69bda5a5f8ce23ccd25761e25534b06db889885645c",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-nw-routing.tar.gz",
+      "bytes": 21146600,
+      "sha256": "1a29b31a560643ac3d8376a9cfb4852a31030cbbeed5c896c2ebabfc5495e82b",
+      "built": "2026-12-25"
      }
     },
     {
@@ -778,16 +778,16 @@
       "en": "Obwalden"
      },
      "file": "ch-ow-map.pmtiles",
-     "bytes": 10231579,
-     "sha256": "4b3f115625ec51d192849f26b27381bffa2006e8f15c87511f89fe451db14715",
+     "bytes": 10233368,
+     "sha256": "656ef75b020881dd55a4692205529beef45ad5af64845a5a383e40a0e44484da",
      "bbox": [
       8.0422,
       46.7532,
       8.5069,
       46.9804
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ow-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ow-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-OW-routing",
       "name": {
@@ -795,10 +795,10 @@
        "en": "Obwalden routing data"
       },
       "file": "ch-ow-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ow-routing.tar.gz",
-      "bytes": 5613007,
-      "sha256": "61d1b4fb3f268d064d58b90e73d12a8f2895c9bb92544ea854c4e5c8c48ab4b6",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ow-routing.tar.gz",
+      "bytes": 5613643,
+      "sha256": "c8d0e377c6896ce16a2ac492ac7396e9cd64a74d67617c3db9655f1340027cb6",
+      "built": "2026-12-25"
      }
     },
     {
@@ -808,16 +808,16 @@
       "en": "Schaffhausen"
      },
      "file": "ch-sh-map.pmtiles",
-     "bytes": 11135226,
-     "sha256": "329987d64490cd951431ff440b89d9e79147d89a5181da365247c713ee27c1f5",
+     "bytes": 11135100,
+     "sha256": "f60e4559d9058d6ae2a1ede20264791f1c1d465e846b054b0940fa42dde8d624",
      "bbox": [
       8.4046,
       47.5524,
       8.8762,
       47.8085
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-sh-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-sh-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-SH-routing",
       "name": {
@@ -825,10 +825,10 @@
        "en": "Schaffhausen routing data"
       },
       "file": "ch-sh-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-sh-routing.tar.gz",
-      "bytes": 11302458,
-      "sha256": "aca7787e462f72df16e169bf158b7e6937b9248e6b385033347727c2506a1417",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-sh-routing.tar.gz",
+      "bytes": 11320951,
+      "sha256": "47bfe70b3fb75eacf7ea1323bff1afab965a8720305b94099b2d2f0b416021ff",
+      "built": "2026-12-25"
      }
     },
     {
@@ -838,16 +838,16 @@
       "en": "Schwyz"
      },
      "file": "ch-sz-map.pmtiles",
-     "bytes": 17682805,
-     "sha256": "675490700840e596e38b0a74d5a8decde7d47288d97c82b7f7c4e56ce0def8d6",
+     "bytes": 17683341,
+     "sha256": "2171e20fc3fec179ad8723f9d1f83db05bb87eb7453a8a0c240e2a842823443e",
      "bbox": [
       8.3888,
       46.8853,
       9.0047,
       47.2226
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-sz-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-sz-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-SZ-routing",
       "name": {
@@ -855,10 +855,10 @@
        "en": "Schwyz routing data"
       },
       "file": "ch-sz-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-sz-routing.tar.gz",
-      "bytes": 23339702,
-      "sha256": "2a9481f469b1865ba05035b9e267541e8270b94b3a62bbe5b86b7fb43183a832",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-sz-routing.tar.gz",
+      "bytes": 23338767,
+      "sha256": "4f4c6e2324586a62598b8c9f70f868b0a01fa7c3dace60267fccc48902882f03",
+      "built": "2026-12-25"
      }
     },
     {
@@ -868,16 +868,16 @@
       "en": "Solothurn"
      },
      "file": "ch-so-map.pmtiles",
-     "bytes": 24705121,
-     "sha256": "37d9123da9429e7c0fd21af5551605ab64a8dab47f788e9a97b598572cd917cc",
+     "bytes": 24709082,
+     "sha256": "467aa5294c1cee92aaed2aeed9b2d3a6715c2a55936fa8ab63ede460ea120183",
      "bbox": [
       7.3404,
       47.0745,
       8.0314,
       47.5026
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-so-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-so-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-SO-routing",
       "name": {
@@ -885,10 +885,10 @@
        "en": "Solothurn routing data"
       },
       "file": "ch-so-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-so-routing.tar.gz",
-      "bytes": 40169311,
-      "sha256": "2fe7bfe2d82e080a006c7d49c912bd0b9cd83faf899ac15cc8b64c8a1710b31c",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-so-routing.tar.gz",
+      "bytes": 40179156,
+      "sha256": "a2a6c93f90ea628f8e69ddc23f35e03ba9c0878abd7a3390e90653b32d81fa62",
+      "built": "2026-12-25"
      }
     },
     {
@@ -898,16 +898,16 @@
       "en": "St. Gallen"
      },
      "file": "ch-sg-map.pmtiles",
-     "bytes": 45562045,
-     "sha256": "830c650977a9b33a4ba3d626f787e9535691e3f05b9b4c7217dbc973061a8abe",
+     "bytes": 45587085,
+     "sha256": "c121f9252d007bc4c5273c8b3f2b64bf715c249b6fcf7b66c3de24aa70f04dff",
      "bbox": [
       8.7957,
       46.8729,
       9.6738,
       47.5497
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-sg-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-sg-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-SG-routing",
       "name": {
@@ -915,10 +915,10 @@
        "en": "St. Gallen routing data"
       },
       "file": "ch-sg-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-sg-routing.tar.gz",
-      "bytes": 45450374,
-      "sha256": "ee83e274d6b6c77e081e362e0db949968d4e87bb1c257f1b628027c4e868bc0d",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-sg-routing.tar.gz",
+      "bytes": 45454378,
+      "sha256": "ec250d7918acdd0417e0d111e8bf2034c2f87b9182aff485a673553e66ba2ece",
+      "built": "2026-12-25"
      }
     },
     {
@@ -928,16 +928,16 @@
       "en": "Thurgau"
      },
      "file": "ch-tg-map.pmtiles",
-     "bytes": 24211412,
-     "sha256": "7e7465e5ffac3c9cfbf54450d100820d5c36cb49c878fd3bfdb6a08577a29718",
+     "bytes": 24212807,
+     "sha256": "3c00c788ec1a8d3fc72a5ecfa0a3b6a60e5f20e7b0daf4fa5990b70512bf173e",
      "bbox": [
       8.668,
       47.3759,
       9.5069,
       47.6954
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-tg-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-tg-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-TG-routing",
       "name": {
@@ -945,10 +945,10 @@
        "en": "Thurgau routing data"
       },
       "file": "ch-tg-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-tg-routing.tar.gz",
-      "bytes": 51126236,
-      "sha256": "5da661e2cf69d37abb37c215cb65cb7e537105cd5dd58aa2cea23c79ad172337",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-tg-routing.tar.gz",
+      "bytes": 51149109,
+      "sha256": "bf22f0aed57c28b176e9df64ad7994e61b517e223b6a73e096693ccf01320f7e",
+      "built": "2026-12-25"
      }
     },
     {
@@ -958,16 +958,16 @@
       "en": "Ticino"
      },
      "file": "ch-ti-map.pmtiles",
-     "bytes": 33811620,
-     "sha256": "30f92ce42797dce12f015aaca4985ff353eb4678cccb518828522ef68e641052",
+     "bytes": 33812442,
+     "sha256": "561dfc3897a31ec3713ef51321668b91f5020e5c6aa4dedc3f03e5f133d9a4f3",
      "bbox": [
       8.3823,
       45.818,
       9.1594,
       46.6325
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ti-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ti-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-TI-routing",
       "name": {
@@ -975,10 +975,10 @@
        "en": "Ticino routing data"
       },
       "file": "ch-ti-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ti-routing.tar.gz",
-      "bytes": 11496585,
-      "sha256": "1eb4cc54f030343002ec68290d600d5a86c14c101c89c9f06efadbc5fa71e4fe",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ti-routing.tar.gz",
+      "bytes": 11497387,
+      "sha256": "6adfeb85ef675712b6aee4691a1a587ca7b31964cacef03de3d12b6e64866667",
+      "built": "2026-12-25"
      }
     },
     {
@@ -988,16 +988,16 @@
       "en": "Uri"
      },
      "file": "ch-ur-map.pmtiles",
-     "bytes": 11395717,
-     "sha256": "942519be94277e1de0e50009e5c949485f13e8cf7a55be53a79f4b291dc631e1",
+     "bytes": 11398022,
+     "sha256": "373d5c3769b7d726c54aa2ce23594caca6317d82dc4bcb06d19c0c67323345c4",
      "bbox": [
       8.3974,
       46.5276,
       8.9578,
       46.9934
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ur-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ur-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-UR-routing",
       "name": {
@@ -1005,10 +1005,10 @@
        "en": "Uri routing data"
       },
       "file": "ch-ur-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-ur-routing.tar.gz",
-      "bytes": 6465045,
-      "sha256": "2844cc6e0eb7b77c0089a6d918664b91d79c461c178d477ab25e672b5129b983",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-ur-routing.tar.gz",
+      "bytes": 6465733,
+      "sha256": "ff5aa965fb2a829746c17992822e93d18fd2aa73b1145c252b1fb49bdd1fb17a",
+      "built": "2026-12-25"
      }
     },
     {
@@ -1018,16 +1018,16 @@
       "en": "Valais"
      },
      "file": "ch-vs-map.pmtiles",
-     "bytes": 59278849,
-     "sha256": "4ae70ff131ae214b391842bae38213fe57243d250736ab31e23fd8c6bfbe748d",
+     "bytes": 59284342,
+     "sha256": "dd7166c784665ac3f602e2e6b3b9e525339ab14ddcb9b680760bc284cacf33b6",
      "bbox": [
       6.771,
       45.8582,
       8.478,
       46.654
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-vs-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-vs-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-VS-routing",
       "name": {
@@ -1035,10 +1035,10 @@
        "en": "Valais routing data"
       },
       "file": "ch-vs-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-vs-routing.tar.gz",
-      "bytes": 30655328,
-      "sha256": "cc0b9b061498b58ee3e3ad879e7e35d046da42d6c2988b4206383cc3bd4f046d",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-vs-routing.tar.gz",
+      "bytes": 30655453,
+      "sha256": "32eccafb7424746dd2d39134af37d68685341410ac97194009cb24c26194177f",
+      "built": "2026-12-25"
      }
     },
     {
@@ -1048,16 +1048,16 @@
       "en": "Vaud"
      },
      "file": "ch-vd-map.pmtiles",
-     "bytes": 61247660,
-     "sha256": "12bda12eb59f251918fe6475946c647ce404f834e05a0eadbbc5290a3e15d141",
+     "bytes": 61248545,
+     "sha256": "5e980616bc59707d5d0a4f059293bb7668e76ad67aa7ae89b6a73b0496638383",
      "bbox": [
       6.0639,
       46.1871,
       7.2492,
       46.9869
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-vd-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-vd-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-VD-routing",
       "name": {
@@ -1065,10 +1065,10 @@
        "en": "Vaud routing data"
       },
       "file": "ch-vd-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-vd-routing.tar.gz",
-      "bytes": 44543226,
-      "sha256": "9bc86fa19ee733eabc74981722fceed2b70130a3b0eb01c80015e51603499646",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-vd-routing.tar.gz",
+      "bytes": 44543893,
+      "sha256": "ea68eb913d9eed280ed707de2e02e82229ce6616b8d47ada40facfea086d773b",
+      "built": "2026-12-25"
      }
     },
     {
@@ -1078,16 +1078,16 @@
       "en": "Zug"
      },
      "file": "ch-zg-map.pmtiles",
-     "bytes": 8275102,
-     "sha256": "85787355cbfca1f5b1f8400c6a119ed380ff315705793aa1f75b1afeec60e4e5",
+     "bytes": 8275160,
+     "sha256": "fc27e7b105acb9e1bdca146bafbfbed9fae903f82e006d66c950f4c38358caa2",
      "bbox": [
       8.3948,
       47.081,
       8.7012,
       47.2484
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-zg-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-zg-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-ZG-routing",
       "name": {
@@ -1095,10 +1095,10 @@
        "en": "Zug routing data"
       },
       "file": "ch-zg-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-zg-routing.tar.gz",
-      "bytes": 11479346,
-      "sha256": "b3d6dea1ceada5fbc6c23b45c074bd0cfa3e773fea3e02cb4695125e6c1196f9",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-zg-routing.tar.gz",
+      "bytes": 11478334,
+      "sha256": "fd4ead62b5627ee2e600ee76a4c40b855d7960f8f3afc848118e111760ea267b",
+      "built": "2026-12-25"
      }
     },
     {
@@ -1108,16 +1108,16 @@
       "en": "Zürich"
      },
      "file": "ch-zh-map.pmtiles",
-     "bytes": 62824684,
-     "sha256": "81e426a36dff33880d96251f27aac7baf6662ef2db43257a7aebfce65a00fc22",
+     "bytes": 62833897,
+     "sha256": "f31c34460508442b68c7b5fa2bc619d56931da0ffc8b1d182c66ea7a772b659b",
      "bbox": [
       8.3577,
       47.1594,
       8.985,
       47.6944
      ],
-     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-zh-map.pmtiles",
-     "built": "2026-12-23",
+     "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-zh-map.pmtiles",
+     "built": "2026-12-25",
      "routing": {
       "id": "CH-ZH-routing",
       "name": {
@@ -1125,10 +1125,10 @@
        "en": "Zürich routing data"
       },
       "file": "ch-zh-routing.tar.gz",
-      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-zh-routing.tar.gz",
-      "bytes": 56436714,
-      "sha256": "2352561b5c060942b11bcfeb1786896c973eed2789bb03e1f8988e2f37d349ec",
-      "built": "2026-12-23"
+      "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-zh-routing.tar.gz",
+      "bytes": 56452864,
+      "sha256": "33a84bec90b465a6a04f038b5a21068af91dfe69b640b6012b688d22df6d6c12",
+      "built": "2026-12-25"
      }
     }
    ],
@@ -1139,10 +1139,10 @@
      "en": "Switzerland main roads routing data"
     },
     "file": "ch-routing-base.tar.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-routing-base.tar.gz",
-    "bytes": 70882464,
-    "sha256": "04681549e0dc2696fb287a2fd2ff48840326b618b87073af6d4f1d03be291904",
-    "built": "2026-12-23"
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-routing-base.tar.gz",
+    "bytes": 70900515,
+    "sha256": "346a9792c67947fe07ca625d3380698a2c5ea4b4c7d3f22efaee3da5b8f1e03b",
+    "built": "2026-12-25"
    },
    "search": {
     "id": "CH-search",
@@ -1151,10 +1151,10 @@
      "en": "Switzerland search data"
     },
     "file": "ch-search.sqlite.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-search.sqlite.gz",
-    "bytes": 107984417,
-    "sha256": "6b3c424fcbeca176ce0a2ee87cf38c56b3dcc0fc940f45f3685b4b4359c541b7",
-    "built": "2026-12-23"
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-search.sqlite.gz",
+    "bytes": 108082919,
+    "sha256": "3422e57754a18e90d1efa94421f59b924c52ebcebad80f392140fbd0ddaeb9ca",
+    "built": "2026-12-25"
    },
    "elevation": {
     "id": "CH-elevation",
@@ -1163,7 +1163,7 @@
      "en": "Switzerland elevation data"
     },
     "file": "ch-elevation.bin.gz",
-    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-23/ch-elevation.bin.gz",
+    "url": "https://github.com/ihsansunman/motonav-maps/releases/download/ch-2026-12-25/ch-elevation.bin.gz",
     "bytes": 18298894,
     "sha256": "3747fa56a14c7b6ad3bfe83f2d674c801284a81bc40b5d33ab6386669ec13c7f",
     "built": "2026-12-23"
