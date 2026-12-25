@@ -77,6 +77,16 @@ def poi_kind(tags):
     return None
 
 
+# Çok dilli ülkelerde diğer resmî dillerdeki adlar da aranır ("Luik" -> Liège, "Genf" -> Genève); görünen ad değişmez.
+OTHER_LANGUAGES = {"BE": ("nl", "fr", "de"), "CH": ("de", "fr", "it")}
+
+
+def other_names(tags, country):
+    """Aramada eşleşecek diğer adlar (İngilizce ve ülkenin resmî dilleri), görünen ad hariç."""
+    names = [tags.get(f"name:{lang}") for lang in ("en", *OTHER_LANGUAGES.get(country, ()))]
+    return " ".join(dict.fromkeys(n for n in names if n and n != tags.get("name"))) or None
+
+
 def record_name(tags):
     """Kayıt adı; adsız akaryakıt istasyonu marka/işletmeciyle, o da yoksa boş (yakıt planı için; aramada çıkmaz)."""
     name = tags.get("name")
@@ -91,14 +101,14 @@ class Records:
     def __init__(self):
         self.kind = array("b")
         self.name = []
-        self.name_en = {}  # seyrek: sıra -> İngilizce ad
+        self.other = {}  # seyrek: sıra -> diğer dillerdeki adlar
         self.lat = array("d")
         self.lon = array("d")
         self.pop = array("q")
 
-    def add(self, kind, name, name_en, lat, lon, pop=0):
-        if name_en:
-            self.name_en[len(self.name)] = name_en
+    def add(self, kind, name, other, lat, lon, pop=0):
+        if other:
+            self.other[len(self.name)] = other
         self.kind.append(kind)
         self.name.append(name)
         self.lat.append(lat)
@@ -163,14 +173,14 @@ def main(pbf, out, country, built):
                 p = wkb.loads(factory.create_multipolygon(obj), hex=True).representative_point()
             except (RuntimeError, shapely.errors.GEOSException):
                 continue
-            records.add(kind, name, tags.get("name:en"), p.y, p.x)
+            records.add(kind, name, other_names(tags, country), p.y, p.x)
         elif obj.is_node():
             loc = obj.location
             if name is not None:
                 kind = PLACE_KINDS.get(tags.get("place")) if "place" in tags else poi_kind(tags)
                 if kind is not None:
                     pop = tags.get("population", "0")
-                    records.add(kind, name, tags.get("name:en"), loc.lat, loc.lon, int(pop) if pop.isdigit() else 0)
+                    records.add(kind, name, other_names(tags, country), loc.lat, loc.lon, int(pop) if pop.isdigit() else 0)
                     continue
             if "addr:housenumber" in tags and "addr:street" in tags:
                 label = f"{tags['addr:street']} {tags['addr:housenumber']}"
@@ -226,11 +236,11 @@ def main(pbf, out, country, built):
     for start in range(0, len(order), CHUNK):
         rows, texts = [], []
         for docid, i in enumerate(order[start : start + CHUNK].tolist(), start=start + 1):
-            name, name_en, la, lo = records.name[i], records.name_en.get(i), records.lat[i], records.lon[i]
+            name, other, la, lo = records.name[i], records.other.get(i), records.lat[i], records.lon[i]
             detail = [n for n in (admin_name(district_level, district, i), admin_name(province_level, province, i)) if n and n != name]
             detail = ", ".join(dict.fromkeys(detail)) or None
             rows.append((docid, name, records.kind[i], detail, round(la, 6), round(lo, 6), cell(la, lo)))
-            text = " ".join(t for t in (name, name_en if name_en and name_en != name else None, detail) if t) if name else ""
+            text = " ".join(t for t in (name, other, detail) if t) if name else ""
             texts.append((docid, normalize(text)))
         db.executemany("INSERT INTO places VALUES (?,?,?,?,?,?,?)", rows)
         db.executemany("INSERT INTO search(docid, text) VALUES (?,?)", texts)
