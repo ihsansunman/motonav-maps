@@ -4859,7 +4859,7 @@
  ],
  "online": {
   "base": "https://tiles.motonav.net",
-  "overview": "world-20261223.pmtiles",
+  "overview": "world-20261225.pmtiles",
   "overview_max_zoom": 10
  },
  "crossings": {
